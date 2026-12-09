@@ -1,0 +1,81 @@
+system,onesauce_pack_key,rcade_system_id,in_onesauce_v2,in_legends_unchained,preferred_core_or_engine,mapping_mechanism,manifest_pinball_count,potential_pinball_count
+Amstrad CPC,AmstradCPC,amstradcpc,yes,yes,Caprice32,retroarch_rmp,6,0
+Amstrad GX4000,AmstradGX4000,gx4000,yes,yes,Caprice32,retroarch_rmp,1,0
+Apple II,,apple2,no,yes,LinApple / AppleWin,standalone_config,0,3
+Atari 2600,Atari2600,atari2600,yes,yes,Stella,retroarch_rmp,3,0
+Atari 5200,Atari5200,atari_5200,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Atari 7800,Atari7800,atari_7800,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Atari 800,Atari800,atari800,yes,yes,Atari800,retroarch_rmp,10,0
+Atari Jaguar,,jaguar,no,yes,Virtual Jaguar,retroarch_rmp,0,2
+Atari Lynx,AtariLynx,lynx,yes,yes,Handy,retroarch_rmp,1,0
+Atari ST,AtariST,atarist,yes,yes,Hatari,retroarch_rmp,0,2
+Bally Astrocade,BallyAstrocade,bally_astrocade,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Bandai Wonderswan,BandaiWonderswan,bandai_wonderswan,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Bandai Wonderswan Color,BandaiWonderswanColor,bandai_wonderswan_color,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+ColecoVision,ColecoVision,colecovision,yes,yes,blueMSX,retroarch_rmp,1,0
+Commodore 64,Commodore64,c64,yes,yes,VICE x64,retroarch_rmp,4,0
+Commodore Amiga,CommodoreAmiga,amiga1200,yes,yes,Amiberry (standalone) / PUAE,amiberry_or_rmp,22,1
+Commodore Amiga CD32,CommodoreAmigaCD32,amigacd32,yes,yes,Amiberry (standalone) / PUAE,amiberry_or_rmp,6,0
+Commodore CDTV,CommodoreCDTV,amigacdtv,yes,yes,Amiberry (standalone) / PUAE,amiberry_or_rmp,1,0
+Commodore VIC-20,CommodoreVIC-20,commodore_vic_20,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Daphne,Daphne,daphne,yes,yes,TBD,retroarch_rmp,0,0
+Emerson Arcadia 2001,EmersonArcadia2001,emerson_arcadia_2001,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Epoch Super Cassette Vision,EpochSuperCasetteVision,epoch_super_cassette_vision,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Fairchild Channel F,FairchildChannelF,channelf,yes,yes,FreeChaF,retroarch_rmp,1,0
+GCE Vectrex,GCEVectrex,gce_vectrex,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Jukebox,Jukebox,jukebox,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Magnavox Odyssey 2,MagnavoxOdyssey,odyssey2,yes,yes,O2EM,retroarch_rmp,1,0
+MAME,Arcade,mame,yes,yes,FinalBurn Neo / MAME 2003-Plus,retroarch_rmp,10,4
+Mattel Intellivision,MattelIntellivision,intellivision,yes,yes,FreeIntv,retroarch_rmp,1,0
+Microsoft MS-DOS,MicrosoftMSDOS,dos,yes,yes,DOSBox-Pure / DOSBox-X,dosbox_or_rmp,0,12
+Microsoft MSX,MicrosoftMSX,msx1,yes,yes,blueMSX,retroarch_rmp,1,0
+Native Linux / PortMaster,,ports,yes,yes,SDL2 / LÖVE2D / gl4es,sdl2_gptokeyb,0,11
+NEC PC Engine,NECPCEngine,pcengine,yes,yes,Beetle PCE Fast,retroarch_rmp,1,0
+NEC PC Engine-CD,NECPCEngineCD,nec_pc_engine_cd,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+NEC PC-8801,NECPC-8801,pc88,yes,yes,QUASI88,retroarch_rmp,4,0
+NEC PC-9801,NECPC-9801,pc98,yes,yes,Neko Project II Kai,retroarch_rmp,5,0
+NEC SuperGrafx,NECSuperGrafx,nec_supergrafx,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+NEC TurboGrafx-16,NECTurboGrafx-16,tg16,yes,yes,Beetle PCE Fast,retroarch_rmp,2,1
+NEC TurboGrafx-CD,NECTurboGrafx-CD,nec_turbografx_cd,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Nintendo 64,Nintendo64,nintendo_64,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Nintendo DS,Nintendo DS,nds,yes,yes,DeSmuME / MelonDS,retroarch_rmp,1,0
+Nintendo Entertainment System,NintendoEntertainmentSystem,nes,yes,yes,FCEUmm,retroarch_rmp,4,0
+Nintendo Famicom,NintendoFamicon,famicom,yes,yes,FCEUmm,retroarch_rmp,1,0
+Nintendo Famicom Disk System,NintendoFamiconDiskSystem,fds,yes,yes,FCEUmm,retroarch_rmp,2,0
+Nintendo Game & Watch,NintendoGame&Watch,nintendo_game_watch,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Nintendo Game Boy,NintendoGameBoy,gb,yes,yes,Gambatte,retroarch_rmp,3,0
+Nintendo Game Boy Advance,NintendoGameBoyAdvance,gba,yes,yes,mGBA,retroarch_rmp,11,0
+Nintendo Game Boy Color,NintendoGameBoyColor,gbc,yes,yes,Gambatte,retroarch_rmp,5,0
+Nintendo Pokemon Mini,NintendoPokemonMini,pokemini,yes,yes,PokeMini,retroarch_rmp,1,0
+Nintendo Virtual Boy,NintendoVirtualBoy,virtualboy,yes,yes,Beetle VB,retroarch_rmp,2,0
+OpenBOR,OpenBOR,openbor,yes,yes,TBD,retroarch_rmp,0,0
+Panasonic 3DO,Panasonic3DO,3do,yes,yes,Opera,retroarch_rmp,1,0
+PICO-8,PICO-8,pico_8,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sammy Atomiswave,Sammy Atomiswave,sammy_atomiswave,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+ScummVM,ScummVM,scummvm,yes,yes,TBD,retroarch_rmp,0,0
+Sega 32X,Sega32X,sega_32x,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sega CD,SegaCD,sega_cd,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sega Dreamcast,SegaDreamcast,dreamcast,yes,yes,Flycast,retroarch_rmp,0,1
+Sega Game Gear,SegaGameGear,gamegear,yes,yes,Genesis Plus GX,retroarch_rmp,3,0
+Sega Genesis,SegaGenesis,genesis,yes,yes,Genesis Plus GX,retroarch_rmp,7,0
+Sega Master System,SegaMasterSystem,mastersystem,yes,yes,Genesis Plus GX,retroarch_rmp,1,0
+Sega MSU-MD,Sega MSU-MD,sega_msu_md,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sega NAOMI,Sega Naomi,sega_naomi,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sega Saturn,,segasaturn,no,yes,Yabause / Beetle Saturn,retroarch_rmp,0,3
+Sega SG-1000,SegaSG-1000,sg1000,yes,yes,Genesis Plus GX,retroarch_rmp,1,0
+Sharp X1,SharpX1,sharp_x1,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sharp X68000,Sharp X68000,x68000,yes,yes,PX68k,retroarch_rmp,2,0
+Sinclair ZX Spectrum,SinclairZXSpectrum,zxspectrum,yes,yes,Fuse,retroarch_rmp,0,1
+SNK Neo Geo CD,SNKNeoGeoCD,snk_neo_geo_cd,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+SNK Neo Geo Pocket Color,SNKNeoGeoPocketColor,snk_neo_geo_pocket_color,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Sony PlayStation,SonyPlaystation,psx,yes,yes,PCSX-ReARMed,retroarch_rmp,0,7
+Sony PSP,SonyPSP,psp,yes,yes,PPSSPP,retroarch_rmp,0,2
+Sony PSP Minis,SonyPSPMinis,pspminis,yes,yes,PPSSPP,retroarch_rmp,0,2
+Super Nintendo Entertainment System,SNES,snes,yes,yes,Snes9x,retroarch_rmp,5,1
+Super Nintendo Project NESted MSU1,SNESProjNested,super_nintendo_project_nested_msu1,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Thomson MO5,ThompsonM05,thomson_mo5,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Thomson TO7,ThompsonT07,thomson_to7,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Thomson TO8,ThompsonT08,thomson_to8,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+TIC-80,TIC-80,tic_80,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+Watara Supervision,WataraSupervision,watara_supervision,yes,unknown_or_no,TBD,retroarch_rmp,0,0
+WoW Action Max,WoWActionMax,wow_action_max,yes,unknown_or_no,TBD,retroarch_rmp,0,0

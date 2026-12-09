@@ -1,0 +1,1318 @@
+{
+  "onesauce_pack_mappings": {
+    "AmstradCPC": "Amstrad CPC",
+    "AmstradGX4000": "Amstrad GX4000",
+    "Arcade": "MAME",
+    "Atari2600": "Atari 2600",
+    "Atari5200": "Atari 5200",
+    "Atari7800": "Atari 7800",
+    "Atari800": "Atari 800",
+    "AtariLynx": "Atari Lynx",
+    "AtariST": "Atari ST",
+    "BallyAstrocade": "Bally Astrocade",
+    "BandaiWonderswan": "Bandai Wonderswan",
+    "BandaiWonderswanColor": "Bandai Wonderswan Color",
+    "ColecoVision": "ColecoVision",
+    "Commodore64": "Commodore 64",
+    "CommodoreAmiga": "Commodore Amiga",
+    "CommodoreAmigaCD32": "Commodore Amiga CD32",
+    "CommodoreCDTV": "Commodore CDTV",
+    "CommodoreVIC-20": "Commodore VIC-20",
+    "Daphne": "Daphne",
+    "EmersonArcadia2001": "Emerson Arcadia 2001",
+    "EpochSuperCasetteVision": "Epoch Super Cassette Vision",
+    "FairchildChannelF": "Fairchild Channel F",
+    "GCEVectrex": "GCE Vectrex",
+    "Jukebox": "Jukebox",
+    "MagnavoxOdyssey": "Magnavox Odyssey 2",
+    "MattelIntellivision": "Mattel Intellivision",
+    "MicrosoftMSDOS": "Microsoft MS-DOS",
+    "MicrosoftMSX": "Microsoft MSX",
+    "NECPC-8801": "NEC PC-8801",
+    "NECPC-9801": "NEC PC-9801",
+    "NECPCEngine": "NEC PC Engine",
+    "NECPCEngineCD": "NEC PC Engine-CD",
+    "NECSuperGrafx": "NEC SuperGrafx",
+    "NECTurboGrafx-16": "NEC TurboGrafx-16",
+    "NECTurboGrafx-CD": "NEC TurboGrafx-CD",
+    "Nintendo DS": "Nintendo DS",
+    "Nintendo64": "Nintendo 64",
+    "NintendoEntertainmentSystem": "Nintendo Entertainment System",
+    "NintendoFamicon": "Nintendo Famicom",
+    "NintendoFamiconDiskSystem": "Nintendo Famicom Disk System",
+    "NintendoGame&Watch": "Nintendo Game & Watch",
+    "NintendoGameBoy": "Nintendo Game Boy",
+    "NintendoGameBoyAdvance": "Nintendo Game Boy Advance",
+    "NintendoGameBoyColor": "Nintendo Game Boy Color",
+    "NintendoPokemonMini": "Nintendo Pokemon Mini",
+    "NintendoVirtualBoy": "Nintendo Virtual Boy",
+    "OpenBOR": "OpenBOR",
+    "PICO-8": "PICO-8",
+    "Panasonic3DO": "Panasonic 3DO",
+    "SNES": "Super Nintendo Entertainment System",
+    "SNESProjNested": "Super Nintendo Project NESted MSU1",
+    "SNKNeoGeoCD": "SNK Neo Geo CD",
+    "SNKNeoGeoPocketColor": "SNK Neo Geo Pocket Color",
+    "Sammy Atomiswave": "Sammy Atomiswave",
+    "ScummVM": "ScummVM",
+    "Sega MSU-MD": "Sega MSU-MD",
+    "Sega Naomi": "Sega NAOMI",
+    "Sega32X": "Sega 32X",
+    "SegaCD": "Sega CD",
+    "SegaDreamcast": "Sega Dreamcast",
+    "SegaGameGear": "Sega Game Gear",
+    "SegaGenesis": "Sega Genesis",
+    "SegaMasterSystem": "Sega Master System",
+    "SegaSG-1000": "Sega SG-1000",
+    "Sharp X68000": "Sharp X68000",
+    "SharpX1": "Sharp X1",
+    "SinclairZXSpectrum": "Sinclair ZX Spectrum",
+    "SonyPSP": "Sony PSP",
+    "SonyPSPMinis": "Sony PSP Minis",
+    "SonyPlaystation": "Sony PlayStation",
+    "TIC-80": "TIC-80",
+    "ThompsonM05": "Thomson MO5",
+    "ThompsonT07": "Thomson TO7",
+    "ThompsonT08": "Thomson TO8",
+    "WataraSupervision": "Watara Supervision",
+    "WoWActionMax": "WoW Action Max"
+  },
+  "rcade_theme_systems": [
+    "2048",
+    "3do",
+    "64dd",
+    "TMNT",
+    "ags",
+    "amiga1200",
+    "amiga600",
+    "amigacd32",
+    "amigacdtv",
+    "amstradcpc",
+    "apple2",
+    "apple2gs",
+    "arcade",
+    "art",
+    "astrocade",
+    "atari2600",
+    "atari5200",
+    "atari7800",
+    "atari800",
+    "atarist",
+    "atomiswave",
+    "auto-adult",
+    "auto-allgames",
+    "auto-arcade",
+    "auto-at2players",
+    "auto-at4players",
+    "auto-favorites",
+    "auto-lastplayed",
+    "auto-lightgun",
+    "auto-neverplayed",
+    "auto-pc",
+    "auto-pinball",
+    "batman",
+    "bbcmicro",
+    "btmups",
+    "c128",
+    "c20",
+    "c64",
+    "capcom",
+    "cavestory",
+    "ccbm",
+    "channelf",
+    "coco",
+    "colecovision",
+    "cpet",
+    "cplus",
+    "cps1",
+    "cps2",
+    "cps3",
+    "custom-collections",
+    "daphne",
+    "default",
+    "desktop",
+    "dinothawr",
+    "doom",
+    "doom2",
+    "doom3",
+    "dos",
+    "dragon32",
+    "dreamcast",
+    "duke3d",
+    "famicom",
+    "fba",
+    "fbneo",
+    "fds",
+    "fighting",
+    "flashback",
+    "gamegear",
+    "gb",
+    "gba",
+    "gbah",
+    "gbc",
+    "gbh",
+    "gc",
+    "genesis",
+    "genh",
+    "ggh",
+    "gw",
+    "gx4000",
+    "imageviewer",
+    "intellivision",
+    "jaguar",
+    "kids",
+    "kodi",
+    "lightgun",
+    "love",
+    "lutro",
+    "lynx",
+    "macintosh",
+    "mame",
+    "mame-advmame",
+    "mame-libretro",
+    "mame-mame4all",
+    "mamerow",
+    "mario",
+    "mastersystem",
+    "megadrive",
+    "megaman",
+    "menu",
+    "mess",
+    "misc",
+    "moonlight",
+    "movies",
+    "mrboom",
+    "msx1",
+    "msx2",
+    "msxturbor",
+    "multivision",
+    "music",
+    "n64",
+    "n64dd",
+    "naomi",
+    "naomigd",
+    "nds",
+    "neogeo",
+    "neogeocd",
+    "nes",
+    "nesh",
+    "netsurf",
+    "ngp",
+    "ngpc",
+    "odyssey2",
+    "openarena",
+    "openbor",
+    "oric",
+    "palm",
+    "pc",
+    "pc88",
+    "pc98",
+    "pcengine",
+    "pcenginecd",
+    "pcfx",
+    "pokemini",
+    "ports",
+    "ps2",
+    "psp",
+    "pspminis",
+    "psx",
+    "quake",
+    "quake2",
+    "quake3",
+    "racing",
+    "residualvm",
+    "retropie",
+    "rickdanger",
+    "samcoupe",
+    "satellaview",
+    "scummvm",
+    "sega32x",
+    "segacd",
+    "segasaturn",
+    "sfc",
+    "sg1000",
+    "shmups",
+    "snes",
+    "snesh",
+    "sonic",
+    "spectravideo",
+    "sports",
+    "starwars",
+    "steam",
+    "stratagus",
+    "sufami",
+    "supergrafx",
+    "tg-cd",
+    "tg16",
+    "tg16cd",
+    "thomson",
+    "ti99",
+    "tic80",
+    "trackball",
+    "trs-80",
+    "uzebox",
+    "vectrex",
+    "videopac",
+    "virtualboy",
+    "wii",
+    "wiiu",
+    "wolf3d",
+    "wswan",
+    "wswanc",
+    "x1",
+    "x68000",
+    "zmachine",
+    "zx81",
+    "zxspectrum"
+  ],
+  "manifest_pinball_entries": [
+    {
+      "game_name": "Advanced Pinball Simulator (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Advanced Pinball Simulator (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Cobra Pinball (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Cobra Pinball (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Pinball Magic (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Pinball Magic (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Pinball Wizard (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Pinball Wizard (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Soccer Pinball (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Soccer Pinball (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Time Scanner (Europe).dsk",
+      "collection_name": "Amstrad CPC",
+      "game_pack": "Amstrad CPC",
+      "rom_path": "Time Scanner (Europe).dsk",
+      "source_pack": "AmstradCPC",
+      "install_collection_name": "Amstrad CPC"
+    },
+    {
+      "game_name": "Super Pinball Magic (Europe).cpr",
+      "collection_name": "Amstrad GX4000",
+      "game_pack": "Amstrad GX4000",
+      "rom_path": "Super Pinball Magic (Europe).cpr",
+      "source_pack": "AmstradGX4000",
+      "install_collection_name": "Amstrad GX4000"
+    },
+    {
+      "game_name": "Bumper Bash (USA).a26",
+      "collection_name": "Atari 2600",
+      "game_pack": "Atari 2600",
+      "rom_path": "Bumper Bash (USA).a26",
+      "source_pack": "Atari2600",
+      "install_collection_name": "Atari 2600"
+    },
+    {
+      "game_name": "Midnight Magic (USA).a26",
+      "collection_name": "Atari 2600",
+      "game_pack": "Atari 2600",
+      "rom_path": "Midnight Magic (USA).a26",
+      "source_pack": "Atari2600",
+      "install_collection_name": "Atari 2600"
+    },
+    {
+      "game_name": "Video Pinball (USA).a26",
+      "collection_name": "Atari 2600",
+      "game_pack": "Atari 2600",
+      "rom_path": "Video Pinball (USA).a26",
+      "source_pack": "Atari2600",
+      "install_collection_name": "Atari 2600"
+    },
+    {
+      "game_name": "Advanced Pinball Simulator (19xx)(Codemasters)[cr Mr.Bacardi][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Advanced Pinball Simulator (19xx)(Codemasters)[cr Mr.Bacardi][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Crazy Kicker Pinball (19xx)(R. Nesset)(PD)[created with PCS][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Crazy Kicker Pinball (19xx)(R. Nesset)(PD)[created with PCS][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "David's Midnight Magic (19xx)(-)[k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "David's Midnight Magic (19xx)(-)[k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "David's Midnight Magic 2 (1982)(Broderbund Software)[h Homesoft][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "David's Midnight Magic 2 (1982)(Broderbund Software)[h Homesoft][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Durtle Pinball (19xx)(R. Pressley)[created with PCS][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Durtle Pinball (19xx)(R. Pressley)[created with PCS][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Galactic Pinball (19xx)(Galactic Gang)[created with PCS][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Galactic Pinball (19xx)(Galactic Gang)[created with PCS][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Ion Power Pinball (1984)(Dog Byte)[created with PCS][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Ion Power Pinball (1984)(Dog Byte)[created with PCS][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Night Mission Pinball (19xx)(subLogic).atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Night Mission Pinball (19xx)(subLogic).atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Pinball 3 (19xx)(-)[k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Pinball 3 (19xx)(-)[k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Pinball Monster (19xx)(R Nesset)[a][made with PCS][k-file].atr",
+      "collection_name": "Atari 800",
+      "game_pack": "Atari 800",
+      "rom_path": "Pinball Monster (19xx)(R Nesset)[a][made with PCS][k-file].atr",
+      "source_pack": "Atari800",
+      "install_collection_name": "Atari 800"
+    },
+    {
+      "game_name": "Pinball Jam (USA, Europe).lnx",
+      "collection_name": "Atari Lynx",
+      "game_pack": "Atari Lynx",
+      "rom_path": "Pinball Jam (USA, Europe).lnx",
+      "source_pack": "AtariLynx",
+      "install_collection_name": "Atari Lynx"
+    },
+    {
+      "game_name": "Flipper Slipper (USA).col",
+      "collection_name": "ColecoVision",
+      "game_pack": "ColecoVision",
+      "rom_path": "Flipper Slipper (USA).col",
+      "source_pack": "ColecoVision",
+      "install_collection_name": "ColecoVision"
+    },
+    {
+      "game_name": "3-D Pinball - Pinball Power (Europe).d64",
+      "collection_name": "Commodore 64",
+      "game_pack": "Commodore 64",
+      "rom_path": "3-D Pinball - Pinball Power (Europe).d64",
+      "source_pack": "Commodore64",
+      "install_collection_name": "Commodore 64"
+    },
+    {
+      "game_name": "David's Midnight Magic (USA).d64",
+      "collection_name": "Commodore 64",
+      "game_pack": "Commodore 64",
+      "rom_path": "David's Midnight Magic (USA).d64",
+      "source_pack": "Commodore64",
+      "install_collection_name": "Commodore 64"
+    },
+    {
+      "game_name": "Pinball Spectacular (USA).crt",
+      "collection_name": "Commodore 64",
+      "game_pack": "Commodore 64",
+      "rom_path": "Pinball Spectacular (USA).crt",
+      "source_pack": "Commodore64",
+      "install_collection_name": "Commodore 64"
+    },
+    {
+      "game_name": "Soccer Pinball (Europe).d64",
+      "collection_name": "Commodore 64",
+      "game_pack": "Commodore 64",
+      "rom_path": "Soccer Pinball (Europe).d64",
+      "source_pack": "Commodore64",
+      "install_collection_name": "Commodore 64"
+    },
+    {
+      "game_name": "Obsession_v1.1_2199.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "Obsession_v1.1_2199.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballBrainDamage_v1.0_AGA.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballBrainDamage_v1.0_AGA.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballDreams_v1.7_0377.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballDreams_v1.7_0377.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballDreams_v1.7_NTSC.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballDreams_v1.7_NTSC.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_0025.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballFantasies_v3.0_0025.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_AGA_0047.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballFantasies_v3.0_AGA_0047.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_AGA_Chip_0047.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballFantasies_v3.0_AGA_Chip_0047.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_AGA_NTSC_2025.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballFantasies_v3.0_AGA_NTSC_2025.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_AGA_NTSC_Chip_2025.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballFantasies_v3.0_AGA_NTSC_Chip_2025.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballHazard_v1.1.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballHazard_v1.1.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballIllusions_v2.2_AGA_0710.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballIllusions_v2.2_AGA_0710.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballMagic_v1.1_2003.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballMagic_v1.1_2003.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballMania_v1.4_AGA_0896.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballMania_v1.4_AGA_0896.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballPrelude_v1.2_2114.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballPrelude_v1.2_2114.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballPrelude_v1.2_AGA_2327.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballPrelude_v1.2_AGA_2327.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballWizard_v1.0.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballWizard_v1.0.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballWizard_v1.0_Prerelease.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PinballWizard_v1.0_Prerelease.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PowerPinball_v1.1.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "PowerPinball_v1.1.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "QuicksilverPinball_v1.2.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "QuicksilverPinball_v1.2.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "SoccerPinball_v1.2_2522.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "SoccerPinball_v1.2_2522.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "ThomasTheTankEnginePinball_v1.2_AGA_2629.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "ThomasTheTankEnginePinball_v1.2_AGA_2629.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "UltimatePinballQuest_v1.01.lha",
+      "collection_name": "Commodore Amiga",
+      "game_pack": "Commodore Amiga",
+      "rom_path": "UltimatePinballQuest_v1.01.lha",
+      "source_pack": "CommodoreAmiga",
+      "install_collection_name": "Commodore Amiga"
+    },
+    {
+      "game_name": "PinballFantasies_v2.7_CD32.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "PinballFantasies_v2.7_CD32.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "PinballFantasies_v2.7_CD32_Chip.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "PinballFantasies_v2.7_CD32_Chip.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_CD32.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "PinballFantasies_v3.0_CD32.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "PinballFantasies_v3.0_CD32_Chip.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "PinballFantasies_v3.0_CD32_Chip.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "PinballIllusions_v2.2_CD32.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "PinballIllusions_v2.2_CD32.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "ThomasTheTankEnginePinball_v1.2_CD32.lha",
+      "collection_name": "Commodore Amiga CD32",
+      "game_pack": "Commodore Amiga CD32",
+      "rom_path": "ThomasTheTankEnginePinball_v1.2_CD32.lha",
+      "source_pack": "CommodoreAmigaCD32",
+      "install_collection_name": "Commodore Amiga CD32"
+    },
+    {
+      "game_name": "PowerPinball_v1.1_CDTV.lha",
+      "collection_name": "Commodore CDTV",
+      "game_pack": "Commodore CDTV",
+      "rom_path": "PowerPinball_v1.1_CDTV.lha",
+      "source_pack": "CommodoreCDTV",
+      "install_collection_name": "Commodore CDTV"
+    },
+    {
+      "game_name": "Pinball Challenge (USA).chf",
+      "collection_name": "Fairchild Channel F",
+      "game_pack": "Fairchild Channel F",
+      "rom_path": "Pinball Challenge (USA).chf",
+      "source_pack": "FairchildChannelF",
+      "install_collection_name": "Fairchild Channel F"
+    },
+    {
+      "game_name": "bombbee.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "bombbee.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "cutieq.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "cutieq.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "gcpinbal.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "gcpinbal.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "geebeeg.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "geebeeg.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "hotpinbl.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "hotpinbl.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "pbaction.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "pbaction.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "pinbo.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "pinbo.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "spbactn.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "spbactn.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "speedbal.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "speedbal.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "vspinbal.zip",
+      "collection_name": "MAME",
+      "game_pack": "MAME",
+      "rom_path": "vspinbal.zip",
+      "source_pack": "Arcade",
+      "install_collection_name": "MAME"
+    },
+    {
+      "game_name": "Pinball (USA) (Proto).bin",
+      "collection_name": "Magnavox Odyssey 2",
+      "game_pack": "Magnavox Odyssey 2",
+      "rom_path": "Pinball (USA) (Proto).bin",
+      "source_pack": "MagnavoxOdyssey",
+      "install_collection_name": "Magnavox Odyssey 2"
+    },
+    {
+      "game_name": "Pinball (World).int",
+      "collection_name": "Mattel Intellivision",
+      "game_pack": "Mattel Intellivision",
+      "rom_path": "Pinball (World).int",
+      "source_pack": "MattelIntellivision",
+      "install_collection_name": "Mattel Intellivision"
+    },
+    {
+      "game_name": "Flipper Slipper (Japan).rom",
+      "collection_name": "Microsoft MSX",
+      "game_pack": "Microsoft MSX",
+      "rom_path": "Flipper Slipper (Japan).rom",
+      "source_pack": "MicrosoftMSX",
+      "install_collection_name": "Microsoft MSX"
+    },
+    {
+      "game_name": "Super Metal Crusher (Japan).pce",
+      "collection_name": "NEC PC Engine",
+      "game_pack": "NEC PC Engine",
+      "rom_path": "Super Metal Crusher (Japan).pce",
+      "source_pack": "NECPCEngine",
+      "install_collection_name": "NEC PC Engine"
+    },
+    {
+      "game_name": "David's Midnight Magic (1984)(System Soft).d88",
+      "collection_name": "NEC PC-8801",
+      "game_pack": "NEC PC-8801",
+      "rom_path": "David's Midnight Magic (1984)(System Soft).d88",
+      "source_pack": "NECPC-8801",
+      "install_collection_name": "NEC PC-8801"
+    },
+    {
+      "game_name": "Light Flipper (1983)(Enix).d88",
+      "collection_name": "NEC PC-8801",
+      "game_pack": "NEC PC-8801",
+      "rom_path": "Light Flipper (1983)(Enix).d88",
+      "source_pack": "NECPC-8801",
+      "install_collection_name": "NEC PC-8801"
+    },
+    {
+      "game_name": "Pinball Construction Set (1985)(Comptiq).d88",
+      "collection_name": "NEC PC-8801",
+      "game_pack": "NEC PC-8801",
+      "rom_path": "Pinball Construction Set (1985)(Comptiq).d88",
+      "source_pack": "NECPC-8801",
+      "install_collection_name": "NEC PC-8801"
+    },
+    {
+      "game_name": "Pinball Land (1986)(Pony Canyon).d88",
+      "collection_name": "NEC PC-8801",
+      "game_pack": "NEC PC-8801",
+      "rom_path": "Pinball Land (1986)(Pony Canyon).d88",
+      "source_pack": "NECPC-8801",
+      "install_collection_name": "NEC PC-8801"
+    },
+    {
+      "game_name": "Robo Crush 2 (19xx)(System Soft)(Disk 1 of 3)(Disk A).fdd",
+      "collection_name": "NEC PC-9801",
+      "game_pack": "NEC PC-9801",
+      "rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 1 of 3)(Disk A).fdd",
+      "source_pack": "NECPC-9801",
+      "install_collection_name": "NEC PC-9801"
+    },
+    {
+      "game_name": "Robo Crush 2 (19xx)(System Soft)(Disk 2 of 3)(Disk B).fdd",
+      "collection_name": "NEC PC-9801",
+      "game_pack": "NEC PC-9801",
+      "rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 2 of 3)(Disk B).fdd",
+      "source_pack": "NECPC-9801",
+      "install_collection_name": "NEC PC-9801"
+    },
+    {
+      "game_name": "Robo Crush 2 (19xx)(System Soft)(Disk 3 of 3)(Disk C).fdd",
+      "collection_name": "NEC PC-9801",
+      "game_pack": "NEC PC-9801",
+      "rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 3 of 3)(Disk C).fdd",
+      "source_pack": "NECPC-9801",
+      "install_collection_name": "NEC PC-9801"
+    },
+    {
+      "game_name": "Robo Crush 98 (19xx)(System Soft)(Disk 1 of 2).fdd",
+      "collection_name": "NEC PC-9801",
+      "game_pack": "NEC PC-9801",
+      "rom_path": "Robo Crush 98 (19xx)(System Soft)(Disk 1 of 2).fdd",
+      "source_pack": "NECPC-9801",
+      "install_collection_name": "NEC PC-9801"
+    },
+    {
+      "game_name": "Robo Crush 98 (19xx)(System Soft)(Disk 2 of 2).fdd",
+      "collection_name": "NEC PC-9801",
+      "game_pack": "NEC PC-9801",
+      "rom_path": "Robo Crush 98 (19xx)(System Soft)(Disk 2 of 2).fdd",
+      "source_pack": "NECPC-9801",
+      "install_collection_name": "NEC PC-9801"
+    },
+    {
+      "game_name": "Alien Crush (USA).pce",
+      "collection_name": "NEC TurboGrafx-16",
+      "game_pack": "NEC TurboGrafx-16",
+      "rom_path": "Alien Crush (USA).pce",
+      "source_pack": "NECTurboGrafx-16",
+      "install_collection_name": "NEC TurboGrafx-16"
+    },
+    {
+      "game_name": "Devil's Crush (USA).pce",
+      "collection_name": "NEC TurboGrafx-16",
+      "game_pack": "NEC TurboGrafx-16",
+      "rom_path": "Devil's Crush (USA).pce",
+      "source_pack": "NECTurboGrafx-16",
+      "install_collection_name": "NEC TurboGrafx-16"
+    },
+    {
+      "game_name": "Metroid Prime Pinball (USA).zip",
+      "collection_name": "Nintendo DS",
+      "game_pack": "Nintendo DS",
+      "rom_path": "Metroid Prime Pinball (USA).zip",
+      "source_pack": "Nintendo DS",
+      "install_collection_name": "Nintendo DS"
+    },
+    {
+      "game_name": "High Speed (USA).nes",
+      "collection_name": "Nintendo Entertainment System",
+      "game_pack": "Nintendo Entertainment System",
+      "rom_path": "High Speed (USA).nes",
+      "source_pack": "NintendoEntertainmentSystem",
+      "install_collection_name": "Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Pinball (World).nes",
+      "collection_name": "Nintendo Entertainment System",
+      "game_pack": "Nintendo Entertainment System",
+      "rom_path": "Pinball (World).nes",
+      "source_pack": "NintendoEntertainmentSystem",
+      "install_collection_name": "Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Pinball Quest (USA).nes",
+      "collection_name": "Nintendo Entertainment System",
+      "game_pack": "Nintendo Entertainment System",
+      "rom_path": "Pinball Quest (USA).nes",
+      "source_pack": "NintendoEntertainmentSystem",
+      "install_collection_name": "Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Rollerball (USA).nes",
+      "collection_name": "Nintendo Entertainment System",
+      "game_pack": "Nintendo Entertainment System",
+      "rom_path": "Rollerball (USA).nes",
+      "source_pack": "NintendoEntertainmentSystem",
+      "install_collection_name": "Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Super Pinball (Japan).nes",
+      "collection_name": "Nintendo Famicom",
+      "game_pack": "Nintendo Famicom",
+      "rom_path": "Super Pinball (Japan).nes",
+      "source_pack": "NintendoFamicon",
+      "install_collection_name": "Nintendo Famicom"
+    },
+    {
+      "game_name": "Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl).fds",
+      "collection_name": "Nintendo Famicom Disk System",
+      "game_pack": "Nintendo Famicom Disk System",
+      "rom_path": "Fairy Pinball - Yousei Tachi no Pinball (Japan) (Unl).fds",
+      "source_pack": "NintendoFamiconDiskSystem",
+      "install_collection_name": "Nintendo Famicom Disk System"
+    },
+    {
+      "game_name": "Pinball (Japan).fds",
+      "collection_name": "Nintendo Famicom Disk System",
+      "game_pack": "Nintendo Famicom Disk System",
+      "rom_path": "Pinball (Japan).fds",
+      "source_pack": "NintendoFamiconDiskSystem",
+      "install_collection_name": "Nintendo Famicom Disk System"
+    },
+    {
+      "game_name": "Kirby's Pinball Land (USA, Europe).gb",
+      "collection_name": "Nintendo Game Boy",
+      "game_pack": "Nintendo Game Boy",
+      "rom_path": "Kirby's Pinball Land (USA, Europe).gb",
+      "source_pack": "NintendoGameBoy",
+      "install_collection_name": "Nintendo Game Boy"
+    },
+    {
+      "game_name": "Pinball - Revenge of the 'Gator (USA, Europe).gb",
+      "collection_name": "Nintendo Game Boy",
+      "game_pack": "Nintendo Game Boy",
+      "rom_path": "Pinball - Revenge of the 'Gator (USA, Europe).gb",
+      "source_pack": "NintendoGameBoy",
+      "install_collection_name": "Nintendo Game Boy"
+    },
+    {
+      "game_name": "Pinball Dreams (USA, Europe).gb",
+      "collection_name": "Nintendo Game Boy",
+      "game_pack": "Nintendo Game Boy",
+      "rom_path": "Pinball Dreams (USA, Europe).gb",
+      "source_pack": "NintendoGameBoy",
+      "install_collection_name": "Nintendo Game Boy"
+    },
+    {
+      "game_name": "Combo Pack - Sonic Advance + Sonic Pinball Party (USA) (En,Ja,Fr,De,Es+En,Ja,Fr,De,Es,It).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Combo Pack - Sonic Advance + Sonic Pinball Party (USA) (En,Ja,Fr,De,Es+En,Ja,Fr,De,Es,It).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Hardcore Pinball (USA, Europe).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Hardcore Pinball (USA, Europe).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Mario Pinball Land (USA, Australia).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Mario Pinball Land (USA, Australia).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Muppet Pinball Mayhem (USA).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Muppet Pinball Mayhem (USA).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pac-Man Pinball Advance (USA).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pac-Man Pinball Advance (USA).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pinball Advance (Europe) (En,Fr,De,Es,It).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pinball Advance (Europe) (En,Fr,De,Es,It).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pinball Challenge Deluxe (Europe).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pinball Challenge Deluxe (Europe).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pinball Tycoon (USA).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pinball Tycoon (USA).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pinball of the Dead, The (USA).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pinball of the Dead, The (USA).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Pokemon Pinball - Ruby & Sapphire (USA).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Pokemon Pinball - Ruby & Sapphire (USA).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It).gba",
+      "collection_name": "Nintendo Game Boy Advance",
+      "game_pack": "Nintendo Game Boy Advance",
+      "rom_path": "Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It).gba",
+      "source_pack": "NintendoGameBoyAdvance",
+      "install_collection_name": "Nintendo Game Boy Advance"
+    },
+    {
+      "game_name": "3-D Ultra Pinball - Thrillride (USA).gbc",
+      "collection_name": "Nintendo Game Boy Color",
+      "game_pack": "Nintendo Game Boy Color",
+      "rom_path": "3-D Ultra Pinball - Thrillride (USA).gbc",
+      "source_pack": "NintendoGameBoyColor",
+      "install_collection_name": "Nintendo Game Boy Color"
+    },
+    {
+      "game_name": "Hollywood Pinball (Europe) (En,Fr,De,It).gbc",
+      "collection_name": "Nintendo Game Boy Color",
+      "game_pack": "Nintendo Game Boy Color",
+      "rom_path": "Hollywood Pinball (Europe) (En,Fr,De,It).gbc",
+      "source_pack": "NintendoGameBoyColor",
+      "install_collection_name": "Nintendo Game Boy Color"
+    },
+    {
+      "game_name": "Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It).gbc",
+      "collection_name": "Nintendo Game Boy Color",
+      "game_pack": "Nintendo Game Boy Color",
+      "rom_path": "Little Mermaid II, The - Pinball Frenzy (USA) (En,Fr,De,Es,It).gbc",
+      "source_pack": "NintendoGameBoyColor",
+      "install_collection_name": "Nintendo Game Boy Color"
+    },
+    {
+      "game_name": "Microsoft Pinball Arcade (USA).gbc",
+      "collection_name": "Nintendo Game Boy Color",
+      "game_pack": "Nintendo Game Boy Color",
+      "rom_path": "Microsoft Pinball Arcade (USA).gbc",
+      "source_pack": "NintendoGameBoyColor",
+      "install_collection_name": "Nintendo Game Boy Color"
+    },
+    {
+      "game_name": "Pokemon Pinball (USA).gbc",
+      "collection_name": "Nintendo Game Boy Color",
+      "game_pack": "Nintendo Game Boy Color",
+      "rom_path": "Pokemon Pinball (USA).gbc",
+      "source_pack": "NintendoGameBoyColor",
+      "install_collection_name": "Nintendo Game Boy Color"
+    },
+    {
+      "game_name": "Pokemon Pinball Mini (USA, Europe).min",
+      "collection_name": "Nintendo Pokemon Mini",
+      "game_pack": "Nintendo Pokemon Mini",
+      "rom_path": "Pokemon Pinball Mini (USA, Europe).min",
+      "source_pack": "NintendoPokemonMini",
+      "install_collection_name": "Nintendo Pokemon Mini"
+    },
+    {
+      "game_name": "Galactic Pinball (Japan, USA).vb",
+      "collection_name": "Nintendo Virtual Boy",
+      "game_pack": "Nintendo Virtual Boy",
+      "rom_path": "Galactic Pinball (Japan, USA).vb",
+      "source_pack": "NintendoVirtualBoy",
+      "install_collection_name": "Nintendo Virtual Boy"
+    },
+    {
+      "game_name": "Space Pinball (Unknown) (Proto).vb",
+      "collection_name": "Nintendo Virtual Boy",
+      "game_pack": "Nintendo Virtual Boy",
+      "rom_path": "Space Pinball (Unknown) (Proto).vb",
+      "source_pack": "NintendoVirtualBoy",
+      "install_collection_name": "Nintendo Virtual Boy"
+    },
+    {
+      "game_name": "Battle Pinball (Japan).chd",
+      "collection_name": "Panasonic 3DO",
+      "game_pack": "Panasonic 3DO",
+      "rom_path": "Battle Pinball (Japan).chd",
+      "source_pack": "Panasonic3DO",
+      "install_collection_name": "Panasonic 3DO"
+    },
+    {
+      "game_name": "Pinball Dreams (USA).gg",
+      "collection_name": "Sega Game Gear",
+      "game_pack": "Sega Game Gear",
+      "rom_path": "Pinball Dreams (USA).gg",
+      "source_pack": "SegaGameGear",
+      "install_collection_name": "Sega Game Gear"
+    },
+    {
+      "game_name": "Sonic Spinball (USA, Europe).gg",
+      "collection_name": "Sega Game Gear",
+      "game_pack": "Sega Game Gear",
+      "rom_path": "Sonic Spinball (USA, Europe).gg",
+      "source_pack": "SegaGameGear",
+      "install_collection_name": "Sega Game Gear"
+    },
+    {
+      "game_name": "Wizard Pinball (Europe).gg",
+      "collection_name": "Sega Game Gear",
+      "game_pack": "Sega Game Gear",
+      "rom_path": "Wizard Pinball (Europe).gg",
+      "source_pack": "SegaGameGear",
+      "install_collection_name": "Sega Game Gear"
+    },
+    {
+      "game_name": "Crue Ball - Heavy Metal Pinball (USA, Europe).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Crue Ball - Heavy Metal Pinball (USA, Europe).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Dragon's Fury (USA, Europe).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Dragon's Fury (USA, Europe).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Dragon's Revenge (USA, Europe).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Dragon's Revenge (USA, Europe).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Psycho Pinball (Europe) (En,Fr,De,Es,It) (October 1994).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Psycho Pinball (Europe) (En,Fr,De,Es,It) (October 1994).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Sonic Spinball (USA).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Sonic Spinball (USA).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Virtual Pinball (USA, Europe).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Virtual Pinball (USA, Europe).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Williams Arcade's Greatest Hits (USA).gen",
+      "collection_name": "Sega Genesis",
+      "game_pack": "Sega Genesis",
+      "rom_path": "Williams Arcade's Greatest Hits (USA).gen",
+      "source_pack": "SegaGenesis",
+      "install_collection_name": "Sega Genesis"
+    },
+    {
+      "game_name": "Sonic Spinball (Europe).sms",
+      "collection_name": "Sega Master System",
+      "game_pack": "Sega Master System",
+      "rom_path": "Sonic Spinball (Europe).sms",
+      "source_pack": "SegaMasterSystem",
+      "install_collection_name": "Sega Master System"
+    },
+    {
+      "game_name": "Sega Flipper (Japan, Europe).sg",
+      "collection_name": "Sega SG-1000",
+      "game_pack": "Sega SG-1000",
+      "rom_path": "Sega Flipper (Japan, Europe).sg",
+      "source_pack": "SegaSG-1000",
+      "install_collection_name": "Sega SG-1000"
+    },
+    {
+      "game_name": "Pinball (19xx)(-)[p].dim",
+      "collection_name": "Sharp X68000",
+      "game_pack": "Sharp X68000",
+      "rom_path": "Pinball (19xx)(-)[p].dim",
+      "source_pack": "Sharp X68000",
+      "install_collection_name": "Sharp X68000"
+    },
+    {
+      "game_name": "Pinball Pinball (1990)(Softec).dim",
+      "collection_name": "Sharp X68000",
+      "game_pack": "Sharp X68000",
+      "rom_path": "Pinball Pinball (1990)(Softec).dim",
+      "source_pack": "Sharp X68000",
+      "install_collection_name": "Sharp X68000"
+    },
+    {
+      "game_name": "Arcade's Greatest Hits (USA).smc",
+      "collection_name": "Super Nintendo Entertainment System",
+      "game_pack": "Super Nintendo Entertainment System",
+      "rom_path": "Arcade's Greatest Hits (USA).smc",
+      "source_pack": "SNES",
+      "install_collection_name": "Super Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Arcade's Greatest Hits - The Atari Collection 1 (USA).smc",
+      "collection_name": "Super Nintendo Entertainment System",
+      "game_pack": "Super Nintendo Entertainment System",
+      "rom_path": "Arcade's Greatest Hits - The Atari Collection 1 (USA).smc",
+      "source_pack": "SNES",
+      "install_collection_name": "Super Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Pinball Dreams (USA).smc",
+      "collection_name": "Super Nintendo Entertainment System",
+      "game_pack": "Super Nintendo Entertainment System",
+      "rom_path": "Pinball Dreams (USA).smc",
+      "source_pack": "SNES",
+      "install_collection_name": "Super Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Pinball Fantasies (USA).smc",
+      "collection_name": "Super Nintendo Entertainment System",
+      "game_pack": "Super Nintendo Entertainment System",
+      "rom_path": "Pinball Fantasies (USA).smc",
+      "source_pack": "SNES",
+      "install_collection_name": "Super Nintendo Entertainment System"
+    },
+    {
+      "game_name": "Super Pinball - Behind the Mask (USA).smc",
+      "collection_name": "Super Nintendo Entertainment System",
+      "game_pack": "Super Nintendo Entertainment System",
+      "rom_path": "Super Pinball - Behind the Mask (USA).smc",
+      "source_pack": "SNES",
+      "install_collection_name": "Super Nintendo Entertainment System"
+    }
+  ]
+}

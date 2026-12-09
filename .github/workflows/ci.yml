@@ -1,0 +1,30 @@
+name: PinSauce CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Unit Tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+
+      - name: Generate and Validate Sample Pack
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m pinsauce.cli build-catalog
+          python -m pinsauce.cli generate --out ./out/PinSauce_Pack
+          python -m pinsauce.cli validate --pack ./out/PinSauce_Pack
