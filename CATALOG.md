@@ -1,6 +1,6 @@
 # PinSauce Master Pinball Catalog & Compatibility Database
 
-- **Total Catalog Entries:** 248 (131 One saUCE v2 Manifest + 117 Non-Manifest / Potential / Native)
+- **Total Catalog Entries:** 278 (131 One saUCE v2 Manifest + 147 Non-Manifest / Potential / Native)
 - **Total Emulatable Systems Covered:** 113 (`0` TBD rows)
 - **Test Status Key:** `untested` | `pass` / `playable` | `slow` | `fail` / `incompatible`
 - **CSV / JSON Sources:** `data/pinball_master_catalog.csv`, `data/pinball_master_catalog.json`, `data/system_support_matrix.csv`
@@ -13,7 +13,7 @@
 | Amstrad CPC | yes | yes | lr-cap32 | Caprice32 | `native_playable` | `retroarch_rmp` | `has_titles` | 6 | 0 |
 | Amstrad GX4000 | yes | yes | lr-cap32 | Caprice32 | `native_playable` | `retroarch_rmp` | `has_titles` | 1 | 0 |
 | Apple II | yes | yes | lr-applewin | LinApple / MAME Apple II | `native_playable` | `standalone_or_rmp` | `has_titles` | 0 | 3 |
-| Apple IIgs | no | yes | none | GSplus / MAME | `native_playable` | `standalone_config` | `needs_audit` | 0 | 0 |
+| Apple IIgs | no | yes | none | GSplus / MAME | `native_playable` | `standalone_config` | `has_titles` | 0 | 1 |
 | Atari 2600 | yes | yes | lr-stella2014 / lr-stella | Stella | `native_playable` | `retroarch_rmp` | `has_titles` | 3 | 0 |
 | Atari 5200 | yes | yes | lr-a5200 / lr-atari800 | a5200 / Atari800 | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | Atari 7800 | yes | yes | lr-prosystem | ProSystem | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
@@ -28,13 +28,13 @@
 | BBC Micro | no | yes | none | b-em / MAME | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
 | Classic Macintosh | no | yes | none | BasiliskII / Mini vMac | `native_playable` | `standalone_config` | `has_titles` | 0 | 4 |
 | ColecoVision | yes | yes | lr-gearcoleco / lr-coolcv / lr-bluemsx | Gearcoleco / blueMSX | `native_playable` | `retroarch_rmp` | `has_titles` | 1 | 0 |
-| Commodore 128 | yes | yes | lr-vice_x128 | VICE x128 | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Commodore 128 | yes | yes | lr-vice_x128 | VICE x128 | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
 | Commodore 64 | yes | yes | lr-vice_x64 | VICE x64 | `native_playable` | `retroarch_rmp` | `has_titles` | 4 | 3 |
 | Commodore Amiga | yes | yes | lr-puae2021 / lr-uae4arm / amiberry | PUAE / Amiberry | `native_playable` | `amiberry_or_rmp` | `has_titles` | 22 | 2 |
 | Commodore Amiga CD32 | yes | yes | lr-puae2021 / lr-uae4arm / amiberry | PUAE / Amiberry | `native_playable` | `amiberry_or_rmp` | `has_titles` | 6 | 0 |
 | Commodore CDTV | yes | yes | lr-puae2021 / lr-uae4arm / amiberry | PUAE / Amiberry | `native_playable` | `amiberry_or_rmp` | `has_titles` | 1 | 0 |
 | Commodore PET | yes | yes | lr-vice_xpet | VICE xpet | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
-| Commodore Plus/4 | yes | yes | lr-vice_xplus4 | VICE xplus4 | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Commodore Plus/4 | yes | yes | lr-vice_xplus4 | VICE xplus4 | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
 | Commodore VIC-20 | yes | yes | lr-vice_xvic | VICE xvic | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 3 |
 | Daphne | yes | yes | hypseus (standalone) | Hypseus Singe / Daphne | `native_playable` | `standalone_config` | `verified_zero_pinball` | 0 | 0 |
 | Emerson Arcadia 2001 | yes | yes | lr-mess-arcadia | MESS | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
@@ -72,16 +72,16 @@
 | Nintendo GameCube | no | yes | none | Dolphin (non-RK3328 boards) | `unsupported_on_rk3328` | `standalone_config` | `has_titles` | 0 | 1 |
 | Nintendo Pokemon Mini | yes | yes | lr-pokemini | PokeMini | `native_playable` | `retroarch_rmp` | `has_titles` | 1 | 0 |
 | Nintendo Virtual Boy | yes | yes | lr-vb (Mednafen VB) | Beetle VB | `native_playable` | `retroarch_rmp` | `has_titles` | 2 | 0 |
-| Nintendo Wii / Wii U | no | yes | none | Dolphin / Cemu (non-RK3328) | `unsupported_on_rk3328` | `standalone_config` | `needs_audit` | 0 | 0 |
-| Nokia N-Gage | yes | no | EKA2L1 (n/a on RK3328 One saUCE) | none | `unsupported_on_rk3328` | `standalone_config` | `needs_audit` | 0 | 0 |
+| Nintendo Wii / Wii U | no | yes | none | Dolphin / Cemu (non-RK3328) | `unsupported_on_rk3328` | `standalone_config` | `has_titles` | 0 | 3 |
+| Nokia N-Gage | yes | no | EKA2L1 (n/a on RK3328 One saUCE) | none | `unsupported_on_rk3328` | `standalone_config` | `has_titles` | 0 | 1 |
 | OpenBOR | yes | yes | OpenBOR 7142/6330/7612 | OpenBOR | `native_playable` | `standalone_config` | `verified_zero_pinball` | 0 | 0 |
-| Palm OS | no | yes | none | Mu (libretro) | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Palm OS | no | yes | none | Mu (libretro) | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
 | Panasonic 3DO | yes | yes | lr-opera | Opera | `marginal` | `retroarch_rmp` | `has_titles` | 1 | 2 |
 | Philips CD-i | yes | yes | lr-same_cdi / lr-cdi2015 | SAME CDi | `marginal` | `retroarch_rmp` | `has_titles` | 0 | 1 |
 | PICO-8 | yes | yes | lr-fake08 / lr-retro8 | FAKE-08 / Retro8 / PICO-8 | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
 | PSX Arcade | yes | yes | lr-pcsx_rearmed | PCSX-ReARMed | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | RCA Studio II | yes | yes | lr-mess | MAME / MESS | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
-| SAM Coupe | no | yes | none | SimCoupe | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| SAM Coupe | no | yes | none | SimCoupe | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | Sammy Atomiswave | yes | yes | flycast / lr-flycastvl | Flycast | `marginal` | `standalone_or_rmp` | `verified_zero_pinball` | 0 | 0 |
 | ScummVM | yes | yes | lr-scummvm / scummvm | ScummVM | `native_playable` | `standalone_or_rmp` | `verified_zero_pinball` | 0 | 0 |
 | Sega 32X | yes | yes | lr-picodrive | PicoDrive | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
@@ -96,10 +96,10 @@
 | Sega Saturn | no | yes | none (Yabause dir in appdata only) | Yabause / YabaSanshiro / Beetle Saturn | `marginal` | `retroarch_rmp` | `has_titles` | 0 | 7 |
 | Sega SG-1000 | yes | yes | lr-genesisplusgx | Genesis Plus GX / BlueMSX | `native_playable` | `retroarch_rmp` | `has_titles` | 1 | 0 |
 | Sega Titan Video | yes | yes | lr-mame / lr-kronos / lr-yabause | MAME / Kronos | `marginal` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
-| Sharp X1 | yes | yes | lr-xmil | X Millennium (xmil) | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Sharp X1 | yes | yes | lr-xmil | X Millennium (xmil) | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
 | Sharp X68000 | yes | yes | lr-px68k / lr-px68k_musashi | PX68K | `native_playable` | `retroarch_rmp` | `has_titles` | 2 | 0 |
 | Sinclair ZX Spectrum | yes | yes | lr-fuse | Fuse | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
-| Sinclair ZX81 | yes | yes | lr-81 | EightyOne | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Sinclair ZX81 | yes | yes | lr-81 | EightyOne | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
 | SNK Neo Geo AES | yes | yes | lr-fbneo_neogeo | FBNeo | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | SNK Neo Geo CD | yes | yes | lr-neocd | NeoCD | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | SNK Neo Geo Pocket Color | yes | yes | lr-mednafen_ngp | Beetle NeoPop | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
@@ -107,16 +107,16 @@
 | Sony PlayStation 2 | no | yes | none | PCSX2 / AetherSX2 (non-RK3328 boards) | `unsupported_on_rk3328` | `standalone_config` | `has_titles` | 0 | 6 |
 | Sony PSP | yes | yes | ppsspp (standalone) | PPSSPP | `marginal` | `standalone_or_rmp` | `has_titles` | 0 | 2 |
 | Sony PSP Minis | yes | yes | ppsspp (standalone) | PPSSPP | `native_playable` | `standalone_or_rmp` | `has_titles` | 0 | 2 |
-| Spectravideo | no | yes | none | blueMSX | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Spectravideo | no | yes | none | blueMSX | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
 | Super Nintendo Entertainment System | yes | yes | lr-snes9x / lr-supafaust | Snes9x / ChimeraSNES | `native_playable` | `retroarch_rmp` | `has_titles` | 5 | 3 |
 | Super Nintendo Project NESted MSU1 | yes | yes | lr-snes9x / lr-supafaust | Snes9x | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
-| Tandy Color Computer / Dragon 32 | no | yes | none | XRoar / MAME | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| Tandy TRS-80 | no | yes | none | MAME / sdltrs | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| Tangerine Oric | no | yes | none | Oricutron | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| Thomson MO5 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| Thomson TO7 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| Thomson TO8 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
-| TI 99 | yes | yes | lr-ti99sim | ti99sim | `native_playable` | `retroarch_rmp` | `needs_audit` | 0 | 0 |
+| Tandy Color Computer / Dragon 32 | no | yes | none | XRoar / MAME | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
+| Tandy TRS-80 | no | yes | none | MAME / sdltrs | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
+| Tangerine Oric | no | yes | none | Oricutron | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 3 |
+| Thomson MO5 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
+| Thomson TO7 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 2 |
+| Thomson TO8 | yes | yes | lr-theodore | Theodore | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
+| TI 99 | yes | yes | lr-ti99sim | ti99sim | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 3 |
 | TIC-80 | yes | yes | lr-tic80 | TIC-80 | `native_playable` | `retroarch_rmp` | `has_titles` | 0 | 1 |
 | Uzebox | no | yes | none | Uzem | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
 | VTech CreatiVision | yes | yes | lr-mess | MAME / MESS | `native_playable` | `retroarch_rmp` | `verified_zero_pinball` | 0 | 0 |
@@ -137,6 +137,7 @@
 | `apple_ii_david_s_midnight_magic_apple_ii` | David's Midnight Magic (Apple II) | Apple II | no | yes | yes | LinApple / AppleWin | `LShift` / `RShift` / `Space` | `planned` | `untested` | `untested` |
 | `apple_ii_pinball_construction_set_apple_i` | Pinball Construction Set (Apple II) | Apple II | no | yes | yes | LinApple / AppleWin | `LShift` / `RShift` / `Space` | `planned` | `untested` | `untested` |
 | `apple_ii_raster_blaster_apple_ii` | Raster Blaster (Apple II) | Apple II | no | yes | yes | LinApple / AppleWin | `LShift` / `RShift` / `Space` | `planned` | `untested` | `untested` |
+| `apple_iigs_pinball_wizard_apple_iigs` | Pinball Wizard (Apple IIgs) | Apple IIgs | no | no | yes | GSplus | `LShift` / `RShift` / `Space` | `standalone_config` | `untested` | `untested` |
 | `atari_2600_bumper_bash` | Bumper Bash | Atari 2600 | yes | yes | yes | Stella | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `atari_2600_midnight_magic` | Midnight Magic | Atari 2600 | yes | yes | yes | Stella | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `atari_2600_video_pinball` | Video Pinball | Atari 2600 | yes | yes | yes | Stella | `left` / `b` / `down` | `planned` | `untested` | `untested` |
@@ -163,6 +164,7 @@
 | `classic_macintosh_loony_labyrinth_classic_mac` | Loony Labyrinth (Classic Mac) | Classic Macintosh | no | no | yes | BasiliskII / Mini vMac | `LShift` / `RShift` / `Space` | `standalone_config` | `untested` | `untested` |
 | `classic_macintosh_tristan_classic_mac` | Tristan (Classic Mac) | Classic Macintosh | no | no | yes | BasiliskII / Mini vMac | `LShift` / `RShift` / `Space` | `standalone_config` | `untested` | `untested` |
 | `colecovision_flipper_slipper` | Flipper Slipper | ColecoVision | yes | yes | yes | Gearcoleco | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `commodore_128_arcade_fever_128` | Arcade Fever 128 | Commodore 128 | no | yes | yes | VICE x128 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_64_3_d_pinball_pinball_power` | 3-D Pinball - Pinball Power | Commodore 64 | yes | yes | yes | VICE x64 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_64_david_s_midnight_magic` | David's Midnight Magic | Commodore 64 | yes | yes | yes | VICE x64 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_64_pinball_spectacular` | Pinball Spectacular | Commodore 64 | yes | yes | yes | VICE x64 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
@@ -201,6 +203,8 @@
 | `commodore_amiga_cd_pinballillusions_v2_2_cd32` | PinballIllusions_v2.2_CD32 | Commodore Amiga CD32 | yes | yes | yes | PUAE 2021 / Amiberry | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
 | `commodore_amiga_cd_thomasthetankenginepinball_v1_2` | ThomasTheTankEnginePinball_v1.2_CD32 | Commodore Amiga CD32 | yes | yes | yes | PUAE 2021 / Amiberry | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
 | `commodore_cdtv_powerpinball_v1_1_cdtv` | PowerPinball_v1.1_CDTV | Commodore CDTV | yes | yes | yes | PUAE 2021 / Amiberry | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
+| `commodore_plus_4_flipper_commodore_plus_4` | Flipper (Commodore Plus/4) | Commodore Plus/4 | no | yes | yes | VICE xplus4 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `commodore_plus_4_pinball_commodore_plus_4` | Pinball (Commodore Plus/4) | Commodore Plus/4 | no | yes | yes | VICE xplus4 | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_vic_20_pinball_commodore_vic_20` | Pinball (Commodore VIC-20) | Commodore VIC-20 | no | yes | yes | VICE xvic | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_vic_20_pinball_spectacular_vic_20` | Pinball Spectacular (VIC-20) | Commodore VIC-20 | no | yes | yes | VICE xvic | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `commodore_vic_20_video_vermin_vic_20` | Video Vermin (VIC-20) | Commodore VIC-20 | no | yes | yes | VICE xvic | `left` / `b` / `down` | `planned` | `untested` | `untested` |
@@ -307,6 +311,12 @@
 | `nintendo_pokemon_m_pokemon_pinball_mini` | Pokemon Pinball Mini | Nintendo Pokemon Mini | yes | yes | yes | PokeMini | `left` / `a` / `down` | `planned` | `untested` | `untested` |
 | `nintendo_virtual_b_galactic_pinball` | Galactic Pinball | Nintendo Virtual Boy | yes | yes | yes | Mednafen VB | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `nintendo_virtual_b_space_pinball` | Space Pinball | Nintendo Virtual Boy | yes | yes | yes | Mednafen VB | `l` / `r` / `down` | `planned` | `untested` | `untested` |
+| `nintendo_wii_wii_u_pinball_hall_of_fame_the_gottlie` | Pinball Hall of Fame: The Gottlieb Collection (Wii) | Nintendo Wii / Wii U | no | no | yes | Dolphin / Cemu | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
+| `nintendo_wii_wii_u_pinball_hall_of_fame_the_william` | Pinball Hall of Fame: The Williams Collection (Wii) | Nintendo Wii / Wii U | no | no | yes | Dolphin / Cemu | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
+| `nintendo_wii_wii_u_zen_pinball_2_wii_u` | Zen Pinball 2 (Wii U) | Nintendo Wii / Wii U | no | no | yes | Dolphin / Cemu | `l` / `r` / `down` | `standalone_config` | `untested` | `untested` |
+| `nokia_n_gage_mile_high_pinball_n_gage` | Mile High Pinball (N-Gage) | Nokia N-Gage | no | yes | no | EKA2L1 | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `palm_os_9_ball_pinball_palm_os` | 9-Ball Pinball (Palm OS) | Palm OS | no | no | yes | Mu | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `palm_os_bounty_hunter_2099_pinball_palm` | Bounty Hunter 2099 Pinball (Palm OS) | Palm OS | no | no | yes | Mu | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `panasonic_3do_battle_pinball` | Battle Pinball | Panasonic 3DO | yes | yes | yes | Opera | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `panasonic_3do_pataank_3do` | PaTaank! (3DO) | Panasonic 3DO | no | yes | yes | Opera | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `panasonic_3do_real_pinball_3do` | Real Pinball (3DO) | Panasonic 3DO | no | yes | yes | Opera | `l` / `r` / `down` | `planned` | `untested` | `untested` |
@@ -334,9 +344,13 @@
 | `sega_saturn_pinball_graffiti_saturn` | Pinball Graffiti (Saturn) | Sega Saturn | no | no | yes | Yabause / Beetle Saturn | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sega_saturn_true_pinball_saturn` | True Pinball (Saturn) | Sega Saturn | no | no | yes | Yabause / Beetle Saturn | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sega_sg_1000_sega_flipper` | Sega Flipper | Sega SG-1000 | yes | yes | yes | Genesis Plus GX | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `sharp_x1_extra_pinball_sharp_x1` | Extra Pinball (Sharp X1) | Sharp X1 | no | yes | yes | xmil | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `sharp_x1_pinball_sharp_x1` | Pinball (Sharp X1) | Sharp X1 | no | yes | yes | xmil | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `sharp_x68000_pinball_pinball` | Pinball Pinball | Sharp X68000 | yes | yes | yes | PX68K | `left` / `right` / `down` | `planned` | `untested` | `untested` |
 | `sharp_x68000_pinball_p` | Pinball[p] | Sharp X68000 | yes | yes | yes | PX68K | `left` / `right` / `down` | `planned` | `untested` | `untested` |
 | `sinclair_zx_spectr_advanced_pinball_simulator_zx_sp` | Advanced Pinball Simulator (ZX Spectrum) | Sinclair ZX Spectrum | no | yes | yes | fuse | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `sinclair_zx81_pinball_zx81` | Pinball (ZX81) | Sinclair ZX81 | no | yes | yes | EightyOne | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `sinclair_zx81_pinball_2_zx81` | Pinball 2 (ZX81) | Sinclair ZX81 | no | yes | yes | EightyOne | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `sony_playstation_austin_powers_pinball_ps1` | Austin Powers Pinball (PS1) | Sony PlayStation | unindexed_pack | yes | yes | PCSX-ReARMed | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sony_playstation_dragon_beat_legend_of_pinball_ps` | Dragon Beat: Legend of Pinball (PS1) | Sony PlayStation | unindexed_pack | yes | yes | PCSX-ReARMed | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sony_playstation_elemental_pinball_ps1` | Elemental Pinball (PS1) | Sony PlayStation | unindexed_pack | yes | yes | PCSX-ReARMed | `l` / `r` / `down` | `planned` | `untested` | `untested` |
@@ -366,6 +380,7 @@
 | `sony_psp_pinball_hall_of_fame_the_william` | Pinball Hall of Fame: The Williams Collection (PSP) | Sony PSP | unindexed_pack | yes | yes | PPSSPP | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sony_psp_minis_pinball_dreams_psp_mini` | Pinball Dreams (PSP Mini) | Sony PSP Minis | unindexed_pack | yes | yes | PPSSPP | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `sony_psp_minis_pinball_fantasies_psp_mini` | Pinball Fantasies (PSP Mini) | Sony PSP Minis | unindexed_pack | yes | yes | PPSSPP | `l` / `r` / `down` | `planned` | `untested` | `untested` |
+| `spectravideo_flipper_slipper_spectravideo` | Flipper Slipper (Spectravideo) | Spectravideo | no | no | yes | blueMSX | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `super_nintendo_ent_arcade_s_greatest_hits` | Arcade's Greatest Hits | Super Nintendo Entertainment System | yes | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `super_nintendo_ent_arcade_s_greatest_hits_the_atari` | Arcade's Greatest Hits - The Atari Collection 1 | Super Nintendo Entertainment System | yes | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `super_nintendo_ent_pinball_dreams` | Pinball Dreams | Super Nintendo Entertainment System | yes | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
@@ -374,4 +389,19 @@
 | `super_nintendo_ent_battle_pinball_sfc` | Battle Pinball (SFC) | Super Nintendo Entertainment System | no | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `super_nintendo_ent_jaki_crush_sfc` | Jaki Crush (SFC) | Super Nintendo Entertainment System | no | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
 | `super_nintendo_ent_super_pinball_ii_the_amazing_ody` | Super Pinball II: The Amazing Odyssey | Super Nintendo Entertainment System | no | yes | yes | Snes9x | `l` / `r` / `down` | `planned` | `untested` | `untested` |
+| `tandy_color_comput_pinball_coco_dragon_32` | Pinball (CoCo / Dragon 32) | Tandy Color Computer / Dragon 32 | no | no | yes | XRoar | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tandy_color_comput_pinball_factory_coco` | Pinball Factory (CoCo) | Tandy Color Computer / Dragon 32 | no | no | yes | XRoar | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tandy_trs_80_paddle_pinball_trs_80` | Paddle Pinball (TRS-80) | Tandy TRS-80 | no | no | yes | MAME / sdltrs | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tandy_trs_80_trs_80_pinball_model_i` | TRS-80 Pinball (Model I) | Tandy TRS-80 | no | no | yes | MAME / sdltrs | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tangerine_oric_cobra_pinball_oric` | Cobra Pinball (Oric) | Tangerine Oric | no | no | yes | Oricutron | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tangerine_oric_flipper_oric` | Flipper (Oric) | Tangerine Oric | no | no | yes | Oricutron | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `tangerine_oric_macadam_bumper_oric` | Macadam Bumper (Oric) | Tangerine Oric | no | no | yes | Oricutron | `left` / `b` / `down` | `standalone_config` | `untested` | `untested` |
+| `thomson_mo5_flipper_thomson_mo5` | Flipper (Thomson MO5) | Thomson MO5 | no | yes | yes | Theodore | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `thomson_mo5_macadam_bumper_thomson_mo5` | Macadam Bumper (Thomson MO5) | Thomson MO5 | no | yes | yes | Theodore | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `thomson_to7_flipper_thomson_to7` | Flipper (Thomson TO7) | Thomson TO7 | no | yes | yes | Theodore | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `thomson_to7_macadam_bumper_thomson_to7` | Macadam Bumper (Thomson TO7) | Thomson TO7 | no | yes | yes | Theodore | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `thomson_to8_macadam_bumper_thomson_to8` | Macadam Bumper (Thomson TO8) | Thomson TO8 | no | yes | yes | Theodore | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `ti_99_micro_pinball_ti_99_4a` | Micro Pinball (TI-99/4A) | TI 99 | no | yes | yes | ti99sim | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `ti_99_micro_pinball_ii_ti_99_4a` | Micro Pinball II (TI-99/4A) | TI 99 | no | yes | yes | ti99sim | `left` / `b` / `down` | `planned` | `untested` | `untested` |
+| `ti_99_pinball_99_ti_99_4a` | Pinball 99 (TI-99/4A) | TI 99 | no | yes | yes | ti99sim | `left` / `b` / `down` | `planned` | `untested` | `untested` |
 | `tic_80_bytepinball_tic_80_homebrew_audi` | BytePinball / TIC-80 Homebrew Audit | TIC-80 | no | yes | yes | TIC-80 | `left` / `b` / `down` | `planned` | `untested` | `untested` |

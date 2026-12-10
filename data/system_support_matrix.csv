@@ -3,7 +3,7 @@ Acorn Archimedes / Adventure Game Studio / ResidualVM,,ags,no,yes,none,AGS / Res
 Amstrad CPC,AmstradCPC,amstradcpc,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,6,0
 Amstrad GX4000,AmstradGX4000,gx4000,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,1,0
 Apple II,,apple2,yes,yes,lr-applewin,LinApple / MAME Apple II,LinApple / AppleWin,native_playable,standalone_or_rmp,has_titles,0,3
-Apple IIgs,,apple2gs,no,yes,none,GSplus / MAME,GSplus,native_playable,standalone_config,needs_audit,0,0
+Apple IIgs,,apple2gs,no,yes,none,GSplus / MAME,GSplus,native_playable,standalone_config,has_titles,0,1
 Atari 2600,Atari2600,atari2600,yes,yes,lr-stella2014 / lr-stella,Stella,Stella,native_playable,retroarch_rmp,has_titles,3,0
 Atari 5200,Atari5200,atari5200,yes,yes,lr-a5200 / lr-atari800,a5200 / Atari800,a5200 / Atari800,native_playable,retroarch_rmp,verified_zero_pinball,0,0
 Atari 7800,Atari7800,atari7800,yes,yes,lr-prosystem,ProSystem,ProSystem,native_playable,retroarch_rmp,has_titles,0,1
@@ -18,13 +18,13 @@ Bandai Wonderswan Color,BandaiWonderswanColor,wswanc,yes,yes,lr-mednafen_wswan,B
 BBC Micro,,bbcmicro,no,yes,none,b-em / MAME,b-em / MAME,native_playable,retroarch_rmp,has_titles,0,2
 Classic Macintosh,,macintosh,no,yes,none,BasiliskII / Mini vMac,BasiliskII / Mini vMac,native_playable,standalone_config,has_titles,0,4
 ColecoVision,ColecoVision,colecovision,yes,yes,lr-gearcoleco / lr-coolcv / lr-bluemsx,Gearcoleco / blueMSX,Gearcoleco,native_playable,retroarch_rmp,has_titles,1,0
-Commodore 128,,c128,yes,yes,lr-vice_x128,VICE x128,VICE x128,native_playable,retroarch_rmp,needs_audit,0,0
+Commodore 128,,c128,yes,yes,lr-vice_x128,VICE x128,VICE x128,native_playable,retroarch_rmp,has_titles,0,1
 Commodore 64,Commodore64,c64,yes,yes,lr-vice_x64,VICE x64,VICE x64,native_playable,retroarch_rmp,has_titles,4,3
 Commodore Amiga,CommodoreAmiga,amiga1200,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,22,2
 Commodore Amiga CD32,CommodoreAmigaCD32,amigacd32,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,6,0
 Commodore CDTV,CommodoreCDTV,amigacdtv,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,1,0
 Commodore PET,,cpet,yes,yes,lr-vice_xpet,VICE xpet,VICE xpet,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Commodore Plus/4,,cplus,yes,yes,lr-vice_xplus4,VICE xplus4,VICE xplus4,native_playable,retroarch_rmp,needs_audit,0,0
+Commodore Plus/4,,cplus,yes,yes,lr-vice_xplus4,VICE xplus4,VICE xplus4,native_playable,retroarch_rmp,has_titles,0,2
 Commodore VIC-20,CommodoreVIC-20,c20,yes,yes,lr-vice_xvic,VICE xvic,VICE xvic,native_playable,retroarch_rmp,has_titles,0,3
 Daphne,Daphne,daphne,yes,yes,hypseus (standalone),Hypseus Singe / Daphne,Hypseus,native_playable,standalone_config,verified_zero_pinball,0,0
 Emerson Arcadia 2001,EmersonArcadia2001,mess,yes,yes,lr-mess-arcadia,MESS,MESS 2015 (Arcadia),native_playable,retroarch_rmp,verified_zero_pinball,0,0
@@ -62,16 +62,16 @@ Nintendo Game Boy Color,NintendoGameBoyColor,gbc,yes,yes,lr-gambatte / lr-mgba,G
 Nintendo GameCube,,gc,no,yes,none,Dolphin (non-RK3328 boards),Dolphin,unsupported_on_rk3328,standalone_config,has_titles,0,1
 Nintendo Pokemon Mini,NintendoPokemonMini,pokemini,yes,yes,lr-pokemini,PokeMini,PokeMini,native_playable,retroarch_rmp,has_titles,1,0
 Nintendo Virtual Boy,NintendoVirtualBoy,virtualboy,yes,yes,lr-vb (Mednafen VB),Beetle VB,Mednafen VB,native_playable,retroarch_rmp,has_titles,2,0
-Nintendo Wii / Wii U,,wii,no,yes,none,Dolphin / Cemu (non-RK3328),Dolphin / Cemu,unsupported_on_rk3328,standalone_config,needs_audit,0,0
-Nokia N-Gage,,misc,yes,no,EKA2L1 (n/a on RK3328 One saUCE),none,EKA2L1,unsupported_on_rk3328,standalone_config,needs_audit,0,0
+Nintendo Wii / Wii U,,wii,no,yes,none,Dolphin / Cemu (non-RK3328),Dolphin / Cemu,unsupported_on_rk3328,standalone_config,has_titles,0,3
+Nokia N-Gage,,misc,yes,no,EKA2L1 (n/a on RK3328 One saUCE),none,EKA2L1,unsupported_on_rk3328,standalone_config,has_titles,0,1
 OpenBOR,OpenBOR,openbor,yes,yes,OpenBOR 7142/6330/7612,OpenBOR,OpenBOR,native_playable,standalone_config,verified_zero_pinball,0,0
-Palm OS,,palm,no,yes,none,Mu (libretro),Mu,native_playable,retroarch_rmp,needs_audit,0,0
+Palm OS,,palm,no,yes,none,Mu (libretro),Mu,native_playable,retroarch_rmp,has_titles,0,2
 Panasonic 3DO,Panasonic3DO,3do,yes,yes,lr-opera,Opera,Opera,marginal,retroarch_rmp,has_titles,1,2
 Philips CD-i,PhilipsCD-i,cdi,yes,yes,lr-same_cdi / lr-cdi2015,SAME CDi,SAME CDi (lr-same_cdi),marginal,retroarch_rmp,has_titles,0,1
 PICO-8,PICO-8,tic80,yes,yes,lr-fake08 / lr-retro8,FAKE-08 / Retro8 / PICO-8,FAKE-08 / Retro8,native_playable,retroarch_rmp,has_titles,0,1
 PSX Arcade,PSX Arcade,arcade,yes,yes,lr-pcsx_rearmed,PCSX-ReARMed,PCSX-ReARMed,native_playable,retroarch_rmp,verified_zero_pinball,0,0
 RCA Studio II,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-SAM Coupe,,samcoupe,no,yes,none,SimCoupe,SimCoupe,native_playable,retroarch_rmp,needs_audit,0,0
+SAM Coupe,,samcoupe,no,yes,none,SimCoupe,SimCoupe,native_playable,retroarch_rmp,verified_zero_pinball,0,0
 Sammy Atomiswave,Sammy Atomiswave,atomiswave,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,marginal,standalone_or_rmp,verified_zero_pinball,0,0
 ScummVM,ScummVM,scummvm,yes,yes,lr-scummvm / scummvm,ScummVM,ScummVM,native_playable,standalone_or_rmp,verified_zero_pinball,0,0
 Sega 32X,Sega32X,sega32x,yes,yes,lr-picodrive,PicoDrive,PicoDrive,native_playable,retroarch_rmp,verified_zero_pinball,0,0
@@ -86,10 +86,10 @@ Sega NAOMI,Sega Naomi,naomi,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,margi
 Sega Saturn,,segasaturn,no,yes,none (Yabause dir in appdata only),Yabause / YabaSanshiro / Beetle Saturn,Yabause / Beetle Saturn,marginal,retroarch_rmp,has_titles,0,7
 Sega SG-1000,SegaSG-1000,sg1000,yes,yes,lr-genesisplusgx,Genesis Plus GX / BlueMSX,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,1,0
 Sega Titan Video,SegaTitanVideo,arcade,yes,yes,lr-mame / lr-kronos / lr-yabause,MAME / Kronos,MAME / Yabause (ST-V),marginal,retroarch_rmp,verified_zero_pinball,0,0
-Sharp X1,SharpX1,x1,yes,yes,lr-xmil,X Millennium (xmil),xmil,native_playable,retroarch_rmp,needs_audit,0,0
+Sharp X1,SharpX1,x1,yes,yes,lr-xmil,X Millennium (xmil),xmil,native_playable,retroarch_rmp,has_titles,0,2
 Sharp X68000,Sharp X68000,x68000,yes,yes,lr-px68k / lr-px68k_musashi,PX68K,PX68K,native_playable,retroarch_rmp,has_titles,2,0
 Sinclair ZX Spectrum,SinclairZXSpectrum,zxspectrum,yes,yes,lr-fuse,Fuse,fuse,native_playable,retroarch_rmp,has_titles,0,1
-Sinclair ZX81,,zx81,yes,yes,lr-81,EightyOne,EightyOne,native_playable,retroarch_rmp,needs_audit,0,0
+Sinclair ZX81,,zx81,yes,yes,lr-81,EightyOne,EightyOne,native_playable,retroarch_rmp,has_titles,0,2
 SNK Neo Geo AES,,neogeo,yes,yes,lr-fbneo_neogeo,FBNeo,FinalBurn Neo (Neo Geo),native_playable,retroarch_rmp,verified_zero_pinball,0,0
 SNK Neo Geo CD,SNKNeoGeoCD,neogeocd,yes,yes,lr-neocd,NeoCD,NeoCD,native_playable,retroarch_rmp,verified_zero_pinball,0,0
 SNK Neo Geo Pocket Color,SNKNeoGeoPocketColor,ngpc,yes,yes,lr-mednafen_ngp,Beetle NeoPop,Beetle NeoPop,native_playable,retroarch_rmp,verified_zero_pinball,0,0
@@ -97,16 +97,16 @@ Sony PlayStation,SonyPlaystation,psx,yes,yes,lr-pcsx_rearmed / lr-swanstation,PC
 Sony PlayStation 2,,ps2,no,yes,none,PCSX2 / AetherSX2 (non-RK3328 boards),PCSX2 / AetherSX2,unsupported_on_rk3328,standalone_config,has_titles,0,6
 Sony PSP,SonyPSP,psp,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,marginal,standalone_or_rmp,has_titles,0,2
 Sony PSP Minis,SonyPSPMinis,pspminis,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,native_playable,standalone_or_rmp,has_titles,0,2
-Spectravideo,,spectravideo,no,yes,none,blueMSX,blueMSX,native_playable,retroarch_rmp,needs_audit,0,0
+Spectravideo,,spectravideo,no,yes,none,blueMSX,blueMSX,native_playable,retroarch_rmp,has_titles,0,1
 Super Nintendo Entertainment System,SNES,snes,yes,yes,lr-snes9x / lr-supafaust,Snes9x / ChimeraSNES,Snes9x,native_playable,retroarch_rmp,has_titles,5,3
 Super Nintendo Project NESted MSU1,SNESProjNested,satellaview,yes,yes,lr-snes9x / lr-supafaust,Snes9x,Snes9x / Supafaust,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Tandy Color Computer / Dragon 32,,coco,no,yes,none,XRoar / MAME,XRoar,native_playable,retroarch_rmp,needs_audit,0,0
-Tandy TRS-80,,trs-80,no,yes,none,MAME / sdltrs,MAME / sdltrs,native_playable,retroarch_rmp,needs_audit,0,0
-Tangerine Oric,,oric,no,yes,none,Oricutron,Oricutron,native_playable,retroarch_rmp,needs_audit,0,0
-Thomson MO5,ThompsonM05,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,needs_audit,0,0
-Thomson TO7,ThompsonT07,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,needs_audit,0,0
-Thomson TO8,ThompsonT08,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,needs_audit,0,0
-TI 99,,ti99,yes,yes,lr-ti99sim,ti99sim,ti99sim,native_playable,retroarch_rmp,needs_audit,0,0
+Tandy Color Computer / Dragon 32,,coco,no,yes,none,XRoar / MAME,XRoar,native_playable,retroarch_rmp,has_titles,0,2
+Tandy TRS-80,,trs-80,no,yes,none,MAME / sdltrs,MAME / sdltrs,native_playable,retroarch_rmp,has_titles,0,2
+Tangerine Oric,,oric,no,yes,none,Oricutron,Oricutron,native_playable,retroarch_rmp,has_titles,0,3
+Thomson MO5,ThompsonM05,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2
+Thomson TO7,ThompsonT07,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2
+Thomson TO8,ThompsonT08,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,1
+TI 99,,ti99,yes,yes,lr-ti99sim,ti99sim,ti99sim,native_playable,retroarch_rmp,has_titles,0,3
 TIC-80,TIC-80,tic80,yes,yes,lr-tic80,TIC-80,TIC-80,native_playable,retroarch_rmp,has_titles,0,1
 Uzebox,,uzebox,no,yes,none,Uzem,Uzem,native_playable,retroarch_rmp,verified_zero_pinball,0,0
 VTech CreatiVision,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0

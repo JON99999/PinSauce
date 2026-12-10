@@ -70,9 +70,9 @@
     "preferred_core_or_engine": "GSplus",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "standalone_config",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1"
   },
   {
     "system": "Atari 2600",
@@ -295,9 +295,9 @@
     "preferred_core_or_engine": "VICE x128",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1"
   },
   {
     "system": "Commodore 64",
@@ -385,9 +385,9 @@
     "preferred_core_or_engine": "VICE xplus4",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Commodore VIC-20",
@@ -955,9 +955,9 @@
     "preferred_core_or_engine": "Dolphin / Cemu",
     "rk3328_viability": "unsupported_on_rk3328",
     "mapping_mechanism": "standalone_config",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "3"
   },
   {
     "system": "Nokia N-Gage",
@@ -970,9 +970,9 @@
     "preferred_core_or_engine": "EKA2L1",
     "rk3328_viability": "unsupported_on_rk3328",
     "mapping_mechanism": "standalone_config",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1"
   },
   {
     "system": "OpenBOR",
@@ -1000,9 +1000,9 @@
     "preferred_core_or_engine": "Mu",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Panasonic 3DO",
@@ -1090,7 +1090,7 @@
     "preferred_core_or_engine": "SimCoupe",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
     "potential_pinball_count": "0"
   },
@@ -1315,9 +1315,9 @@
     "preferred_core_or_engine": "xmil",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Sharp X68000",
@@ -1360,9 +1360,9 @@
     "preferred_core_or_engine": "EightyOne",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "SNK Neo Geo AES",
@@ -1480,9 +1480,9 @@
     "preferred_core_or_engine": "blueMSX",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1"
   },
   {
     "system": "Super Nintendo Entertainment System",
@@ -1525,9 +1525,9 @@
     "preferred_core_or_engine": "XRoar",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Tandy TRS-80",
@@ -1540,9 +1540,9 @@
     "preferred_core_or_engine": "MAME / sdltrs",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Tangerine Oric",
@@ -1555,9 +1555,9 @@
     "preferred_core_or_engine": "Oricutron",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "3"
   },
   {
     "system": "Thomson MO5",
@@ -1570,9 +1570,9 @@
     "preferred_core_or_engine": "Theodore",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Thomson TO7",
@@ -1585,9 +1585,9 @@
     "preferred_core_or_engine": "Theodore",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "2"
   },
   {
     "system": "Thomson TO8",
@@ -1600,9 +1600,9 @@
     "preferred_core_or_engine": "Theodore",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1"
   },
   {
     "system": "TI 99",
@@ -1615,9 +1615,9 @@
     "preferred_core_or_engine": "ti99sim",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "needs_audit",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "3"
   },
   {
     "system": "TIC-80",

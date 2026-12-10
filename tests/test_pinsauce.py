@@ -24,16 +24,20 @@ class PinSauceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             tmp_path = Path(td)
             entries, sys_rows = build_master_catalog(SNAPSHOT_PATH)
-            self.assertGreaterEqual(len(entries), 230)
+            self.assertGreaterEqual(len(entries), 275)
             self.assertGreaterEqual(len(sys_rows), 100)
             self.assertTrue(any(e.in_onesauce_manifest == "yes" for e in entries))
             self.assertTrue(any(e.in_onesauce_manifest == "no" for e in entries))
             self.assertTrue(any(e.in_onesauce_manifest == "unindexed_pack" for e in entries))
 
-            # Zero TBD cores allowed; every system row must carry RK3328 viability and catalog status.
+            # Zero TBD cores and zero needs_audit rows allowed.
             self.assertFalse(any(r["preferred_core_or_engine"] == "TBD" for r in sys_rows))
+            self.assertFalse(any(r["pinball_catalog_status"] == "needs_audit" for r in sys_rows))
             self.assertTrue(all(r["rk3328_viability"] in {"native_playable", "marginal", "unsupported_on_rk3328"} for r in sys_rows))
-            self.assertTrue(all(r["pinball_catalog_status"] in {"has_titles", "verified_zero_pinball", "needs_audit"} for r in sys_rows))
+            self.assertTrue(all(r["pinball_catalog_status"] in {"has_titles", "verified_zero_pinball"} for r in sys_rows))
+
+            sam_row = next(r for r in sys_rows if r["system"] == "SAM Coupe")
+            self.assertEqual(sam_row["pinball_catalog_status"], "verified_zero_pinball")
 
             ids = [e.game_id for e in entries]
             self.assertEqual(len(ids), len(set(ids)))
