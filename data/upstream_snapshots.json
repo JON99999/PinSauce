@@ -1240,14 +1240,6 @@
       "install_collection_name": "Sega Genesis"
     },
     {
-      "game_name": "Williams Arcade's Greatest Hits (USA).gen",
-      "collection_name": "Sega Genesis",
-      "game_pack": "Sega Genesis",
-      "rom_path": "Williams Arcade's Greatest Hits (USA).gen",
-      "source_pack": "SegaGenesis",
-      "install_collection_name": "Sega Genesis"
-    },
-    {
       "game_name": "Sonic Spinball (Europe).sms",
       "collection_name": "Sega Master System",
       "game_pack": "Sega Master System",
@@ -1278,22 +1270,6 @@
       "rom_path": "Pinball Pinball (1990)(Softec).dim",
       "source_pack": "Sharp X68000",
       "install_collection_name": "Sharp X68000"
-    },
-    {
-      "game_name": "Arcade's Greatest Hits (USA).smc",
-      "collection_name": "Super Nintendo Entertainment System",
-      "game_pack": "Super Nintendo Entertainment System",
-      "rom_path": "Arcade's Greatest Hits (USA).smc",
-      "source_pack": "SNES",
-      "install_collection_name": "Super Nintendo Entertainment System"
-    },
-    {
-      "game_name": "Arcade's Greatest Hits - The Atari Collection 1 (USA).smc",
-      "collection_name": "Super Nintendo Entertainment System",
-      "game_pack": "Super Nintendo Entertainment System",
-      "rom_path": "Arcade's Greatest Hits - The Atari Collection 1 (USA).smc",
-      "source_pack": "SNES",
-      "install_collection_name": "Super Nintendo Entertainment System"
     },
     {
       "game_name": "Pinball Dreams (USA).smc",

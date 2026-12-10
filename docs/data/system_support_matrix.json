@@ -12,7 +12,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Amstrad CPC",
@@ -27,7 +32,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "6",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad)."
   },
   {
     "system": "Amstrad GX4000",
@@ -42,7 +52,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 GX4000 Super Pinball Magic requires Model=6128+ + VKBD via Select fallback."
   },
   {
     "system": "Apple II",
@@ -57,7 +72,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect lr-applewin / LinApple options on K:\\ & LU for LShift/RShift/Space & paddle/keyboard coverage."
   },
   {
     "system": "Apple IIgs",
@@ -72,7 +92,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect GSplus / MAME keyboard/mouse requirements on LU."
   },
   {
     "system": "Atari 2600",
@@ -87,7 +112,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "3",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Atari 5200",
@@ -102,7 +132,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Atari800 supports ATARI 5200 Joystick keypad binds + Virtual keyboard RetroPad descriptor; COLLISION: move OPTION off L1."
   },
   {
     "system": "Atari 7800",
@@ -117,7 +152,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Atari 800",
@@ -132,7 +172,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "10",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space)."
   },
   {
     "system": "Atari Jaguar",
@@ -147,7 +192,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Verify on puck whether BigPEmu table-select/pause needs Jaguar 12-key keypad (*, #, 1-9) beyond A/B/C/D-Pad + Pro L/R."
   },
   {
     "system": "Atari Jaguar CD",
@@ -162,7 +212,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Shares Jaguar 12-key keypad / ProController profile (verified_zero_pinball)."
   },
   {
     "system": "Atari Lynx",
@@ -177,7 +232,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Atari ST",
@@ -192,7 +252,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect HatariB/Hatari core options & keymapper on K:\\ for VKBD toggle and L2/R2 keyboard/joystick binds."
   },
   {
     "system": "Bally Astrocade",
@@ -207,7 +272,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Bandai Wonderswan",
@@ -222,7 +292,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Bandai Wonderswan Color",
@@ -237,7 +312,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "BBC Micro",
@@ -252,7 +332,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect b-em / MAME keymapper & VKBD on LU for BBC Micro Video Pinball / Micro Ball."
   },
   {
     "system": "Classic Macintosh",
@@ -267,7 +352,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "4"
+    "potential_pinball_count": "4",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth."
   },
   {
     "system": "ColecoVision",
@@ -282,7 +372,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "retropad_keypad_only",
+    "vkbd_or_keypad_hotkey_note": "K:\\ Gearcoleco exposes Keypad 0..9, *, # RetroPad descriptors (no built-in VKBD); map digits 1-4 to top-panel buttons. COLLISION on blueMSX (LU): digits 1-8 overwrite X/Y/R/L/R2/L2."
   },
   {
     "system": "Commodore 128",
@@ -297,7 +392,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds."
   },
   {
     "system": "Commodore 64",
@@ -312,7 +412,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "4",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save)."
   },
   {
     "system": "Commodore Amiga",
@@ -327,7 +432,12 @@
     "mapping_mechanism": "amiberry_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "22",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "5",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck."
   },
   {
     "system": "Commodore Amiga CD32",
@@ -342,7 +452,12 @@
     "mapping_mechanism": "amiberry_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "6",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers."
   },
   {
     "system": "Commodore CDTV",
@@ -357,7 +472,12 @@
     "mapping_mechanism": "amiberry_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 Select VKBD + .opt puae_mapper_* binds (prefer Amiga/CD32 over CDTV where both exist)."
   },
   {
     "system": "Commodore PET",
@@ -372,7 +492,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds (verified_zero_pinball)."
   },
   {
     "system": "Commodore Plus/4",
@@ -387,7 +512,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds."
   },
   {
     "system": "Commodore VIC-20",
@@ -402,7 +532,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + per-game .opt vice_mapper_* binds."
   },
   {
     "system": "Daphne",
@@ -417,7 +552,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Emerson Arcadia 2001",
@@ -432,7 +572,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Entex Adventure Vision",
@@ -447,7 +592,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Epoch Super Cassette Vision",
@@ -462,7 +612,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Fairchild Channel F",
@@ -477,7 +632,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "retropad_keypad_only",
+    "vkbd_or_keypad_hotkey_note": "FreeChaF maps console keys 1-4 (TIME/MODE/HOLD/START) to RetroPad Start/Select/face buttons (Pinball Challenge requires console 4 START on 'G?' prompt). Verify shaft twist/push on puck."
   },
   {
     "system": "GCE Vectrex",
@@ -492,7 +652,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Incredible Eagle",
@@ -507,7 +672,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Jukebox",
@@ -522,7 +692,12 @@
     "mapping_mechanism": "non_emulator_media",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Magnavox Odyssey 2",
@@ -537,7 +712,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "O2EM includes built-in transparent VKBD ('Show/Hide Virtual Keyboard' + o2em_vkb_transparency) for membrane keypad game-select prompts (e.g., pressing '1' to start)."
   },
   {
     "system": "MAME",
@@ -552,7 +732,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "10",
-    "potential_pinball_count": "7"
+    "potential_pinball_count": "8",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Mattel Intellivision",
@@ -567,7 +752,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_mini_keypad_hotkey",
+    "emulator_vkbd_support": "built_in_mini_keypad_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ freeintv_libretro.so binds L/R (L1/R1) to Mini-Keypad toggle and LT/RT (L2/R2) to Keypad Clear/Enter. Move Mini-Keypad to top-panel Y/X (Select swaps controllers); L2=B(L Action), R2=A(R Action), L1/R1=Up(Bump)."
   },
   {
     "system": "Microsoft MS-DOS",
@@ -582,7 +772,12 @@
     "mapping_mechanism": "dosbox_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "12"
+    "potential_pinball_count": "12",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck."
   },
   {
     "system": "Microsoft MSX",
@@ -597,7 +792,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect K:\\ fMSX & LU blueMSX options on puck for VKBD toggle and keyboard/joystick keymapper."
   },
   {
     "system": "MSX2 / MSX TurboR",
@@ -612,7 +812,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect fMSX / blueMSX VKBD & keymapper on puck; watch blueMSX keypad collision if Coleco/MSX keypad binds activate."
   },
   {
     "system": "Native Linux / PortMaster",
@@ -627,7 +832,12 @@
     "mapping_mechanism": "sdl2_gptokeyb",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "11"
+    "potential_pinball_count": "11",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC PC Engine",
@@ -642,7 +852,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC PC Engine-CD",
@@ -657,7 +872,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC PC-8801",
@@ -672,7 +892,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "4",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\\ for VKBD/keymapper coverage."
   },
   {
     "system": "NEC PC-9801",
@@ -687,7 +912,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "5",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\."
   },
   {
     "system": "NEC PC-FX",
@@ -702,7 +932,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC SuperGrafx",
@@ -717,7 +952,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC TurboGrafx-16",
@@ -732,7 +972,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "2",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "NEC TurboGrafx-CD",
@@ -747,7 +992,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo 64",
@@ -762,7 +1012,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo 64DD",
@@ -777,7 +1032,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo DS",
@@ -792,7 +1052,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "special_analog_or_touch",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed."
   },
   {
     "system": "Nintendo Entertainment System",
@@ -807,7 +1072,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "4",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Famicom",
@@ -822,7 +1092,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Famicom Disk System",
@@ -837,7 +1112,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "2",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Game & Watch",
@@ -852,7 +1132,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Game Boy",
@@ -867,7 +1152,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "3",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Game Boy Advance",
@@ -882,7 +1172,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "11",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Game Boy Color",
@@ -897,7 +1192,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "5",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo GameCube",
@@ -912,7 +1212,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Pokemon Mini",
@@ -927,7 +1232,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Virtual Boy",
@@ -942,7 +1252,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "2",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nintendo Wii / Wii U",
@@ -957,7 +1272,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Nokia N-Gage",
@@ -972,7 +1292,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "OpenBOR",
@@ -987,7 +1312,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Palm OS",
@@ -1002,7 +1332,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Panasonic 3DO",
@@ -1017,7 +1352,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Philips CD-i",
@@ -1032,7 +1372,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "PICO-8",
@@ -1047,7 +1392,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "PSX Arcade",
@@ -1062,7 +1412,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "RCA Studio II",
@@ -1077,7 +1432,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "SAM Coupe",
@@ -1092,7 +1452,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect SimCoupe keyboard/VKBD options on LU (verified_zero_pinball)."
   },
   {
     "system": "Sammy Atomiswave",
@@ -1107,7 +1472,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "ScummVM",
@@ -1122,7 +1492,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega 32X",
@@ -1137,7 +1512,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega CD",
@@ -1150,9 +1530,14 @@
     "preferred_core_or_engine": "PicoDrive",
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
-    "pinball_catalog_status": "verified_zero_pinball",
+    "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Dreamcast",
@@ -1167,7 +1552,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Game Gear",
@@ -1182,7 +1572,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "3",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Genesis",
@@ -1196,8 +1591,13 @@
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
-    "manifest_pinball_count": "7",
-    "potential_pinball_count": "0"
+    "manifest_pinball_count": "6",
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Master System",
@@ -1212,7 +1612,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Model 2",
@@ -1227,7 +1632,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega MSU-MD",
@@ -1242,7 +1652,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega NAOMI",
@@ -1257,7 +1672,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Saturn",
@@ -1272,7 +1692,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "7"
+    "potential_pinball_count": "7",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega SG-1000",
@@ -1287,7 +1712,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "1",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sega Titan Video",
@@ -1302,7 +1732,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sharp X1",
@@ -1317,7 +1752,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect xmil core options/keymapper on K:\\ to verify gameplay without USB keyboard."
   },
   {
     "system": "Sharp X68000",
@@ -1332,7 +1772,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "2",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ px68k_libretro.so verified 'L2 - Menu' default hotkey on Lower-Left Flipper (L2); no VKBD string found in binary. Move PX68K menu off L2 onto top-panel button/Select and verify keymapper on puck."
   },
   {
     "system": "Sinclair ZX Spectrum",
@@ -1347,7 +1792,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "fuse includes embedded on-screen keyboard on Select + Sinclair/Kempston joystick & keyboard mapping."
   },
   {
     "system": "Sinclair ZX81",
@@ -1362,7 +1812,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect EightyOne Quick Menu -> Controls on K:\\ for ZX81 keyboard keymapper/VKBD."
   },
   {
     "system": "SNK Neo Geo AES",
@@ -1377,7 +1832,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "SNK Neo Geo CD",
@@ -1392,7 +1852,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "SNK Neo Geo Pocket Color",
@@ -1407,7 +1872,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sony PlayStation",
@@ -1422,7 +1892,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "19"
+    "potential_pinball_count": "18",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sony PlayStation 2",
@@ -1437,7 +1912,12 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "6"
+    "potential_pinball_count": "6",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sony PSP",
@@ -1452,7 +1932,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Sony PSP Minis",
@@ -1467,7 +1952,12 @@
     "mapping_mechanism": "standalone_or_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Spectravideo",
@@ -1482,7 +1972,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect blueMSX keyboard/keypad options on LU (watch keypad L2/R2 collision)."
   },
   {
     "system": "Super Nintendo Entertainment System",
@@ -1496,8 +1991,13 @@
     "rk3328_viability": "native_playable",
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
-    "manifest_pinball_count": "5",
-    "potential_pinball_count": "3"
+    "manifest_pinball_count": "3",
+    "potential_pinball_count": "3",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Super Nintendo Project NESted MSU1",
@@ -1512,7 +2012,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Tandy Color Computer / Dragon 32",
@@ -1527,7 +2032,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect XRoar VKBD & keymapper options on LU."
   },
   {
     "system": "Tandy TRS-80",
@@ -1542,7 +2052,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect MAME / sdltrs keyboard requirements on LU."
   },
   {
     "system": "Tangerine Oric",
@@ -1557,7 +2072,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Oricutron keyboard/VKBD options on LU."
   },
   {
     "system": "Thomson MO5",
@@ -1572,7 +2092,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
   },
   {
     "system": "Thomson TO7",
@@ -1587,7 +2112,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "2"
+    "potential_pinball_count": "2",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
   },
   {
     "system": "Thomson TO8",
@@ -1602,7 +2132,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
   },
   {
     "system": "TI 99",
@@ -1617,7 +2152,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "3"
+    "potential_pinball_count": "3",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect ti99sim Quick Menu -> Controls on K:\\ for VKBD/alpha key binds (1/2-player start & Space)."
   },
   {
     "system": "TIC-80",
@@ -1632,7 +2172,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "has_titles",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "1"
+    "potential_pinball_count": "1",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Uzebox",
@@ -1647,7 +2192,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "VTech CreatiVision",
@@ -1662,7 +2212,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "Watara Supervision",
@@ -1677,7 +2232,12 @@
     "mapping_mechanism": "retroarch_rmp",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   },
   {
     "system": "WoW Action Max",
@@ -1692,6 +2252,11 @@
     "mapping_mechanism": "standalone_config",
     "pinball_catalog_status": "verified_zero_pinball",
     "manifest_pinball_count": "0",
-    "potential_pinball_count": "0"
+    "potential_pinball_count": "0",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": ""
   }
 ]

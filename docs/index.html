@@ -88,6 +88,15 @@
     .yes { color: var(--ok); font-weight: 600; }
     .no { color: var(--no); }
     .muted { color: var(--muted); }
+    .badge-warn {
+      display: inline-block;
+      background: #3b2d14;
+      color: #f6c453;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -123,6 +132,21 @@
         <option value="slow">slow</option>
         <option value="incompatible">incompatible</option>
       </select>
+      <select id="inputClassFilter">
+        <option value="">All Input Classes</option>
+        <option value="standard_gamepad">standard_gamepad</option>
+        <option value="computer_keyboard">computer_keyboard</option>
+        <option value="keypad_console">keypad_console</option>
+        <option value="special_analog_or_touch">special_analog_or_touch</option>
+      </select>
+      <select id="auditFlagFilter">
+        <option value="">All KB/Keypad Flags</option>
+        <option value="doublecheck_required">doublecheck_required</option>
+        <option value="none">none</option>
+        <option value="verified_alu_buttons_only">verified_alu_buttons_only</option>
+        <option value="verified_alu_plus_vkbd">verified_alu_plus_vkbd</option>
+        <option value="verified_physical_kb_required">verified_physical_kb_required</option>
+      </select>
     </section>
 
     <h2>Title &amp; Test Tracking (<span id="shownCount">0</span> shown)</h2>
@@ -137,10 +161,12 @@
             <th>LU</th>
             <th>Core / Engine</th>
             <th>Flippers (L / R / Plunger)</th>
+            <th>Input Class</th>
+            <th>KB/Keypad Flag</th>
             <th>Mapping</th>
             <th>Map Test</th>
             <th>Compat</th>
-            <th>Notes</th>
+            <th>Notes &amp; VKBD/Collision Info</th>
           </tr>
         </thead>
         <tbody id="catalogBody"></tbody>
@@ -151,6 +177,7 @@
     <section class="controls">
       <select id="systemViewMode">
         <option value="active">Pinball-Active Systems Only</option>
+        <option value="doublecheck">Computer / Keypad Doublecheck Required</option>
         <option value="all">All Emulatable Systems</option>
         <option value="unsupported">Unsupported on RK3328 Only</option>
       </select>
@@ -165,6 +192,9 @@
             <th>One saUCE Core</th>
             <th>LU Core</th>
             <th>RK3328 Viability</th>
+            <th>Input Class</th>
+            <th>KB/Keypad Audit</th>
+            <th>VKBD Support</th>
             <th>Mapping Method</th>
             <th>Catalog Status</th>
             <th>Manifest</th>
@@ -190,11 +220,13 @@
       const manifest = state.catalog.filter(x => x.in_onesauce_manifest === "yes").length;
       const potential = total - manifest;
       const tested = state.catalog.filter(x => x.compatibility_test_status !== "untested").length;
+      const doublecheckSys = state.systems.filter(s => s.keyboard_keypad_audit_flag === "doublecheck_required").length;
       const cards = [
         { num: total, lbl: "Total Catalog Entries" },
         { num: manifest, lbl: "One saUCE v2 Manifest" },
         { num: potential, lbl: "Non-Manifest / Native" },
         { num: state.systems.length, lbl: "Systems & Engines Tracked" },
+        { num: doublecheckSys, lbl: "KB/Keypad Doublecheck Systems" },
         { num: tested, lbl: "Hardware Tested" },
       ];
       document.getElementById("stats").innerHTML = cards
@@ -202,11 +234,17 @@
         .join("");
     }
 
+    function flagBadge(flag) {
+      if (flag === "doublecheck_required") return `<span class="badge-warn">${esc(flag)}</span>`;
+      return `<code>${esc(flag)}</code>`;
+    }
+
     function renderSystems() {
       const mode = document.getElementById("systemViewMode").value;
       const shown = state.systems.filter(s => {
         const count = Number(s.manifest_pinball_count) + Number(s.potential_pinball_count);
         if (mode === "active") return count > 0;
+        if (mode === "doublecheck") return s.keyboard_keypad_audit_flag === "doublecheck_required";
         if (mode === "unsupported") return s.rk3328_viability === "unsupported_on_rk3328";
         return true;
       });
@@ -219,6 +257,9 @@
           <td>${esc(s.onesauce_core)}</td>
           <td>${esc(s.legends_unchained_core)}</td>
           <td><code>${esc(s.rk3328_viability)}</code></td>
+          <td><code>${esc(s.input_device_class)}</code></td>
+          <td>${flagBadge(s.keyboard_keypad_audit_flag)}</td>
+          <td><code>${esc(s.emulator_vkbd_support)}</code></td>
           <td><code>${esc(s.mapping_mechanism)}</code></td>
           <td><code>${esc(s.pinball_catalog_status)}</code></td>
           <td>${esc(s.manifest_pinball_count)}</td>
@@ -233,16 +274,20 @@
       const man = document.getElementById("manifestFilter").value;
       const plat = document.getElementById("platformFilter").value;
       const comp = document.getElementById("compatFilter").value;
+      const iclass = document.getElementById("inputClassFilter").value;
+      const aflag = document.getElementById("auditFlagFilter").value;
 
       const filtered = state.catalog.filter(row => {
         if (sys && row.system !== sys) return false;
         if (man && row.in_onesauce_manifest !== man) return false;
         if (comp && row.compatibility_test_status !== comp) return false;
+        if (iclass && row.input_device_class !== iclass) return false;
+        if (aflag && row.keyboard_keypad_audit_flag !== aflag) return false;
         if (plat === "onesauce" && row.onesauce_supported !== "yes") return false;
         if (plat === "lu" && row.legends_unchained_supported !== "yes") return false;
         if (plat === "lu_only" && !(row.onesauce_supported === "no" && row.legends_unchained_supported === "yes")) return false;
         if (q) {
-          const hay = `${row.title} ${row.system} ${row.preferred_core_or_engine} ${row.notes}`.toLowerCase();
+          const hay = `${row.title} ${row.system} ${row.preferred_core_or_engine} ${row.vkbd_or_keypad_hotkey_note} ${row.notes}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -258,10 +303,12 @@
           <td class="${r.legends_unchained_supported === "yes" ? "yes" : "no"}">${esc(r.legends_unchained_supported)}</td>
           <td>${esc(r.preferred_core_or_engine)}</td>
           <td><code>${esc(r.native_left_flipper)}</code> / <code>${esc(r.native_right_flipper)}</code> / <code>${esc(r.native_plunger)}</code></td>
+          <td><code>${esc(r.input_device_class)}</code></td>
+          <td>${flagBadge(r.keyboard_keypad_audit_flag)}</td>
           <td><code>${esc(r.mapping_status)}</code></td>
           <td><code>${esc(r.mapping_test_status)}</code></td>
           <td><code>${esc(r.compatibility_test_status)}</code></td>
-          <td class="muted">${esc(r.notes)}</td>
+          <td class="muted">${esc(r.notes)}${r.vkbd_or_keypad_hotkey_note ? `<br><small>${esc(r.vkbd_or_keypad_hotkey_note)}</small>` : ""}</td>
         </tr>
       `).join("");
     }
@@ -287,14 +334,14 @@
       renderSystems();
       renderCatalog();
       document.getElementById("systemViewMode").addEventListener("change", renderSystems);
-      for (const id of ["search", "systemFilter", "manifestFilter", "platformFilter", "compatFilter"]) {
+      for (const id of ["search", "systemFilter", "manifestFilter", "platformFilter", "compatFilter", "inputClassFilter", "auditFlagFilter"]) {
         document.getElementById(id).addEventListener("input", renderCatalog);
         document.getElementById(id).addEventListener("change", renderCatalog);
       }
     }
 
     init().catch(err => {
-      document.getElementById("catalogBody").innerHTML = `<tr><td colspan="11">Failed to load catalog JSON: ${esc(err)}</td></tr>`;
+      document.getElementById("catalogBody").innerHTML = `<tr><td colspan="13">Failed to load catalog JSON: ${esc(err)}</td></tr>`;
     });
   </script>
 </body>

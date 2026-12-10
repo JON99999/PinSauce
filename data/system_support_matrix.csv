@@ -1,114 +1,114 @@
-system,onesauce_pack_key,rcade_system_id,in_onesauce_v2,in_legends_unchained,onesauce_core,legends_unchained_core,preferred_core_or_engine,rk3328_viability,mapping_mechanism,pinball_catalog_status,manifest_pinball_count,potential_pinball_count
-Acorn Archimedes / Adventure Game Studio / ResidualVM,,ags,no,yes,none,AGS / ResidualVM / ScummVM,AGS / ResidualVM,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Amstrad CPC,AmstradCPC,amstradcpc,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,6,0
-Amstrad GX4000,AmstradGX4000,gx4000,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,1,0
-Apple II,,apple2,yes,yes,lr-applewin,LinApple / MAME Apple II,LinApple / AppleWin,native_playable,standalone_or_rmp,has_titles,0,3
-Apple IIgs,,apple2gs,no,yes,none,GSplus / MAME,GSplus,native_playable,standalone_config,has_titles,0,1
-Atari 2600,Atari2600,atari2600,yes,yes,lr-stella2014 / lr-stella,Stella,Stella,native_playable,retroarch_rmp,has_titles,3,0
-Atari 5200,Atari5200,atari5200,yes,yes,lr-a5200 / lr-atari800,a5200 / Atari800,a5200 / Atari800,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Atari 7800,Atari7800,atari7800,yes,yes,lr-prosystem,ProSystem,ProSystem,native_playable,retroarch_rmp,has_titles,0,1
-Atari 800,Atari800,atari800,yes,yes,lr-atari800,Atari800,Atari800,native_playable,retroarch_rmp,has_titles,10,0
-Atari Jaguar,AtariJaguar,jaguar,yes,yes,bigpemu (standalone),Virtual Jaguar / BigPEmu,BigPEmu (One saUCE) / Virtual Jaguar (LU),marginal,standalone_or_rmp,has_titles,0,2
-Atari Jaguar CD,AtariJaguarCD,jaguar,yes,yes,bigpemu (standalone),Virtual Jaguar / BigPEmu,BigPEmu,marginal,standalone_config,verified_zero_pinball,0,0
-Atari Lynx,AtariLynx,lynx,yes,yes,lr-handy,Handy,Handy,native_playable,retroarch_rmp,has_titles,1,0
-Atari ST,AtariST,atarist,yes,yes,lr-hatarib / lr-hatari,Hatari,Hatari,native_playable,retroarch_rmp,has_titles,0,2
-Bally Astrocade,BallyAstrocade,astrocade,yes,yes,lr-mess-astrocde,MAME / MESS,MESS 2015 (Astrocade),native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Bandai Wonderswan,BandaiWonderswan,wswan,yes,yes,lr-mednafen_wswan,Beetle WonderSwan,Beetle WonderSwan,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Bandai Wonderswan Color,BandaiWonderswanColor,wswanc,yes,yes,lr-mednafen_wswan,Beetle WonderSwan,Beetle WonderSwan,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-BBC Micro,,bbcmicro,no,yes,none,b-em / MAME,b-em / MAME,native_playable,retroarch_rmp,has_titles,0,2
-Classic Macintosh,,macintosh,no,yes,none,BasiliskII / Mini vMac,BasiliskII / Mini vMac,native_playable,standalone_config,has_titles,0,4
-ColecoVision,ColecoVision,colecovision,yes,yes,lr-gearcoleco / lr-coolcv / lr-bluemsx,Gearcoleco / blueMSX,Gearcoleco,native_playable,retroarch_rmp,has_titles,1,0
-Commodore 128,,c128,yes,yes,lr-vice_x128,VICE x128,VICE x128,native_playable,retroarch_rmp,has_titles,0,1
-Commodore 64,Commodore64,c64,yes,yes,lr-vice_x64,VICE x64,VICE x64,native_playable,retroarch_rmp,has_titles,4,3
-Commodore Amiga,CommodoreAmiga,amiga1200,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,22,2
-Commodore Amiga CD32,CommodoreAmigaCD32,amigacd32,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,6,0
-Commodore CDTV,CommodoreCDTV,amigacdtv,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,1,0
-Commodore PET,,cpet,yes,yes,lr-vice_xpet,VICE xpet,VICE xpet,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Commodore Plus/4,,cplus,yes,yes,lr-vice_xplus4,VICE xplus4,VICE xplus4,native_playable,retroarch_rmp,has_titles,0,2
-Commodore VIC-20,CommodoreVIC-20,c20,yes,yes,lr-vice_xvic,VICE xvic,VICE xvic,native_playable,retroarch_rmp,has_titles,0,3
-Daphne,Daphne,daphne,yes,yes,hypseus (standalone),Hypseus Singe / Daphne,Hypseus,native_playable,standalone_config,verified_zero_pinball,0,0
-Emerson Arcadia 2001,EmersonArcadia2001,mess,yes,yes,lr-mess-arcadia,MESS,MESS 2015 (Arcadia),native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Entex Adventure Vision,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Epoch Super Cassette Vision,EpochSuperCasetteVision,mess,yes,yes,lr-emuscv,EmuSCV / MAME,EmuSCV,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Fairchild Channel F,FairchildChannelF,channelf,yes,yes,lr-freechaf,FreeChaF,FreeChaF,native_playable,retroarch_rmp,has_titles,1,0
-GCE Vectrex,GCEVectrex,vectrex,yes,yes,lr-vecx,VecX,VecX,native_playable,retroarch_rmp,has_titles,0,1
-Incredible Eagle,,arcade,yes,no,lr-mjolnir / mjolnir,none,Mjolnir,marginal,retroarch_rmp,verified_zero_pinball,0,0
-Jukebox,Jukebox,music,yes,yes,ffplay / mpv (media),Kodi / MPV,One saUCE Media Player,native_playable,non_emulator_media,verified_zero_pinball,0,0
-Magnavox Odyssey 2,MagnavoxOdyssey,odyssey2,yes,yes,lr-o2em,O2EM,O2EM,native_playable,retroarch_rmp,has_titles,1,0
-MAME,Arcade,mame,yes,yes,lr-mame2003_plus / lr-fbneo / advmame,MAME 2003-Plus / FBNeo / MAME,MAME 2003-Plus / FinalBurn Neo,native_playable,retroarch_rmp,has_titles,10,7
-Mattel Intellivision,MattelIntellivision,intellivision,yes,yes,lr-freeintv,FreeIntv,FreeIntv,native_playable,retroarch_rmp,has_titles,1,0
-Microsoft MS-DOS,MicrosoftMSDOS,dos,yes,yes,lr-dosbox_pure,DOSBox-Pure / DOSBox-X,DOSBox-pure,native_playable,dosbox_or_rmp,has_titles,0,12
-Microsoft MSX,MicrosoftMSX,msx1,yes,yes,lr-fmsx,blueMSX / fMSX,fMSX,native_playable,retroarch_rmp,has_titles,1,2
-MSX2 / MSX TurboR,,msx2,yes,yes,lr-fmsx / lr-bluemsx,blueMSX / fMSX,blueMSX / fMSX,native_playable,retroarch_rmp,has_titles,0,2
-Native Linux / PortMaster,,ports,yes,yes,Native ELF + aarch64/armhf libs + gl4es,PortMaster aarch64 + gptokeyb,SDL2 / LÖVE2D / gl4es,native_playable,sdl2_gptokeyb,has_titles,0,11
-NEC PC Engine,NECPCEngine,pcengine,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast / Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,has_titles,1,0
-NEC PC Engine-CD,NECPCEngineCD,pcenginecd,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-NEC PC-8801,NECPC-8801,pc88,yes,yes,lr-quasi88,QUASI88,QUASI88,native_playable,retroarch_rmp,has_titles,4,0
-NEC PC-9801,NECPC-9801,pc98,yes,yes,lr-np2kai,Neko Project II Kai,Neko Project II kai,native_playable,retroarch_rmp,has_titles,5,0
-NEC PC-FX,,pcfx,no,yes,none,Beetle PC-FX,Beetle PC-FX,marginal,retroarch_rmp,verified_zero_pinball,0,0
-NEC SuperGrafx,NECSuperGrafx,supergrafx,yes,yes,lr-mednafen_supergrafx,Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-NEC TurboGrafx-16,NECTurboGrafx-16,tg16,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast / Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,has_titles,2,1
-NEC TurboGrafx-CD,NECTurboGrafx-CD,tg16cd,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Nintendo 64,Nintendo64,n64,yes,yes,lr-km_ludicrousn64_xtreme_amped,Mupen64Plus / Parallel N64,LudicrousN64 Xtreme Amped,marginal,retroarch_rmp,verified_zero_pinball,0,0
-Nintendo 64DD,,n64dd,no,yes,none,Parallel N64 / Mupen64Plus,Parallel N64,marginal,retroarch_rmp,verified_zero_pinball,0,0
-Nintendo DS,Nintendo DS,nds,yes,yes,drastic (standalone),DraStic / melonDS,DraStic (One saUCE) / melonDS (LU),marginal,standalone_or_rmp,has_titles,1,3
-Nintendo Entertainment System,NintendoEntertainmentSystem,nes,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,4,2
-Nintendo Famicom,NintendoFamicon,famicom,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,1,0
-Nintendo Famicom Disk System,NintendoFamiconDiskSystem,fds,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,2,1
-Nintendo Game & Watch,NintendoGame&Watch,gw,yes,yes,lr-gw,gw-libretro,lr-gw (Handheld Electronic),native_playable,retroarch_rmp,has_titles,0,1
-Nintendo Game Boy,NintendoGameBoy,gb,yes,yes,lr-gambatte / lr-mgba,Gambatte / mGBA,Gambatte,native_playable,retroarch_rmp,has_titles,3,2
-Nintendo Game Boy Advance,NintendoGameBoyAdvance,gba,yes,yes,lr-mgba / lr-gambatte / lr-gpsp,mGBA / gpSP,mGBA,native_playable,retroarch_rmp,has_titles,11,0
-Nintendo Game Boy Color,NintendoGameBoyColor,gbc,yes,yes,lr-gambatte / lr-mgba,Gambatte / mGBA,Gambatte,native_playable,retroarch_rmp,has_titles,5,1
-Nintendo GameCube,,gc,no,yes,none,Dolphin (non-RK3328 boards),Dolphin,unsupported_on_rk3328,standalone_config,has_titles,0,1
-Nintendo Pokemon Mini,NintendoPokemonMini,pokemini,yes,yes,lr-pokemini,PokeMini,PokeMini,native_playable,retroarch_rmp,has_titles,1,0
-Nintendo Virtual Boy,NintendoVirtualBoy,virtualboy,yes,yes,lr-vb (Mednafen VB),Beetle VB,Mednafen VB,native_playable,retroarch_rmp,has_titles,2,0
-Nintendo Wii / Wii U,,wii,no,yes,none,Dolphin / Cemu (non-RK3328),Dolphin / Cemu,unsupported_on_rk3328,standalone_config,has_titles,0,3
-Nokia N-Gage,,misc,yes,no,EKA2L1 (n/a on RK3328 One saUCE),none,EKA2L1,unsupported_on_rk3328,standalone_config,has_titles,0,1
-OpenBOR,OpenBOR,openbor,yes,yes,OpenBOR 7142/6330/7612,OpenBOR,OpenBOR,native_playable,standalone_config,verified_zero_pinball,0,0
-Palm OS,,palm,no,yes,none,Mu (libretro),Mu,native_playable,retroarch_rmp,has_titles,0,2
-Panasonic 3DO,Panasonic3DO,3do,yes,yes,lr-opera,Opera,Opera,marginal,retroarch_rmp,has_titles,1,2
-Philips CD-i,PhilipsCD-i,cdi,yes,yes,lr-same_cdi / lr-cdi2015,SAME CDi,SAME CDi (lr-same_cdi),marginal,retroarch_rmp,has_titles,0,1
-PICO-8,PICO-8,tic80,yes,yes,lr-fake08 / lr-retro8,FAKE-08 / Retro8 / PICO-8,FAKE-08 / Retro8,native_playable,retroarch_rmp,has_titles,0,1
-PSX Arcade,PSX Arcade,arcade,yes,yes,lr-pcsx_rearmed,PCSX-ReARMed,PCSX-ReARMed,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-RCA Studio II,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-SAM Coupe,,samcoupe,no,yes,none,SimCoupe,SimCoupe,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Sammy Atomiswave,Sammy Atomiswave,atomiswave,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,marginal,standalone_or_rmp,verified_zero_pinball,0,0
-ScummVM,ScummVM,scummvm,yes,yes,lr-scummvm / scummvm,ScummVM,ScummVM,native_playable,standalone_or_rmp,verified_zero_pinball,0,0
-Sega 32X,Sega32X,sega32x,yes,yes,lr-picodrive,PicoDrive,PicoDrive,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Sega CD,SegaCD,segacd,yes,yes,lr-picodrive,Genesis Plus GX / PicoDrive,PicoDrive,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Sega Dreamcast,SegaDreamcast,dreamcast,yes,yes,flycast (standalone) / lr-flycastvl,Flycast (standalone / libretro),Flycast,marginal,standalone_or_rmp,has_titles,0,2
-Sega Game Gear,SegaGameGear,gamegear,yes,yes,lr-genesisplusgx,Genesis Plus GX / Gearsystem,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,3,0
-Sega Genesis,SegaGenesis,genesis,yes,yes,lr-genesisplusgx / lr-fbneo,Genesis Plus GX / PicoDrive,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,7,0
-Sega Master System,SegaMasterSystem,mastersystem,yes,yes,lr-genesisplusgx,Genesis Plus GX,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,1,1
-Sega Model 2,,arcade,yes,yes,lr-m2emu / m2emu,MAME,m2emu (One saUCE experimental),marginal,retroarch_rmp,verified_zero_pinball,0,0
-Sega MSU-MD,Sega MSU-MD,genesis,yes,yes,lr-genesisplusgx,Genesis Plus GX,Genesis Plus GX,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Sega NAOMI,Sega Naomi,naomi,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,marginal,standalone_or_rmp,verified_zero_pinball,0,0
-Sega Saturn,,segasaturn,no,yes,none (Yabause dir in appdata only),Yabause / YabaSanshiro / Beetle Saturn,Yabause / Beetle Saturn,marginal,retroarch_rmp,has_titles,0,7
-Sega SG-1000,SegaSG-1000,sg1000,yes,yes,lr-genesisplusgx,Genesis Plus GX / BlueMSX,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,1,0
-Sega Titan Video,SegaTitanVideo,arcade,yes,yes,lr-mame / lr-kronos / lr-yabause,MAME / Kronos,MAME / Yabause (ST-V),marginal,retroarch_rmp,verified_zero_pinball,0,0
-Sharp X1,SharpX1,x1,yes,yes,lr-xmil,X Millennium (xmil),xmil,native_playable,retroarch_rmp,has_titles,0,2
-Sharp X68000,Sharp X68000,x68000,yes,yes,lr-px68k / lr-px68k_musashi,PX68K,PX68K,native_playable,retroarch_rmp,has_titles,2,0
-Sinclair ZX Spectrum,SinclairZXSpectrum,zxspectrum,yes,yes,lr-fuse,Fuse,fuse,native_playable,retroarch_rmp,has_titles,0,1
-Sinclair ZX81,,zx81,yes,yes,lr-81,EightyOne,EightyOne,native_playable,retroarch_rmp,has_titles,0,2
-SNK Neo Geo AES,,neogeo,yes,yes,lr-fbneo_neogeo,FBNeo,FinalBurn Neo (Neo Geo),native_playable,retroarch_rmp,verified_zero_pinball,0,0
-SNK Neo Geo CD,SNKNeoGeoCD,neogeocd,yes,yes,lr-neocd,NeoCD,NeoCD,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-SNK Neo Geo Pocket Color,SNKNeoGeoPocketColor,ngpc,yes,yes,lr-mednafen_ngp,Beetle NeoPop,Beetle NeoPop,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Sony PlayStation,SonyPlaystation,psx,yes,yes,lr-pcsx_rearmed / lr-swanstation,PCSX-ReARMed / DuckStation,PCSX-ReARMed,native_playable,retroarch_rmp,has_titles,0,19
-Sony PlayStation 2,,ps2,no,yes,none,PCSX2 / AetherSX2 (non-RK3328 boards),PCSX2 / AetherSX2,unsupported_on_rk3328,standalone_config,has_titles,0,6
-Sony PSP,SonyPSP,psp,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,marginal,standalone_or_rmp,has_titles,0,2
-Sony PSP Minis,SonyPSPMinis,pspminis,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,native_playable,standalone_or_rmp,has_titles,0,2
-Spectravideo,,spectravideo,no,yes,none,blueMSX,blueMSX,native_playable,retroarch_rmp,has_titles,0,1
-Super Nintendo Entertainment System,SNES,snes,yes,yes,lr-snes9x / lr-supafaust,Snes9x / ChimeraSNES,Snes9x,native_playable,retroarch_rmp,has_titles,5,3
-Super Nintendo Project NESted MSU1,SNESProjNested,satellaview,yes,yes,lr-snes9x / lr-supafaust,Snes9x,Snes9x / Supafaust,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Tandy Color Computer / Dragon 32,,coco,no,yes,none,XRoar / MAME,XRoar,native_playable,retroarch_rmp,has_titles,0,2
-Tandy TRS-80,,trs-80,no,yes,none,MAME / sdltrs,MAME / sdltrs,native_playable,retroarch_rmp,has_titles,0,2
-Tangerine Oric,,oric,no,yes,none,Oricutron,Oricutron,native_playable,retroarch_rmp,has_titles,0,3
-Thomson MO5,ThompsonM05,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2
-Thomson TO7,ThompsonT07,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2
-Thomson TO8,ThompsonT08,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,1
-TI 99,,ti99,yes,yes,lr-ti99sim,ti99sim,ti99sim,native_playable,retroarch_rmp,has_titles,0,3
-TIC-80,TIC-80,tic80,yes,yes,lr-tic80,TIC-80,TIC-80,native_playable,retroarch_rmp,has_titles,0,1
-Uzebox,,uzebox,no,yes,none,Uzem,Uzem,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-VTech CreatiVision,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-Watara Supervision,WataraSupervision,mess,yes,yes,lr-km_potator,Potator,Potator,native_playable,retroarch_rmp,verified_zero_pinball,0,0
-WoW Action Max,WoWActionMax,daphne,yes,yes,hypseus (standalone),Hypseus Singe,Hypseus (Action Max),native_playable,standalone_config,verified_zero_pinball,0,0
+system,onesauce_pack_key,rcade_system_id,in_onesauce_v2,in_legends_unchained,onesauce_core,legends_unchained_core,preferred_core_or_engine,rk3328_viability,mapping_mechanism,pinball_catalog_status,manifest_pinball_count,potential_pinball_count,input_device_class,keyboard_keypad_audit_flag,alu_panel_mapping_strategy,emulator_vkbd_support,vkbd_or_keypad_hotkey_note
+Acorn Archimedes / Adventure Game Studio / ResidualVM,,ags,no,yes,none,AGS / ResidualVM / ScummVM,AGS / ResidualVM,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Amstrad CPC,AmstradCPC,amstradcpc,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,6,0,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).
+Amstrad GX4000,AmstradGX4000,gx4000,yes,yes,lr-cap32,Caprice32,cap32,native_playable,retroarch_rmp,has_titles,1,0,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,cap32 GX4000 Super Pinball Magic requires Model=6128+ + VKBD via Select fallback.
+Apple II,,apple2,yes,yes,lr-applewin,LinApple / MAME Apple II,LinApple / AppleWin,native_playable,standalone_or_rmp,has_titles,0,3,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect lr-applewin / LinApple options on K:\ & LU for LShift/RShift/Space & paddle/keyboard coverage.
+Apple IIgs,,apple2gs,no,yes,none,GSplus / MAME,GSplus,native_playable,standalone_config,has_titles,0,1,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect GSplus / MAME keyboard/mouse requirements on LU.
+Atari 2600,Atari2600,atari2600,yes,yes,lr-stella2014 / lr-stella,Stella,Stella,native_playable,retroarch_rmp,has_titles,3,0,standard_gamepad,none,not_applicable,none_known,
+Atari 5200,Atari5200,atari5200,yes,yes,lr-a5200 / lr-atari800,a5200 / Atari800,a5200 / Atari800,native_playable,retroarch_rmp,verified_zero_pinball,0,0,keypad_console,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,Atari800 supports ATARI 5200 Joystick keypad binds + Virtual keyboard RetroPad descriptor; COLLISION: move OPTION off L1.
+Atari 7800,Atari7800,atari7800,yes,yes,lr-prosystem,ProSystem,ProSystem,native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Atari 800,Atari800,atari800,yes,yes,lr-atari800,Atari800,Atari800,native_playable,retroarch_rmp,has_titles,10,0,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).
+Atari Jaguar,AtariJaguar,jaguar,yes,yes,bigpemu (standalone),Virtual Jaguar / BigPEmu,BigPEmu (One saUCE) / Virtual Jaguar (LU),marginal,standalone_or_rmp,has_titles,0,2,keypad_console,doublecheck_required,side_plus_top_deck_keys,unverified_check_core_options,"Verify on puck whether BigPEmu table-select/pause needs Jaguar 12-key keypad (*, #, 1-9) beyond A/B/C/D-Pad + Pro L/R."
+Atari Jaguar CD,AtariJaguarCD,jaguar,yes,yes,bigpemu (standalone),Virtual Jaguar / BigPEmu,BigPEmu,marginal,standalone_config,verified_zero_pinball,0,0,keypad_console,doublecheck_required,side_plus_top_deck_keys,unverified_check_core_options,Shares Jaguar 12-key keypad / ProController profile (verified_zero_pinball).
+Atari Lynx,AtariLynx,lynx,yes,yes,lr-handy,Handy,Handy,native_playable,retroarch_rmp,has_titles,1,0,standard_gamepad,none,not_applicable,none_known,
+Atari ST,AtariST,atarist,yes,yes,lr-hatarib / lr-hatari,Hatari,Hatari,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect HatariB/Hatari core options & keymapper on K:\ for VKBD toggle and L2/R2 keyboard/joystick binds.
+Bally Astrocade,BallyAstrocade,astrocade,yes,yes,lr-mess-astrocde,MAME / MESS,MESS 2015 (Astrocade),native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Bandai Wonderswan,BandaiWonderswan,wswan,yes,yes,lr-mednafen_wswan,Beetle WonderSwan,Beetle WonderSwan,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Bandai Wonderswan Color,BandaiWonderswanColor,wswanc,yes,yes,lr-mednafen_wswan,Beetle WonderSwan,Beetle WonderSwan,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+BBC Micro,,bbcmicro,no,yes,none,b-em / MAME,b-em / MAME,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect b-em / MAME keymapper & VKBD on LU for BBC Micro Video Pinball / Micro Ball.
+Classic Macintosh,,macintosh,no,yes,none,BasiliskII / Mini vMac,BasiliskII / Mini vMac,native_playable,standalone_config,has_titles,0,4,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth.
+ColecoVision,ColecoVision,colecovision,yes,yes,lr-gearcoleco / lr-coolcv / lr-bluemsx,Gearcoleco / blueMSX,Gearcoleco,native_playable,retroarch_rmp,has_titles,1,0,keypad_console,doublecheck_required,side_plus_top_deck_keys,retropad_keypad_only,"K:\ Gearcoleco exposes Keypad 0..9, *, # RetroPad descriptors (no built-in VKBD); map digits 1-4 to top-panel buttons. COLLISION on blueMSX (LU): digits 1-8 overwrite X/Y/R/L/R2/L2."
+Commodore 128,,c128,yes,yes,lr-vice_x128,VICE x128,VICE x128,native_playable,retroarch_rmp,has_titles,0,1,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,VICE built-in VKBD on Select + .opt vice_mapper_* binds.
+Commodore 64,Commodore64,c64,yes,yes,lr-vice_x64,VICE x64,VICE x64,native_playable,retroarch_rmp,has_titles,4,3,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,"K:\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save)."
+Commodore Amiga,CommodoreAmiga,amiga1200,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,22,5,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,"K:\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck."
+Commodore Amiga CD32,CommodoreAmigaCD32,amigacd32,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,6,1,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,"PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers."
+Commodore CDTV,CommodoreCDTV,amigacdtv,yes,yes,lr-puae2021 / lr-uae4arm / amiberry,PUAE / Amiberry,PUAE 2021 / Amiberry,native_playable,amiberry_or_rmp,has_titles,1,0,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,PUAE 2021 Select VKBD + .opt puae_mapper_* binds (prefer Amiga/CD32 over CDTV where both exist).
+Commodore PET,,cpet,yes,yes,lr-vice_xpet,VICE xpet,VICE xpet,native_playable,retroarch_rmp,verified_zero_pinball,0,0,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,VICE built-in VKBD on Select + .opt vice_mapper_* binds (verified_zero_pinball).
+Commodore Plus/4,,cplus,yes,yes,lr-vice_xplus4,VICE xplus4,VICE xplus4,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,VICE built-in VKBD on Select + .opt vice_mapper_* binds.
+Commodore VIC-20,CommodoreVIC-20,c20,yes,yes,lr-vice_xvic,VICE xvic,VICE xvic,native_playable,retroarch_rmp,has_titles,0,3,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,VICE built-in VKBD on Select + per-game .opt vice_mapper_* binds.
+Daphne,Daphne,daphne,yes,yes,hypseus (standalone),Hypseus Singe / Daphne,Hypseus,native_playable,standalone_config,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Emerson Arcadia 2001,EmersonArcadia2001,mess,yes,yes,lr-mess-arcadia,MESS,MESS 2015 (Arcadia),native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Entex Adventure Vision,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Epoch Super Cassette Vision,EpochSuperCasetteVision,mess,yes,yes,lr-emuscv,EmuSCV / MAME,EmuSCV,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Fairchild Channel F,FairchildChannelF,channelf,yes,yes,lr-freechaf,FreeChaF,FreeChaF,native_playable,retroarch_rmp,has_titles,1,0,keypad_console,doublecheck_required,side_plus_top_deck_keys,retropad_keypad_only,FreeChaF maps console keys 1-4 (TIME/MODE/HOLD/START) to RetroPad Start/Select/face buttons (Pinball Challenge requires console 4 START on 'G?' prompt). Verify shaft twist/push on puck.
+GCE Vectrex,GCEVectrex,vectrex,yes,yes,lr-vecx,VecX,VecX,native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Incredible Eagle,,arcade,yes,no,lr-mjolnir / mjolnir,none,Mjolnir,marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Jukebox,Jukebox,music,yes,yes,ffplay / mpv (media),Kodi / MPV,One saUCE Media Player,native_playable,non_emulator_media,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Magnavox Odyssey 2,MagnavoxOdyssey,odyssey2,yes,yes,lr-o2em,O2EM,O2EM,native_playable,retroarch_rmp,has_titles,1,0,keypad_console,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,"O2EM includes built-in transparent VKBD ('Show/Hide Virtual Keyboard' + o2em_vkb_transparency) for membrane keypad game-select prompts (e.g., pressing '1' to start)."
+MAME,Arcade,mame,yes,yes,lr-mame2003_plus / lr-fbneo / advmame,MAME 2003-Plus / FBNeo / MAME,MAME 2003-Plus / FinalBurn Neo,native_playable,retroarch_rmp,has_titles,10,8,standard_gamepad,none,not_applicable,none_known,
+Mattel Intellivision,MattelIntellivision,intellivision,yes,yes,lr-freeintv,FreeIntv,FreeIntv,native_playable,retroarch_rmp,has_titles,1,0,keypad_console,doublecheck_required,side_plus_mini_keypad_hotkey,built_in_mini_keypad_verified,"COLLISION: K:\ freeintv_libretro.so binds L/R (L1/R1) to Mini-Keypad toggle and LT/RT (L2/R2) to Keypad Clear/Enter. Move Mini-Keypad to top-panel Y/X (Select swaps controllers); L2=B(L Action), R2=A(R Action), L1/R1=Up(Bump)."
+Microsoft MS-DOS,MicrosoftMSDOS,dos,yes,yes,lr-dosbox_pure,DOSBox-Pure / DOSBox-X,DOSBox-pure,native_playable,dosbox_or_rmp,has_titles,0,12,computer_keyboard,doublecheck_required,side_plus_top_deck_keys,built_in_vkbd_verified,K:\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.
+Microsoft MSX,MicrosoftMSX,msx1,yes,yes,lr-fmsx,blueMSX / fMSX,fMSX,native_playable,retroarch_rmp,has_titles,1,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect K:\ fMSX & LU blueMSX options on puck for VKBD toggle and keyboard/joystick keymapper.
+MSX2 / MSX TurboR,,msx2,yes,yes,lr-fmsx / lr-bluemsx,blueMSX / fMSX,blueMSX / fMSX,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect fMSX / blueMSX VKBD & keymapper on puck; watch blueMSX keypad collision if Coleco/MSX keypad binds activate.
+Native Linux / PortMaster,,ports,yes,yes,Native ELF + aarch64/armhf libs + gl4es,PortMaster aarch64 + gptokeyb,SDL2 / LÖVE2D / gl4es,native_playable,sdl2_gptokeyb,has_titles,0,11,standard_gamepad,none,not_applicable,none_known,
+NEC PC Engine,NECPCEngine,pcengine,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast / Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,has_titles,1,0,standard_gamepad,none,not_applicable,none_known,
+NEC PC Engine-CD,NECPCEngineCD,pcenginecd,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+NEC PC-8801,NECPC-8801,pc88,yes,yes,lr-quasi88,QUASI88,QUASI88,native_playable,retroarch_rmp,has_titles,4,0,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\ for VKBD/keymapper coverage.
+NEC PC-9801,NECPC-9801,pc98,yes,yes,lr-np2kai,Neko Project II Kai,Neko Project II kai,native_playable,retroarch_rmp,has_titles,5,0,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\.
+NEC PC-FX,,pcfx,no,yes,none,Beetle PC-FX,Beetle PC-FX,marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+NEC SuperGrafx,NECSuperGrafx,supergrafx,yes,yes,lr-mednafen_supergrafx,Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+NEC TurboGrafx-16,NECTurboGrafx-16,tg16,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast / Beetle SuperGrafx,Mednafen SuperGrafx,native_playable,retroarch_rmp,has_titles,2,1,standard_gamepad,none,not_applicable,none_known,
+NEC TurboGrafx-CD,NECTurboGrafx-CD,tg16cd,yes,yes,lr-mednafen_supergrafx,Beetle PCE Fast,Mednafen SuperGrafx,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo 64,Nintendo64,n64,yes,yes,lr-km_ludicrousn64_xtreme_amped,Mupen64Plus / Parallel N64,LudicrousN64 Xtreme Amped,marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo 64DD,,n64dd,no,yes,none,Parallel N64 / Mupen64Plus,Parallel N64,marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo DS,Nintendo DS,nds,yes,yes,drastic (standalone),DraStic / melonDS,DraStic (One saUCE) / melonDS (LU),marginal,standalone_or_rmp,has_titles,1,3,special_analog_or_touch,none,not_applicable,none_known,Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed.
+Nintendo Entertainment System,NintendoEntertainmentSystem,nes,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,4,2,standard_gamepad,none,not_applicable,none_known,
+Nintendo Famicom,NintendoFamicon,famicom,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,1,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo Famicom Disk System,NintendoFamiconDiskSystem,fds,yes,yes,lr-fceumm / lr-nestopia,FCEUmm / Nestopia,FCEUmm,native_playable,retroarch_rmp,has_titles,2,1,standard_gamepad,none,not_applicable,none_known,
+Nintendo Game & Watch,NintendoGame&Watch,gw,yes,yes,lr-gw,gw-libretro,lr-gw (Handheld Electronic),native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Nintendo Game Boy,NintendoGameBoy,gb,yes,yes,lr-gambatte / lr-mgba,Gambatte / mGBA,Gambatte,native_playable,retroarch_rmp,has_titles,3,2,standard_gamepad,none,not_applicable,none_known,
+Nintendo Game Boy Advance,NintendoGameBoyAdvance,gba,yes,yes,lr-mgba / lr-gambatte / lr-gpsp,mGBA / gpSP,mGBA,native_playable,retroarch_rmp,has_titles,11,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo Game Boy Color,NintendoGameBoyColor,gbc,yes,yes,lr-gambatte / lr-mgba,Gambatte / mGBA,Gambatte,native_playable,retroarch_rmp,has_titles,5,1,standard_gamepad,none,not_applicable,none_known,
+Nintendo GameCube,,gc,no,yes,none,Dolphin (non-RK3328 boards),Dolphin,unsupported_on_rk3328,standalone_config,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Nintendo Pokemon Mini,NintendoPokemonMini,pokemini,yes,yes,lr-pokemini,PokeMini,PokeMini,native_playable,retroarch_rmp,has_titles,1,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo Virtual Boy,NintendoVirtualBoy,virtualboy,yes,yes,lr-vb (Mednafen VB),Beetle VB,Mednafen VB,native_playable,retroarch_rmp,has_titles,2,0,standard_gamepad,none,not_applicable,none_known,
+Nintendo Wii / Wii U,,wii,no,yes,none,Dolphin / Cemu (non-RK3328),Dolphin / Cemu,unsupported_on_rk3328,standalone_config,has_titles,0,3,standard_gamepad,none,not_applicable,none_known,
+Nokia N-Gage,,misc,yes,no,EKA2L1 (n/a on RK3328 One saUCE),none,EKA2L1,unsupported_on_rk3328,standalone_config,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+OpenBOR,OpenBOR,openbor,yes,yes,OpenBOR 7142/6330/7612,OpenBOR,OpenBOR,native_playable,standalone_config,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Palm OS,,palm,no,yes,none,Mu (libretro),Mu,native_playable,retroarch_rmp,has_titles,0,2,standard_gamepad,none,not_applicable,none_known,
+Panasonic 3DO,Panasonic3DO,3do,yes,yes,lr-opera,Opera,Opera,marginal,retroarch_rmp,has_titles,1,2,standard_gamepad,none,not_applicable,none_known,
+Philips CD-i,PhilipsCD-i,cdi,yes,yes,lr-same_cdi / lr-cdi2015,SAME CDi,SAME CDi (lr-same_cdi),marginal,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+PICO-8,PICO-8,tic80,yes,yes,lr-fake08 / lr-retro8,FAKE-08 / Retro8 / PICO-8,FAKE-08 / Retro8,native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+PSX Arcade,PSX Arcade,arcade,yes,yes,lr-pcsx_rearmed,PCSX-ReARMed,PCSX-ReARMed,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+RCA Studio II,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+SAM Coupe,,samcoupe,no,yes,none,SimCoupe,SimCoupe,native_playable,retroarch_rmp,verified_zero_pinball,0,0,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect SimCoupe keyboard/VKBD options on LU (verified_zero_pinball).
+Sammy Atomiswave,Sammy Atomiswave,atomiswave,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,marginal,standalone_or_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+ScummVM,ScummVM,scummvm,yes,yes,lr-scummvm / scummvm,ScummVM,ScummVM,native_playable,standalone_or_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sega 32X,Sega32X,sega32x,yes,yes,lr-picodrive,PicoDrive,PicoDrive,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sega CD,SegaCD,segacd,yes,yes,lr-picodrive,Genesis Plus GX / PicoDrive,PicoDrive,native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Sega Dreamcast,SegaDreamcast,dreamcast,yes,yes,flycast (standalone) / lr-flycastvl,Flycast (standalone / libretro),Flycast,marginal,standalone_or_rmp,has_titles,0,2,standard_gamepad,none,not_applicable,none_known,
+Sega Game Gear,SegaGameGear,gamegear,yes,yes,lr-genesisplusgx,Genesis Plus GX / Gearsystem,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,3,0,standard_gamepad,none,not_applicable,none_known,
+Sega Genesis,SegaGenesis,genesis,yes,yes,lr-genesisplusgx / lr-fbneo,Genesis Plus GX / PicoDrive,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,6,1,standard_gamepad,none,not_applicable,none_known,
+Sega Master System,SegaMasterSystem,mastersystem,yes,yes,lr-genesisplusgx,Genesis Plus GX,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,1,1,standard_gamepad,none,not_applicable,none_known,
+Sega Model 2,,arcade,yes,yes,lr-m2emu / m2emu,MAME,m2emu (One saUCE experimental),marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sega MSU-MD,Sega MSU-MD,genesis,yes,yes,lr-genesisplusgx,Genesis Plus GX,Genesis Plus GX,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sega NAOMI,Sega Naomi,naomi,yes,yes,flycast / lr-flycastvl,Flycast,Flycast,marginal,standalone_or_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sega Saturn,,segasaturn,no,yes,none (Yabause dir in appdata only),Yabause / YabaSanshiro / Beetle Saturn,Yabause / Beetle Saturn,marginal,retroarch_rmp,has_titles,0,7,standard_gamepad,none,not_applicable,none_known,
+Sega SG-1000,SegaSG-1000,sg1000,yes,yes,lr-genesisplusgx,Genesis Plus GX / BlueMSX,Genesis Plus GX,native_playable,retroarch_rmp,has_titles,1,0,standard_gamepad,none,not_applicable,none_known,
+Sega Titan Video,SegaTitanVideo,arcade,yes,yes,lr-mame / lr-kronos / lr-yabause,MAME / Kronos,MAME / Yabause (ST-V),marginal,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sharp X1,SharpX1,x1,yes,yes,lr-xmil,X Millennium (xmil),xmil,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect xmil core options/keymapper on K:\ to verify gameplay without USB keyboard.
+Sharp X68000,Sharp X68000,x68000,yes,yes,lr-px68k / lr-px68k_musashi,PX68K,PX68K,native_playable,retroarch_rmp,has_titles,2,1,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,COLLISION: K:\ px68k_libretro.so verified 'L2 - Menu' default hotkey on Lower-Left Flipper (L2); no VKBD string found in binary. Move PX68K menu off L2 onto top-panel button/Select and verify keymapper on puck.
+Sinclair ZX Spectrum,SinclairZXSpectrum,zxspectrum,yes,yes,lr-fuse,Fuse,fuse,native_playable,retroarch_rmp,has_titles,0,1,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,fuse includes embedded on-screen keyboard on Select + Sinclair/Kempston joystick & keyboard mapping.
+Sinclair ZX81,,zx81,yes,yes,lr-81,EightyOne,EightyOne,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect EightyOne Quick Menu -> Controls on K:\ for ZX81 keyboard keymapper/VKBD.
+SNK Neo Geo AES,,neogeo,yes,yes,lr-fbneo_neogeo,FBNeo,FinalBurn Neo (Neo Geo),native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+SNK Neo Geo CD,SNKNeoGeoCD,neogeocd,yes,yes,lr-neocd,NeoCD,NeoCD,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+SNK Neo Geo Pocket Color,SNKNeoGeoPocketColor,ngpc,yes,yes,lr-mednafen_ngp,Beetle NeoPop,Beetle NeoPop,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Sony PlayStation,SonyPlaystation,psx,yes,yes,lr-pcsx_rearmed / lr-swanstation,PCSX-ReARMed / DuckStation,PCSX-ReARMed,native_playable,retroarch_rmp,has_titles,0,18,standard_gamepad,none,not_applicable,none_known,
+Sony PlayStation 2,,ps2,no,yes,none,PCSX2 / AetherSX2 (non-RK3328 boards),PCSX2 / AetherSX2,unsupported_on_rk3328,standalone_config,has_titles,0,6,standard_gamepad,none,not_applicable,none_known,
+Sony PSP,SonyPSP,psp,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,marginal,standalone_or_rmp,has_titles,0,2,standard_gamepad,none,not_applicable,none_known,
+Sony PSP Minis,SonyPSPMinis,pspminis,yes,yes,ppsspp (standalone),PPSSPP,PPSSPP,native_playable,standalone_or_rmp,has_titles,0,2,standard_gamepad,none,not_applicable,none_known,
+Spectravideo,,spectravideo,no,yes,none,blueMSX,blueMSX,native_playable,retroarch_rmp,has_titles,0,1,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect blueMSX keyboard/keypad options on LU (watch keypad L2/R2 collision).
+Super Nintendo Entertainment System,SNES,snes,yes,yes,lr-snes9x / lr-supafaust,Snes9x / ChimeraSNES,Snes9x,native_playable,retroarch_rmp,has_titles,3,3,standard_gamepad,none,not_applicable,none_known,
+Super Nintendo Project NESted MSU1,SNESProjNested,satellaview,yes,yes,lr-snes9x / lr-supafaust,Snes9x,Snes9x / Supafaust,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Tandy Color Computer / Dragon 32,,coco,no,yes,none,XRoar / MAME,XRoar,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect XRoar VKBD & keymapper options on LU.
+Tandy TRS-80,,trs-80,no,yes,none,MAME / sdltrs,MAME / sdltrs,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect MAME / sdltrs keyboard requirements on LU.
+Tangerine Oric,,oric,no,yes,none,Oricutron,Oricutron,native_playable,retroarch_rmp,has_titles,0,3,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect Oricutron keyboard/VKBD options on LU.
+Thomson MO5,ThompsonM05,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,"Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
+Thomson TO7,ThompsonT07,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,2,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,"Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
+Thomson TO8,ThompsonT08,thomson,yes,yes,lr-theodore,Theodore,Theodore,native_playable,retroarch_rmp,has_titles,0,1,computer_keyboard,doublecheck_required,side_plus_vkbd_hotkey,built_in_vkbd_verified,"Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key)."
+TI 99,,ti99,yes,yes,lr-ti99sim,ti99sim,ti99sim,native_playable,retroarch_rmp,has_titles,0,3,computer_keyboard,doublecheck_required,unverified_check_on_puck,unverified_check_core_options,Inspect ti99sim Quick Menu -> Controls on K:\ for VKBD/alpha key binds (1/2-player start & Space).
+TIC-80,TIC-80,tic80,yes,yes,lr-tic80,TIC-80,TIC-80,native_playable,retroarch_rmp,has_titles,0,1,standard_gamepad,none,not_applicable,none_known,
+Uzebox,,uzebox,no,yes,none,Uzem,Uzem,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+VTech CreatiVision,,mess,yes,yes,lr-mess,MAME / MESS,MESS 2015,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+Watara Supervision,WataraSupervision,mess,yes,yes,lr-km_potator,Potator,Potator,native_playable,retroarch_rmp,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,
+WoW Action Max,WoWActionMax,daphne,yes,yes,hypseus (standalone),Hypseus Singe,Hypseus (Action Max),native_playable,standalone_config,verified_zero_pinball,0,0,standard_gamepad,none,not_applicable,none_known,

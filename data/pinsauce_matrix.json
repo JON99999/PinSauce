@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "hardware_profile": {
     "profile_id": "gamer_pro_side_flippers",
     "device_name": "AtGames Legends Gamer Pro (HID 0838:8918 — Lower Triggers=Flippers, Upper Shoulders=Nudge/Hold)",
@@ -11,7 +11,7 @@
     "hotkey_btn_conflict_note": "Captured live K:\\gamecontrollerdb.txt (2026-12-09): lefttrigger=b13 (lower-L), righttrigger=b7 (lower-R), leftshoulder=b14 (upper-L), rightshoulder=b5 (upper-R). NOTE: udev/HID 0838_8918.cfg scrambles these (l=5, r=7, l2=13, r2=14) and retroarch.cfg sets input_enable_hotkey_btn='5', risking hotkey overlap on upper-right b5 if udev raw indices win.",
     "verified_on_puck": true
   },
-  "total_games": 131,
+  "total_games": 128,
   "games": [
     {
       "game_id": "amstrad_cpc_advanced_pinball_simulator",
@@ -36,6 +36,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -61,6 +62,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -86,6 +88,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -111,6 +114,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -136,6 +140,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -161,6 +166,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -186,6 +192,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -211,6 +218,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -221,7 +229,7 @@
       "rom_basename": "Midnight Magic (USA)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
-      "native_right_flipper": "b",
+      "native_right_flipper": "right",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -233,9 +241,10 @@
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 0
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -246,21 +255,24 @@
       "rom_basename": "Video Pinball (USA)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
-      "native_right_flipper": "b",
+      "native_right_flipper": "right",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 0
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -275,17 +287,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -300,17 +315,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -325,17 +343,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -350,17 +371,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -375,17 +399,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -400,17 +427,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -425,17 +455,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -450,17 +483,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -475,17 +511,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -500,17 +539,20 @@
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "unbind_collision",
+      "native_upper_left": "-1",
+      "native_upper_right": "-1",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 7
+        "input_player1_btn_r2": 7,
+        "input_player1_btn_l": -1,
+        "input_player1_btn_r": -1
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -536,6 +578,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -561,6 +604,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -586,6 +630,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -611,6 +656,28 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {
+        "vice_autostart": "enabled",
+        "vice_autoloadwarp": "enabled",
+        "vice_c64_model": "C64 NTSC",
+        "vice_drive_true_emulation": "disabled",
+        "vice_gfx_colors": "16bit",
+        "vice_jiffydos": "enabled",
+        "vice_joyport": "2",
+        "vice_joyport_type": "1",
+        "vice_keyboard_keymap": "positional",
+        "vice_mapper_l2": "RETROK_LCTRL",
+        "vice_mapper_r2": "RETROK_RSHIFT",
+        "vice_mapper_l": "RETROK_z",
+        "vice_mapper_r": "RETROK_SLASH",
+        "vice_mapper_a": "RETROK_SPACE",
+        "vice_mapper_b": "RETROK_LCTRL",
+        "vice_mapper_x": "RETROK_RETURN",
+        "vice_mapper_y": "RETROK_SPACE",
+        "vice_mapper_select": "TOGGLE_VKBD",
+        "vice_physical_keyboard_pass_through": "enabled",
+        "vice_statusbar": "bottom"
+      },
       "verified_on_puck": true
     },
     {
@@ -636,6 +703,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -661,6 +729,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -682,6 +751,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -703,6 +813,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -724,6 +875,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -745,6 +937,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "NTSC auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -766,6 +999,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -787,6 +1061,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -808,6 +1123,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -829,6 +1185,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "NTSC auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -850,6 +1247,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "NTSC auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -871,6 +1309,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -892,6 +1371,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -913,6 +1433,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -934,6 +1495,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -955,6 +1557,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -976,6 +1619,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -997,6 +1681,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1018,6 +1743,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1039,6 +1805,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1060,6 +1867,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1081,6 +1929,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1102,6 +1991,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1123,6 +2053,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1142,8 +2113,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1163,8 +2179,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1184,8 +2245,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1205,8 +2311,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1226,8 +2377,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1247,8 +2443,53 @@
       "native_upper_right": "",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
-      "rmp_overrides": {},
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
+      },
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l": "---",
+        "puae_mapper_r": "---",
+        "puae_mapper_l2": "---",
+        "puae_mapper_r2": "---"
+      },
       "verified_on_puck": true
     },
     {
@@ -1270,6 +2511,47 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
+      "core_options": {
+        "puae_analogmouse": "both",
+        "puae_analogmouse_deadzone": "20",
+        "puae_analogmouse_speed": "1.0",
+        "puae_autoloadfastforward": "disabled",
+        "puae_bogomem_size": "auto",
+        "puae_chipmem_size": "auto",
+        "puae_collision_level": "playfields",
+        "puae_cpu_compatibility": "normal",
+        "puae_cpu_model": "auto",
+        "puae_crop": "auto",
+        "puae_crop_mode": "both",
+        "puae_fastmem_size": "auto",
+        "puae_floppy_speed": "100",
+        "puae_gfx_colors": "16bit",
+        "puae_immediate_blits": "waiting",
+        "puae_joyport": "joystick",
+        "puae_joyport_order": "1234",
+        "puae_mapper_a": "RETROK_F1",
+        "puae_mapper_b": "RETROK_F2",
+        "puae_mapper_select": "TOGGLE_VKBD",
+        "puae_mapper_start": "SWITCH_JOYMOUSE",
+        "puae_mapper_statusbar": "RETROK_F12",
+        "puae_mapper_x": "RETROK_SPACE",
+        "puae_mapper_y": "RETROK_RETURN",
+        "puae_model": "auto",
+        "puae_model_cd": "CD32",
+        "puae_model_fd": "A500",
+        "puae_model_hd": "A1200",
+        "puae_physicalmouse": "enabled",
+        "puae_statusbar": "bottom",
+        "puae_use_whdload": "files",
+        "puae_video_allow_hz_change": "locked",
+        "puae_video_aspect": "auto",
+        "puae_video_resolution": "auto",
+        "puae_video_standard": "PAL auto",
+        "puae_mapper_l2": "RETROK_LSHIFT",
+        "puae_mapper_r2": "RETROK_RSHIFT",
+        "puae_mapper_l": "RETROK_SPACE",
+        "puae_mapper_r": "RETROK_SPACE"
+      },
       "verified_on_puck": true
     },
     {
@@ -1295,6 +2577,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1305,7 +2588,7 @@
       "rom_basename": "Pinball (USA) (Proto)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
-      "native_right_flipper": "a",
+      "native_right_flipper": "right",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -1317,9 +2600,10 @@
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1329,8 +2613,8 @@
       "core_remap_dir": "MAME 2003-Plus",
       "rom_basename": "bombbee",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "left",
+      "native_right_flipper": "right",
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -1341,10 +2625,11 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1354,8 +2639,8 @@
       "core_remap_dir": "MAME 2003-Plus",
       "rom_basename": "cutieq",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "left",
+      "native_right_flipper": "right",
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -1366,10 +2651,11 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1384,17 +2670,20 @@
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "hold_or_upper_flipper",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1404,8 +2693,8 @@
       "core_remap_dir": "MAME 2003-Plus",
       "rom_basename": "geebeeg",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "left",
+      "native_right_flipper": "right",
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -1416,10 +2705,11 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1445,6 +2735,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1459,17 +2750,20 @@
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1484,17 +2778,20 @@
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "hold_or_upper_flipper",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1509,17 +2806,20 @@
       "native_plunger": "y",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "hold_or_upper_flipper",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1545,6 +2845,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1570,6 +2871,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1579,22 +2881,25 @@
       "core_remap_dir": "FreeIntv",
       "rom_basename": "Pinball (World)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "left",
+      "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1620,6 +2925,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1631,20 +2937,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1670,6 +2979,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1695,6 +3005,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1720,6 +3031,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1745,6 +3057,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1770,6 +3083,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1795,6 +3109,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1820,6 +3135,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1845,6 +3161,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1870,6 +3187,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1881,22 +3199,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "select",
-      "native_upper_right": "select",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8,
-        "input_player1_btn_l": 2,
-        "input_player1_btn_r": 2
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1908,22 +3227,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "select",
-      "native_upper_right": "select",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8,
-        "input_player1_btn_l": 2,
-        "input_player1_btn_r": 2
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1949,6 +3269,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1960,20 +3281,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "select",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 2
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -1985,7 +3309,7 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "none",
@@ -1998,7 +3322,8 @@
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2010,20 +3335,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "right",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 7
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2035,7 +3363,7 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "none",
@@ -2048,7 +3376,8 @@
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2074,6 +3403,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2099,6 +3429,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2110,7 +3441,7 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "none",
@@ -2123,7 +3454,8 @@
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2135,7 +3467,35 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 4
+      },
+      "preserve_plunger": "a",
+      "core_options": {},
+      "verified_on_puck": true
+    },
+    {
+      "game_id": "nintendo_game_boy_pinball_revenge_of_the_gator",
+      "title": "Pinball - Revenge of the 'Gator",
+      "system": "Nintendo Game Boy",
+      "core_remap_dir": "Gambatte",
+      "rom_basename": "Pinball - Revenge of the 'Gator (USA, Europe)",
+      "mapping_mechanism": "retroarch_rmp",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "none",
@@ -2148,15 +3508,16 @@
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
-      "game_id": "nintendo_game_boy_pinball_revenge_of_the_gator",
-      "title": "Pinball - Revenge of the 'Gator",
+      "game_id": "nintendo_game_boy_pinball_dreams",
+      "title": "Pinball Dreams",
       "system": "Nintendo Game Boy",
       "core_remap_dir": "Gambatte",
-      "rom_basename": "Pinball - Revenge of the 'Gator (USA, Europe)",
+      "rom_basename": "Pinball Dreams (USA, Europe)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
@@ -2174,33 +3535,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": true
-    },
-    {
-      "game_id": "nintendo_game_boy_pinball_dreams",
-      "title": "Pinball Dreams",
-      "system": "Nintendo Game Boy",
-      "core_remap_dir": "Gambatte",
-      "rom_basename": "Pinball Dreams (USA, Europe)",
-      "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
-      "target_left_flipper_retropad": "l2",
-      "target_right_flipper_retropad": "r2",
-      "upper_button_role": "nudge",
-      "native_upper_left": "up",
-      "native_upper_right": "up",
-      "target_upper_left_retropad": "l",
-      "target_upper_right_retropad": "r",
-      "rmp_overrides": {
-        "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 4,
-        "input_player1_btn_r": 4
-      },
-      "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2210,22 +3545,25 @@
       "core_remap_dir": "mGBA",
       "rom_basename": "Combo Pack - Sonic Advance + Sonic Pinball Party (USA) (En,Ja,Fr,De,Es+En,Ja,Fr,De,Es,It)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2251,6 +3589,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2278,6 +3617,7 @@
         "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2303,6 +3643,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2312,22 +3653,25 @@
       "core_remap_dir": "mGBA",
       "rom_basename": "Pac-Man Pinball Advance (USA)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
+      "native_plunger": "auto_center_spawn",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "auto_center_spawn",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2337,22 +3681,25 @@
       "core_remap_dir": "mGBA",
       "rom_basename": "Pinball Advance (Europe) (En,Fr,De,Es,It)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_left_flipper": "left",
+      "native_right_flipper": "b",
+      "native_plunger": "b",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "b",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2378,6 +3725,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2389,22 +3737,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "l",
       "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_plunger": "r",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "y",
-      "native_upper_right": "a",
+      "native_upper_left": "right",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 10,
         "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 1,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l": 7,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "r",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2430,6 +3779,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2440,8 +3790,8 @@
       "rom_basename": "Pokemon Pinball - Ruby & Sapphire (USA)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
-      "native_right_flipper": "b",
-      "native_plunger": "down",
+      "native_right_flipper": "a",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
@@ -2452,11 +3802,12 @@
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 0,
+        "input_player1_btn_r2": 8,
         "input_player1_btn_l": 10,
         "input_player1_btn_r": 11
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2466,22 +3817,25 @@
       "core_remap_dir": "mGBA",
       "rom_basename": "Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2507,6 +3861,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2518,7 +3873,7 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "none",
@@ -2531,7 +3886,8 @@
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2543,20 +3899,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "right",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 7
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2582,6 +3941,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2593,20 +3953,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "a",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "down",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 5
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2632,6 +3995,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2643,20 +4007,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "l",
       "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2668,20 +4035,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "l",
       "native_right_flipper": "r",
-      "native_plunger": "down",
+      "native_plunger": "a",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
+      "upper_button_role": "nudge",
+      "native_upper_left": "b",
+      "native_upper_right": "b",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 0
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "a",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2707,6 +4077,7 @@
         "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2716,35 +4087,8 @@
       "core_remap_dir": "Genesis Plus GX",
       "rom_basename": "Pinball Dreams (USA)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
-      "target_left_flipper_retropad": "l2",
-      "target_right_flipper_retropad": "r2",
-      "upper_button_role": "nudge",
-      "native_upper_left": "up",
-      "native_upper_right": "up",
-      "target_upper_left_retropad": "l",
-      "target_upper_right_retropad": "r",
-      "rmp_overrides": {
-        "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 4,
-        "input_player1_btn_r": 4
-      },
-      "preserve_plunger": "down",
-      "verified_on_puck": true
-    },
-    {
-      "game_id": "sega_game_gear_sonic_spinball",
-      "title": "Sonic Spinball",
-      "system": "Sega Game Gear",
-      "core_remap_dir": "Genesis Plus GX",
-      "rom_basename": "Sonic Spinball (USA, Europe)",
-      "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "left",
+      "native_right_flipper": "b",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -2755,10 +4099,37 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
+      "verified_on_puck": true
+    },
+    {
+      "game_id": "sega_game_gear_sonic_spinball",
+      "title": "Sonic Spinball",
+      "system": "Sega Game Gear",
+      "core_remap_dir": "Genesis Plus GX",
+      "rom_basename": "Sonic Spinball (USA, Europe)",
+      "mapping_mechanism": "retroarch_rmp",
+      "native_left_flipper": "left",
+      "native_right_flipper": "b",
+      "native_plunger": "down",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
+      "rmp_overrides": {
+        "input_player1_analog_dpad_mode": 0,
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
+      },
+      "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2784,6 +4155,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2794,7 +4166,7 @@
       "rom_basename": "Crue Ball - Heavy Metal Pinball (USA, Europe)",
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
-      "native_right_flipper": "b",
+      "native_right_flipper": "a",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -2806,9 +4178,10 @@
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 0
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2820,22 +4193,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "b",
-      "native_plunger": "down",
+      "native_plunger": "b",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "a",
-      "native_upper_right": "up",
+      "native_upper_left": "y",
+      "native_upper_right": "y",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 0,
-        "input_player1_btn_l": 8,
-        "input_player1_btn_r": 4
+        "input_player1_btn_l": 1,
+        "input_player1_btn_r": 1
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "b",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2847,22 +4221,23 @@
       "mapping_mechanism": "retroarch_rmp",
       "native_left_flipper": "left",
       "native_right_flipper": "b",
-      "native_plunger": "down",
+      "native_plunger": "b",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "a",
-      "native_upper_right": "up",
+      "native_upper_left": "y",
+      "native_upper_right": "a",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 6,
         "input_player1_btn_r2": 0,
-        "input_player1_btn_l": 8,
-        "input_player1_btn_r": 4
+        "input_player1_btn_l": 1,
+        "input_player1_btn_r": 8
       },
-      "preserve_plunger": "down",
+      "preserve_plunger": "b",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2888,6 +4263,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2897,8 +4273,8 @@
       "core_remap_dir": "Genesis Plus GX",
       "rom_basename": "Sonic Spinball (USA)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "y",
+      "native_right_flipper": "b",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -2909,10 +4285,11 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 1,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2938,33 +4315,7 @@
         "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": true
-    },
-    {
-      "game_id": "sega_genesis_williams_arcade_s_greatest_hits",
-      "title": "Williams Arcade's Greatest Hits",
-      "system": "Sega Genesis",
-      "core_remap_dir": "Genesis Plus GX",
-      "rom_basename": "Williams Arcade's Greatest Hits (USA)",
-      "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "left",
-      "native_right_flipper": "a",
-      "native_plunger": "down",
-      "target_left_flipper_retropad": "l2",
-      "target_right_flipper_retropad": "r2",
-      "upper_button_role": "hold_or_upper_flipper",
-      "native_upper_left": "l",
-      "native_upper_right": "r",
-      "target_upper_left_retropad": "l",
-      "target_upper_right_retropad": "r",
-      "rmp_overrides": {
-        "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 6,
-        "input_player1_btn_r2": 8,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
-      },
-      "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -2974,8 +4325,8 @@
       "core_remap_dir": "Genesis Plus GX",
       "rom_basename": "Sonic Spinball (Europe)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "b",
-      "native_right_flipper": "a",
+      "native_left_flipper": "left",
+      "native_right_flipper": "b",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
@@ -2986,10 +4337,11 @@
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 0,
-        "input_player1_btn_r2": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3015,6 +4367,7 @@
         "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3040,6 +4393,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3065,56 +4419,7 @@
         "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": true
-    },
-    {
-      "game_id": "super_nintendo_ent_arcade_s_greatest_hits",
-      "title": "Arcade's Greatest Hits",
-      "system": "Super Nintendo Entertainment System",
-      "core_remap_dir": "Snes9x",
-      "rom_basename": "Arcade's Greatest Hits (USA)",
-      "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
-      "target_left_flipper_retropad": "l2",
-      "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
-      "target_upper_left_retropad": "l",
-      "target_upper_right_retropad": "r",
-      "rmp_overrides": {
-        "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
-      },
-      "preserve_plunger": "down",
-      "verified_on_puck": true
-    },
-    {
-      "game_id": "super_nintendo_ent_arcade_s_greatest_hits_the_atari",
-      "title": "Arcade's Greatest Hits - The Atari Collection 1",
-      "system": "Super Nintendo Entertainment System",
-      "core_remap_dir": "Snes9x",
-      "rom_basename": "Arcade's Greatest Hits - The Atari Collection 1 (USA)",
-      "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
-      "native_plunger": "down",
-      "target_left_flipper_retropad": "l2",
-      "target_right_flipper_retropad": "r2",
-      "upper_button_role": "none",
-      "native_upper_left": "",
-      "native_upper_right": "",
-      "target_upper_left_retropad": "l",
-      "target_upper_right_retropad": "r",
-      "rmp_overrides": {
-        "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11
-      },
-      "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3124,24 +4429,25 @@
       "core_remap_dir": "Snes9x",
       "rom_basename": "Pinball Dreams (USA)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "up",
-      "native_upper_right": "up",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 4,
-        "input_player1_btn_r": 4
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3151,24 +4457,25 @@
       "core_remap_dir": "Snes9x",
       "rom_basename": "Pinball Fantasies (USA)",
       "mapping_mechanism": "retroarch_rmp",
-      "native_left_flipper": "l",
-      "native_right_flipper": "r",
+      "native_left_flipper": "left",
+      "native_right_flipper": "a",
       "native_plunger": "down",
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "up",
-      "native_upper_right": "up",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l2": 10,
-        "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 4,
-        "input_player1_btn_r": 4
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     },
     {
@@ -3184,18 +4491,19 @@
       "target_left_flipper_retropad": "l2",
       "target_right_flipper_retropad": "r2",
       "upper_button_role": "nudge",
-      "native_upper_left": "y",
-      "native_upper_right": "a",
+      "native_upper_left": "b",
+      "native_upper_right": "x",
       "target_upper_left_retropad": "l",
       "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
         "input_player1_btn_l2": 10,
         "input_player1_btn_r2": 11,
-        "input_player1_btn_l": 1,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l": 0,
+        "input_player1_btn_r": 9
       },
       "preserve_plunger": "down",
+      "core_options": {},
       "verified_on_puck": true
     }
   ]

@@ -16,6 +16,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -35,6 +40,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -54,6 +64,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -73,6 +88,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -92,6 +112,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -111,6 +136,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 built-in VKBD via Select (cap32_combokey) + requires Amstrad Joystick or Amstrad Keyboard device type (not generic RetroPad).",
     "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
@@ -130,6 +160,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "cap32 GX4000 Super Pinball Magic requires Model=6128+ + VKBD via Select fallback.",
     "notes": ""
   },
   {
@@ -149,6 +184,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect lr-applewin / LinApple options on K:\\ & LU for LShift/RShift/Space & paddle/keyboard coverage.",
     "notes": "Broderbund Apple II classic."
   },
   {
@@ -168,6 +208,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect lr-applewin / LinApple options on K:\\ & LU for LShift/RShift/Space & paddle/keyboard coverage.",
     "notes": "Bill Budge classic; One saUCE lr-applewin / LU LinApple."
   },
   {
@@ -187,6 +232,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect lr-applewin / LinApple options on K:\\ & LU for LShift/RShift/Space & paddle/keyboard coverage.",
     "notes": "BudgeCo 1981 Apple II pinball; One saUCE uses lr-applewin, LU uses LinApple."
   },
   {
@@ -206,6 +256,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect GSplus / MAME keyboard/mouse requirements on LU.",
     "notes": "1987 native 16-bit IIgs prototype by ERE Informatique / Accolade (leaked 1991)."
   },
   {
@@ -225,6 +280,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -244,6 +304,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -263,6 +328,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -282,6 +352,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Atari 7800 Midnight Magic is pool/billiards (not pinball); homebrew pinball carts tracked here."
   },
   {
@@ -301,6 +376,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -320,6 +400,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -339,6 +424,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -358,6 +448,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -377,6 +472,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -396,6 +496,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -415,6 +520,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -434,6 +544,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -453,6 +568,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -472,6 +592,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: Atari800 defaults L1 to Atari OPTION; unbind OPTION off L1. K:\\ atari800_libretro.so exposes 'Virtual keyboard' RetroPad descriptor (no atari800_vkbd_enabled .opt key). Advanced Pinball Simulator needs keyboard (Z/Slash/Space).",
     "notes": ""
   },
   {
@@ -491,6 +616,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Verify on puck whether BigPEmu table-select/pause needs Jaguar 12-key keypad (*, #, 1-9) beyond A/B/C/D-Pad + Pro L/R.",
     "notes": "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."
   },
   {
@@ -510,6 +640,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Verify on puck whether BigPEmu table-select/pause needs Jaguar 12-key keypad (*, #, 1-9) beyond A/B/C/D-Pad + Pro L/R.",
     "notes": "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."
   },
   {
@@ -529,6 +664,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -548,6 +688,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect HatariB/Hatari core options & keymapper on K:\\ for VKBD toggle and L2/R2 keyboard/joystick binds.",
     "notes": "Unique Development STe pinball; absent from manifest."
   },
   {
@@ -567,6 +712,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect HatariB/Hatari core options & keymapper on K:\\ for VKBD toggle and L2/R2 keyboard/joystick binds.",
     "notes": "Loriciels Atari ST pinball; absent from manifest."
   },
   {
@@ -586,6 +736,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect b-em / MAME keymapper & VKBD on LU for BBC Micro Video Pinball / Micro Ball.",
     "notes": "R-Cade bbcmicro system (1987)."
   },
   {
@@ -605,6 +760,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect b-em / MAME keymapper & VKBD on LU for BBC Micro Video Pinball / Micro Ball.",
     "notes": "R-Cade bbcmicro system (1988)."
   },
   {
@@ -624,6 +784,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth.",
     "notes": "LittleWing classic 68k Mac pinball (R-Cade macintosh)."
   },
   {
@@ -643,6 +808,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth.",
     "notes": "LittleWing / Amtex licensed Bally table (R-Cade macintosh)."
   },
   {
@@ -662,6 +832,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth.",
     "notes": "LittleWing classic 68k Mac pinball (R-Cade macintosh)."
   },
   {
@@ -681,6 +856,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect BasiliskII / Mini vMac keymapper/mouse requirements on LU for Crystal Caliburn / Loony Labyrinth.",
     "notes": "LittleWing debut 68k Mac pinball (R-Cade macintosh)."
   },
   {
@@ -700,6 +880,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "retropad_keypad_only",
+    "vkbd_or_keypad_hotkey_note": "K:\\ Gearcoleco exposes Keypad 0..9, *, # RetroPad descriptors (no built-in VKBD); map digits 1-4 to top-panel buttons. COLLISION on blueMSX (LU): digits 1-8 overwrite X/Y/R/L/R2/L2.",
     "notes": "D:\\ verified launcher=lr-gearcoleco primary and remap dir='Gearcoleco'."
   },
   {
@@ -719,6 +904,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds.",
     "notes": "Modern native C128 homebrew pinball (itch.io / codebiters); C128 also runs C64 pinball."
   },
   {
@@ -738,6 +928,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": ""
   },
   {
@@ -757,6 +952,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": ""
   },
   {
@@ -776,6 +976,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": ""
   },
   {
@@ -795,6 +1000,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": ""
   },
   {
@@ -814,6 +1024,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": "Codemasters C64 release; CPC version already in manifest."
   },
   {
@@ -833,6 +1048,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": "Psytronik C64 modern homebrew pinball."
   },
   {
@@ -852,6 +1072,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ vice_x64_libretro.so has built-in VKBD on Select + per-game .opt vice_mapper_* (David's Midnight Magic binds L2=LCtrl, R2=RShift, L1=Z, R1=Slash Black Knight Magic Save).",
     "notes": "Synapse Software C64 pinball; absent from manifest."
   },
   {
@@ -871,6 +1096,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -890,6 +1120,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -909,6 +1144,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -928,6 +1168,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -947,6 +1192,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -966,6 +1216,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -985,6 +1240,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1004,6 +1264,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1023,6 +1288,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1042,6 +1312,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1061,6 +1336,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1080,6 +1360,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1099,6 +1384,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1118,6 +1408,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1137,6 +1432,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1156,6 +1456,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1175,6 +1480,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1194,6 +1504,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1213,6 +1528,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1232,6 +1552,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1251,6 +1576,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
@@ -1270,7 +1600,84 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
     "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
+  },
+  {
+    "game_id": "commodore_amiga_1st_person_pinball",
+    "title": "1st Person Pinball",
+    "system": "Commodore Amiga",
+    "rcade_system_id": "amiga1200",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
+    "mapping_mechanism": "amiberry_or_rmp",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
+    "notes": "1989 Cirrus / Tynesoft Amiga OCS/ECS commercial pinball (PAL-only)."
+  },
+  {
+    "game_id": "commodore_amiga_magic_ball",
+    "title": "Magic Ball",
+    "system": "Commodore Amiga",
+    "rcade_system_id": "amiga1200",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
+    "mapping_mechanism": "amiberry_or_rmp",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
+    "notes": "1992 Mac Soft Amiga OCS/ECS commercial pinball (PAL-only)."
+  },
+  {
+    "game_id": "commodore_amiga_pinball_illusions_the_vikings_4",
+    "title": "Pinball Illusions - The Vikings 4-Table Patch (2026 Homebrew)",
+    "system": "Commodore Amiga",
+    "rcade_system_id": "amiga1200",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
+    "mapping_mechanism": "amiberry_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
+    "notes": "Nov 2026 mrdig WHDLoad patch adding the PC-exclusive 4th table (The Vikings) + CD32 joypad support to PinballIllusions v2.2 AGA."
   },
   {
     "game_id": "commodore_amiga_slam_tilt_amiga_aga",
@@ -1289,7 +1696,12 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Premier AGA pinball; absent from One saUCE manifest."
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
+    "notes": "Premier PAL-only AGA pinball; use SlamTilt.slave v3.6 Fast-RAM (native CD32 pad or AMIGA_KB_SLAM_TILT), NOT SlamTilt2MB.slave."
   },
   {
     "game_id": "commodore_amiga_time_scanner_amiga",
@@ -1308,7 +1720,12 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Activision/Sega Amiga conversion; absent from manifest."
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ puae2021_libretro.so has built-in VKBD on Select + per-game .opt puae_mapper_* (L2/R2 LShift/RShift or LAlt/RAlt, L1/R1 Space/Amiga, F1-F4 on top deck). Watch aspect ratio & mouse-vs-joystick on puck.",
+    "notes": "Activision/Sega Amiga conversion; verify US NTSC vs EU PAL release."
   },
   {
     "game_id": "commodore_amiga_cd_pinballfantasies_v2_7_cd32",
@@ -1327,6 +1744,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
   },
   {
@@ -1346,6 +1768,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
   },
   {
@@ -1365,6 +1792,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
   },
   {
@@ -1384,6 +1816,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
   },
   {
@@ -1403,6 +1840,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
   },
   {
@@ -1422,7 +1864,36 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
     "notes": ""
+  },
+  {
+    "game_id": "commodore_amiga_cd_pinball_prelude_cd32",
+    "title": "Pinball Prelude (CD32)",
+    "system": "Commodore Amiga CD32",
+    "rcade_system_id": "amigacd32",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
+    "mapping_mechanism": "amiberry_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 supports native CD32 joypad triggers (L2->L, R2->R) plus Select VKBD fallback and .opt keyboard mappers.",
+    "notes": "Effigy CD32 edition complementing Amiga OCS/AGA manifest entries (PAL-only)."
   },
   {
     "game_id": "commodore_cdtv_powerpinball_v1_1_cdtv",
@@ -1441,6 +1912,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "PUAE 2021 Select VKBD + .opt puae_mapper_* binds (prefer Amiga/CD32 over CDTV where both exist).",
     "notes": ""
   },
   {
@@ -1460,6 +1936,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds.",
     "notes": "1980s C16/Plus/4 16K tape release (Mikronika / Puhasoft)."
   },
   {
@@ -1479,6 +1960,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + .opt vice_mapper_* binds.",
     "notes": "1984 C16/Plus/4 release (Robtek / Pacific Tri Micro; converted from C64 Pinball 9)."
   },
   {
@@ -1498,6 +1984,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + per-game .opt vice_mapper_* binds.",
     "notes": "Classic Commodore VIC-20 pinball release."
   },
   {
@@ -1517,6 +2008,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + per-game .opt vice_mapper_* binds.",
     "notes": "Commodore VIC-20 cartridge pinball."
   },
   {
@@ -1536,6 +2032,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "VICE built-in VKBD on Select + per-game .opt vice_mapper_* binds.",
     "notes": "Commodore VIC-20 pinball/centipede hybrid."
   },
   {
@@ -1555,6 +2056,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "retropad_keypad_only",
+    "vkbd_or_keypad_hotkey_note": "FreeChaF maps console keys 1-4 (TIME/MODE/HOLD/START) to RetroPad Start/Select/face buttons (Pinball Challenge requires console 4 START on 'G?' prompt). Verify shaft twist/push on puck.",
     "notes": ""
   },
   {
@@ -1574,6 +2080,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Vectrex vector-display pinball (1983); absent from manifest index."
   },
   {
@@ -1593,6 +2104,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "O2EM includes built-in transparent VKBD ('Show/Hide Virtual Keyboard' + o2em_vkb_transparency) for membrane keypad game-select prompts (e.g., pressing '1' to start).",
     "notes": ""
   },
   {
@@ -1612,6 +2128,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1631,6 +2152,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1650,6 +2176,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1669,6 +2200,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1688,6 +2224,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1707,6 +2248,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1726,6 +2272,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1745,6 +2296,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1764,6 +2320,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1783,6 +2344,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
@@ -1802,6 +2368,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Williams 1981 shooter-pinball (hyperbal.zip); absent from One saUCE manifest."
   },
   {
@@ -1821,6 +2392,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Japanese rhythm-pinball prototype (musicbal.zip)."
   },
   {
@@ -1840,6 +2416,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Seibu Kaihatsu 1986 arcade pinball (panicroa.zip); absent from One saUCE manifest."
   },
   {
@@ -1859,7 +2440,36 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Nintendo PlayChoice-10 arcade conversion (pc_pinbl.zip)."
+  },
+  {
+    "game_id": "mame_pinbot_playchoice_10",
+    "title": "PinBot (PlayChoice-10)",
+    "system": "MAME",
+    "rcade_system_id": "mame",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "MAME 2003-Plus",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "b",
+    "native_right_flipper": "a",
+    "native_plunger": "y",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Verified MAME ROM pc_pinbt (Nintendo PlayChoice-10 arcade conversion of NES Pin-Bot)."
   },
   {
     "game_id": "mame_solar_war_arcade_proto",
@@ -1878,7 +2488,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Atari 1979 unreleased pinball prototype (solarwar.zip)."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Atari 1979 unreleased pinball prototype (solarwar.zip); requires MAME .lay backdrop overlay."
   },
   {
     "game_id": "mame_time_scanner_arcade",
@@ -1897,7 +2512,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Sega System 16B arcade pinball (timescan.zip); absent from One saUCE manifest."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Sega System 16B arcade pinball (timescan.zip); 8-way + 2 buttons, verify MAME ports on puck."
   },
   {
     "game_id": "mame_video_pinball_arcade",
@@ -1916,7 +2536,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Atari 1979 arcade pinball (videopin.zip); absent from One saUCE manifest."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Atari 1979 arcade pinball (videopin.zip); requires MAME .lay artwork bezel overlay."
   },
   {
     "game_id": "mattel_intellivisi_pinball",
@@ -1929,12 +2554,17 @@
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "FreeIntv",
     "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "left",
-    "native_right_flipper": "right",
+    "native_left_flipper": "b",
+    "native_right_flipper": "a",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "keypad_console",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_mini_keypad_hotkey",
+    "emulator_vkbd_support": "built_in_mini_keypad_verified",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ freeintv_libretro.so binds L/R (L1/R1) to Mini-Keypad toggle and LT/RT (L2/R2) to Keypad Clear/Enter. Move Mini-Keypad to top-panel Y/X (Select swaps controllers); L2=B(L Action), R2=A(R Action), L1/R1=Up(Bump).",
     "notes": ""
   },
   {
@@ -1954,6 +2584,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "Sierra DOS/Win pinball."
   },
   {
@@ -1973,6 +2608,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "Classic DOS 60 FPS pinball; absent from default One saUCE MS-DOS pack."
   },
   {
@@ -1992,6 +2632,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "DOS port of Digital Illusions classic; absent from default MS-DOS pack."
   },
   {
@@ -2011,6 +2656,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "DOS port of Digital Illusions classic; absent from default MS-DOS pack."
   },
   {
@@ -2030,6 +2680,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "DOS port; absent from default MS-DOS pack."
   },
   {
@@ -2049,6 +2704,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "DOS port; absent from default MS-DOS pack."
   },
   {
@@ -2068,6 +2728,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "High-realism DOS pinball; PS1 port may run faster on RK3328."
   },
   {
@@ -2087,6 +2752,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "High-realism DOS pinball; PS1 port may run faster on RK3328."
   },
   {
@@ -2106,6 +2776,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "High-realism DOS pinball; check RK3328 CPU ceiling in DOSBox."
   },
   {
@@ -2125,6 +2800,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "High-realism DOS pinball; PS1 port may run faster on RK3328."
   },
   {
@@ -2144,6 +2824,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "Codemasters DOS pinball; Genesis version is in manifest."
   },
   {
@@ -2163,6 +2848,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_top_deck_keys",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "K:\\ dosbox_pure_libretro.so has dosbox_pure_on_screen_keyboard + Custom Keyboard Bindings directly in .rmp. Watch video aspect ratio and mouse-vs-key combos on puck.",
     "notes": "Epic Pinball engine sibling; absent from default One saUCE MS-DOS pack."
   },
   {
@@ -2182,6 +2872,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect K:\\ fMSX & LU blueMSX options on puck for VKBD toggle and keyboard/joystick keymapper.",
     "notes": "D:\\ verified launcher=lr-fmsx and config dir='fMSX'."
   },
   {
@@ -2201,6 +2896,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect K:\\ fMSX & LU blueMSX options on puck for VKBD toggle and keyboard/joystick keymapper.",
     "notes": "Taito/Euro MSX pinball; absent from manifest index."
   },
   {
@@ -2220,6 +2920,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect K:\\ fMSX & LU blueMSX options on puck for VKBD toggle and keyboard/joystick keymapper.",
     "notes": "HAL Laboratory MSX cartridge pinball."
   },
   {
@@ -2239,6 +2944,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect fMSX / blueMSX VKBD & keymapper on puck; watch blueMSX keypad collision if Coleco/MSX keypad binds activate.",
     "notes": "Hal Laboratory / Konami-era MSX2 pinball simulation."
   },
   {
@@ -2258,6 +2968,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect fMSX / blueMSX VKBD & keymapper on puck; watch blueMSX keypad collision if Coleco/MSX keypad binds activate.",
     "notes": "Playable on MSX2/TurboR via blueMSX/fMSX."
   },
   {
@@ -2277,6 +2992,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PortMaster armhf only; needs 32-bit multiarch libs on aarch64."
   },
   {
@@ -2296,6 +3016,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PortMaster aarch64 pinball-arena action (rtr: true)."
   },
   {
@@ -2315,6 +3040,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PinPuck Phase 2C; 4 verified adoptware tables via gl4es."
   },
   {
@@ -2334,6 +3064,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "3 Full Tilt tables from SpaceCadetPinball fork; BYO data."
   },
   {
@@ -2353,6 +3088,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PortMaster aarch64 release (rtr: true)."
   },
   {
@@ -2372,6 +3112,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PinPuck Phase 2B freeware port."
   },
   {
@@ -2391,6 +3136,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Godot 4.3 requires GLES 3.0+; likely incompatible on Mali-450."
   },
   {
@@ -2410,6 +3160,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Requires FRT 3.2.3 runtime; GLES 2.0 check needed on Mali-450."
   },
   {
@@ -2429,6 +3184,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PinPuck Phase 2B; BYO free itch.io assets."
   },
   {
@@ -2448,6 +3208,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PinPuck Phase 2A target; BYO PINBALL.DAT."
   },
   {
@@ -2467,6 +3232,11 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "PinPuck Phase 2D stretch benchmark on minimal EM .vpx table."
   },
   {
@@ -2486,6 +3256,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified launcher=lr-mednafen_supergrafx and remap dir='Mednafen SuperGrafx'."
   },
   {
@@ -2505,6 +3280,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\\ for VKBD/keymapper coverage.",
     "notes": ""
   },
   {
@@ -2524,6 +3304,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\\ for VKBD/keymapper coverage.",
     "notes": ""
   },
   {
@@ -2543,6 +3328,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\\ for VKBD/keymapper coverage.",
     "notes": ""
   },
   {
@@ -2562,6 +3352,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect QUASI88 RetroArch Quick Menu -> Controls on K:\\ for VKBD/keymapper coverage.",
     "notes": ""
   },
   {
@@ -2581,6 +3376,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\.",
     "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
@@ -2600,6 +3400,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\.",
     "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
@@ -2619,6 +3424,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\.",
     "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
@@ -2638,6 +3448,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\.",
     "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
@@ -2657,6 +3472,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Neko Project II kai Quick Menu -> Controls & menu key options on K:\\.",
     "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
@@ -2676,6 +3496,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Alien Crush & Devil's Crush run under Mednafen SuperGrafx on One saUCE v2."
   },
   {
@@ -2695,6 +3520,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Alien Crush & Devil's Crush run under Mednafen SuperGrafx on One saUCE v2."
   },
   {
@@ -2714,6 +3544,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Face/Telenet TG16 pinball; absent from One saUCE TG16 manifest."
   },
   {
@@ -2733,6 +3568,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "special_analog_or_touch",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed.",
     "notes": "D:\\ verified launcher=drastic (standalone). Use DraStic input cfg on One saUCE or melonDS .rmp on LU; touch-heavy DS titles may need right-stick pointer."
   },
   {
@@ -2752,6 +3592,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "special_analog_or_touch",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed.",
     "notes": "SouthPeak/TopWare NDS pinball compilation."
   },
   {
@@ -2771,6 +3616,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "special_analog_or_touch",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed.",
     "notes": "Zen Studios NDS adventure pinball."
   },
   {
@@ -2790,6 +3640,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "special_analog_or_touch",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "Touch screen acts as table nudge in Metroid Prime Pinball; use DraStic right-stick pointer if needed.",
     "notes": "Fuse Games DSiWare release; verify DSiWare NAND support."
   },
   {
@@ -2809,6 +3664,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2828,6 +3688,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2847,6 +3712,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2866,6 +3736,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2885,6 +3760,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Rare/Williams NES conversion; absent from manifest."
   },
   {
@@ -2904,6 +3784,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "NTVIC/KID NES Family Pinball US release; absent from manifest."
   },
   {
@@ -2923,6 +3808,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2942,6 +3832,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2961,6 +3856,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -2980,6 +3880,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Square Disk System pinball; absent from FDS manifest."
   },
   {
@@ -2999,6 +3904,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "1983 Nintendo Game & Watch Panorama/Dual-Screen pinball."
   },
   {
@@ -3018,6 +3928,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
   },
   {
@@ -3037,6 +3952,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
   },
   {
@@ -3056,6 +3976,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
   },
   {
@@ -3075,6 +4000,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Williams GB port; absent from GB manifest."
   },
   {
@@ -3094,6 +4024,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Jaleco Super Bikkuriman/Compati GB pinball."
   },
   {
@@ -3113,6 +4048,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3132,6 +4072,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3151,6 +4096,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3170,6 +4120,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3189,6 +4144,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3208,6 +4168,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3227,6 +4192,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3246,6 +4216,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3265,6 +4240,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3284,6 +4264,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3303,6 +4288,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
@@ -3322,6 +4312,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
@@ -3341,6 +4336,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
@@ -3360,6 +4360,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
@@ -3379,6 +4384,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
@@ -3398,6 +4408,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
@@ -3417,6 +4432,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Jupiter/Banpresto GBC pinball; uses same core engine as Pokemon Pinball."
   },
   {
@@ -3436,6 +4456,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; tracked for R-Cade Rock5B/x86 completeness."
   },
   {
@@ -3455,6 +4480,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3474,6 +4504,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified config dir is 'Mednafen VB'."
   },
   {
@@ -3493,6 +4528,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D:\\ verified config dir is 'Mednafen VB'."
   },
   {
@@ -3512,6 +4552,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2006 Wii release (FarSight / Crave). Unsupported on RK3328."
   },
   {
@@ -3531,6 +4576,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2008 Wii release (FarSight / Crave; 10 classic tables). Unsupported on RK3328."
   },
   {
@@ -3550,6 +4600,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2013 Wii U eShop release (Zen Studios). Unsupported on RK3328."
   },
   {
@@ -3569,6 +4624,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2005 Ideaworks3D / Nokia (80+ stacked boards). Unsupported on RK3328."
   },
   {
@@ -3588,6 +4648,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2001 LandWare billiards-themed Palm OS pinball."
   },
   {
@@ -3607,6 +4672,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "2002 Gameloft sci-fi Palm OS pinball."
   },
   {
@@ -3626,6 +4696,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3645,6 +4720,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "First-person pinball inside the ball; PF Magic."
   },
   {
@@ -3664,6 +4744,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Panasonic/Japanese 3DO pinball release."
   },
   {
@@ -3683,6 +4768,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Archive.org PhilipsCD-i v2.0b2.zip live; 1991 Philips Interactive Media release."
   },
   {
@@ -3702,7 +4792,36 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Notable PICO-8 fantasy-console pinball cart; BYO .p8/.png."
+  },
+  {
+    "game_id": "sega_cd_mega_pinball_fantasies_2026_beta",
+    "title": "Mega Pinball Fantasies (2026 Beta)",
+    "system": "Sega CD",
+    "rcade_system_id": "segacd",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PicoDrive",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Nov 2026 Mega-CD edition with CD audio + Sega CD co-processor physics; upgrades Sega CD -> has_titles."
   },
   {
     "game_id": "sega_dreamcast_neo_golden_logres_dreamcast",
@@ -3721,6 +4840,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SUCCESS Corp. Japanese Dreamcast pinball."
   },
   {
@@ -3740,6 +4864,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Cancelled/prototype Dreamcast port."
   },
   {
@@ -3759,6 +4888,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3778,6 +4912,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3797,6 +4936,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3816,6 +4960,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
@@ -3835,6 +4984,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
@@ -3854,6 +5008,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
@@ -3873,6 +5032,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
@@ -3892,6 +5056,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
@@ -3911,26 +5080,36 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
-    "game_id": "sega_genesis_williams_arcade_s_greatest_hits",
-    "title": "Williams Arcade's Greatest Hits",
+    "game_id": "sega_genesis_mega_pinball_fantasies_2026_beta",
+    "title": "Mega Pinball Fantasies (2026 Beta)",
     "system": "Sega Genesis",
     "rcade_system_id": "genesis",
-    "in_onesauce_manifest": "yes",
-    "onesauce_rom_path": "Williams Arcade's Greatest Hits (USA).gen",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "Genesis Plus GX",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
-    "native_right_flipper": "a",
+    "native_right_flipper": "b",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Nov 2026 homebrew conversion of Amiga Pinball Fantasies (~5 MB ROM)."
   },
   {
     "game_id": "sega_master_system_sonic_spinball",
@@ -3949,6 +5128,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -3968,6 +5152,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Compile-developed SMS cart includes full pinball table."
   },
   {
@@ -3987,6 +5176,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only. Heavy on RK3328."
   },
   {
@@ -4006,6 +5200,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only. Revised Saturn edition."
   },
   {
@@ -4025,6 +5224,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only. Heavy on RK3328."
   },
   {
@@ -4044,6 +5248,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only."
   },
   {
@@ -4063,6 +5272,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only; Japanese Saturn port."
   },
   {
@@ -4082,6 +5296,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only; Coconuts Japan Saturn release."
   },
   {
@@ -4101,6 +5320,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Legends Unchained only; European Saturn port."
   },
   {
@@ -4120,6 +5344,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -4139,6 +5368,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect xmil core options/keymapper on K:\\ to verify gameplay without USB keyboard.",
     "notes": "1980s Sharp X1 release; supported via lr-xmil."
   },
   {
@@ -4158,6 +5392,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect xmil core options/keymapper on K:\\ to verify gameplay without USB keyboard.",
     "notes": "1980s Sharp X1 release; supported via lr-xmil."
   },
   {
@@ -4177,6 +5416,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ px68k_libretro.so verified 'L2 - Menu' default hotkey on Lower-Left Flipper (L2); no VKBD string found in binary. Move PX68K menu off L2 onto top-panel button/Select and verify keymapper on puck.",
     "notes": "D:\\ verified appdata/retroarch/config dir is uppercase 'PX68K'."
   },
   {
@@ -4196,7 +5440,36 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ px68k_libretro.so verified 'L2 - Menu' default hotkey on Lower-Left Flipper (L2); no VKBD string found in binary. Move PX68K menu off L2 onto top-panel button/Select and verify keymapper on puck.",
     "notes": "D:\\ verified appdata/retroarch/config dir is uppercase 'PX68K'."
+  },
+  {
+    "game_id": "sharp_x68000_lucy_shot",
+    "title": "Lucy Shot",
+    "system": "Sharp X68000",
+    "rcade_system_id": "x68000",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PX68K",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "right",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "COLLISION: K:\\ px68k_libretro.so verified 'L2 - Menu' default hotkey on Lower-Left Flipper (L2); no VKBD string found in binary. Move PX68K menu off L2 onto top-panel button/Select and verify keymapper on puck.",
+    "notes": "Notable Sharp X68000 pinball release; watch PX68K L2 menu collision."
   },
   {
     "game_id": "sinclair_zx_spectr_advanced_pinball_simulator_zx_sp",
@@ -4215,6 +5488,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "fuse includes embedded on-screen keyboard on Select + Sinclair/Kempston joystick & keyboard mapping.",
     "notes": "ZX Spectrum pack exists in One saUCE, title absent from manifest."
   },
   {
@@ -4234,6 +5512,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect EightyOne Quick Menu -> Controls on K:\\ for ZX81 keyboard keymapper/VKBD.",
     "notes": "1982 Timex Computer Corp. ZX81 release; supported via lr-81."
   },
   {
@@ -4253,6 +5536,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect EightyOne Quick Menu -> Controls on K:\\ for ZX81 keyboard keymapper/VKBD.",
     "notes": "1980s Timex ZX81 sequel; supported via lr-81."
   },
   {
@@ -4272,7 +5560,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "PS1 Wildfire Studios pinball."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "L1/R1 flippers, D-Pad Up directions for table shake/nudge."
   },
   {
     "game_id": "sony_playstation_dragon_beat_legend_of_pinball_ps",
@@ -4291,6 +5584,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Taito fantasy RPG pinball (JP)."
   },
   {
@@ -4310,6 +5608,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Budget PAL/US Wildfire-engine pinball."
   },
   {
@@ -4323,13 +5626,18 @@
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PCSX-ReARMed",
     "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "l",
-    "native_right_flipper": "r",
-    "native_plunger": "down",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "a",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Epic/Digital Extremes PS1 pinball."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "D-Pad=L Flipper, X(B=0)=R Flipper, L1/R1=Nudge, Circle(A=8)=Plunger."
   },
   {
     "game_id": "sony_playstation_hyper_3d_pinball_tilt_ps1",
@@ -4348,7 +5656,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "NMC/Virgin 3D table pack on PS1."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "PSX DataCenter SLPS-00395: L1/R1=Flippers, L2/R2=Shake, Down=Plunger."
   },
   {
     "game_id": "sony_playstation_kiss_pinball_ps1",
@@ -4367,7 +5680,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "PS1 Wildfire Studios pinball."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "L1/R1 flippers, D-Pad Up directions for table shake/nudge."
   },
   {
     "game_id": "sony_playstation_kyutenkai_fantastic_pinball_ps1",
@@ -4386,6 +5704,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "TechnoSoleil arcade/magical pinball (JP/EU)."
   },
   {
@@ -4405,6 +5728,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Screaming Mad George horror pinball (JP)."
   },
   {
@@ -4424,6 +5752,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Budget Wildfire/XS Games PS1 pinball."
   },
   {
@@ -4443,6 +5776,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SUCCESS Corp. PS1 pinball."
   },
   {
@@ -4462,6 +5800,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Bandai PS1 licensed pinball."
   },
   {
@@ -4481,6 +5824,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
   },
   {
@@ -4500,6 +5848,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
   },
   {
@@ -4519,6 +5872,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
   },
   {
@@ -4538,6 +5896,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
   },
   {
@@ -4557,6 +5920,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "D3 Publisher Simple 1500 budget pinball."
   },
   {
@@ -4570,32 +5938,18 @@
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PCSX-ReARMed",
     "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "l",
-    "native_right_flipper": "r",
-    "native_plunger": "down",
+    "native_left_flipper": "left",
+    "native_right_flipper": "y",
+    "native_plunger": "a",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "PS1 Digital Illusions/21st Century pinball."
-  },
-  {
-    "game_id": "sony_playstation_williams_arcade_s_greatest_hits",
-    "title": "Williams Arcade's Greatest Hits (PS1)",
-    "system": "Sony PlayStation",
-    "rcade_system_id": "psx",
-    "in_onesauce_manifest": "unindexed_pack",
-    "onesauce_rom_path": "",
-    "onesauce_supported": "yes",
-    "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "PCSX-ReARMed",
-    "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "l",
-    "native_right_flipper": "r",
-    "native_plunger": "down",
-    "mapping_status": "planned",
-    "mapping_test_status": "untested",
-    "compatibility_test_status": "untested",
-    "notes": "Includes Joust/Defender/etc.; Pinball Hall of Fame is PSP."
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
+    "notes": "Prefer USA NTSC-U ISO. Left=L Flipper, Square(Y=1)=R Flipper, L1/R1=Nudge, Circle(A=8)=Plunger."
   },
   {
     "game_id": "sony_playstation_worms_pinball_ps1",
@@ -4614,6 +5968,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Team17 PS1 spinoff table."
   },
   {
@@ -4633,6 +5992,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."
   },
   {
@@ -4652,6 +6016,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."
   },
   {
@@ -4671,6 +6040,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; PAL budget PS2 release."
   },
   {
@@ -4690,6 +6064,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; PSP version exists for lightweight boards."
   },
   {
@@ -4709,6 +6088,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; PSP version exists for lightweight boards."
   },
   {
@@ -4728,6 +6112,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Unsupported on RK3328 puck; Europe/Budget PS2 release."
   },
   {
@@ -4747,6 +6136,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Check RK3328 PPSSPP framerate."
   },
   {
@@ -4766,6 +6160,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Check RK3328 PPSSPP framerate."
   },
   {
@@ -4785,6 +6184,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Lightweight PSP Mini port of Amiga classic."
   },
   {
@@ -4804,6 +6208,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Lightweight PSP Mini port of Amiga classic."
   },
   {
@@ -4823,45 +6232,12 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect blueMSX keyboard/keypad options on LU (watch keypad L2/R2 collision).",
     "notes": "1983 SVI-318/SVI-328 cartridge (Serial SD291C; MAME svi318_cart)."
-  },
-  {
-    "game_id": "super_nintendo_ent_arcade_s_greatest_hits",
-    "title": "Arcade's Greatest Hits",
-    "system": "Super Nintendo Entertainment System",
-    "rcade_system_id": "snes",
-    "in_onesauce_manifest": "yes",
-    "onesauce_rom_path": "Arcade's Greatest Hits (USA).smc",
-    "onesauce_supported": "yes",
-    "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Snes9x",
-    "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "l",
-    "native_right_flipper": "r",
-    "native_plunger": "down",
-    "mapping_status": "planned",
-    "mapping_test_status": "untested",
-    "compatibility_test_status": "untested",
-    "notes": ""
-  },
-  {
-    "game_id": "super_nintendo_ent_arcade_s_greatest_hits_the_atari",
-    "title": "Arcade's Greatest Hits - The Atari Collection 1",
-    "system": "Super Nintendo Entertainment System",
-    "rcade_system_id": "snes",
-    "in_onesauce_manifest": "yes",
-    "onesauce_rom_path": "Arcade's Greatest Hits - The Atari Collection 1 (USA).smc",
-    "onesauce_supported": "yes",
-    "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Snes9x",
-    "mapping_mechanism": "retroarch_rmp",
-    "native_left_flipper": "l",
-    "native_right_flipper": "r",
-    "native_plunger": "down",
-    "mapping_status": "planned",
-    "mapping_test_status": "untested",
-    "compatibility_test_status": "untested",
-    "notes": ""
   },
   {
     "game_id": "super_nintendo_ent_pinball_dreams",
@@ -4880,6 +6256,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -4899,6 +6280,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -4918,6 +6304,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": ""
   },
   {
@@ -4937,6 +6328,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Banpresto Compati Hero SFC pinball; absent from manifest."
   },
   {
@@ -4956,6 +6352,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Compile Super Famicom follow-up to Devil's Crush; absent from manifest."
   },
   {
@@ -4975,6 +6376,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "Meldac SNES sequel; absent from manifest."
   },
   {
@@ -4994,6 +6400,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect XRoar VKBD & keymapper options on LU.",
     "notes": "1980s Radio Shack CoCo cartridge & Dragon 32 release."
   },
   {
@@ -5013,6 +6424,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect XRoar VKBD & keymapper options on LU.",
     "notes": "1987 MichTron Pinball Construction Set-style builder/player."
   },
   {
@@ -5032,6 +6448,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect MAME / sdltrs keyboard requirements on LU.",
     "notes": "1980s Radio Shack TRS-80 Model I/III cassette."
   },
   {
@@ -5051,6 +6472,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect MAME / sdltrs keyboard requirements on LU.",
     "notes": "1978 Paul Kafoure / CLOAD Model I pinball."
   },
   {
@@ -5070,6 +6496,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Oricutron keyboard/VKBD options on LU.",
     "notes": "1984/1985 Cobra Soft / ARG Informatique (Oric-1 / Atmos)."
   },
   {
@@ -5089,6 +6520,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Oricutron keyboard/VKBD options on LU.",
     "notes": "1984 Oric-1 / Atmos pinball (oric.org #119)."
   },
   {
@@ -5108,6 +6544,11 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect Oricutron keyboard/VKBD options on LU.",
     "notes": "1985 ERE Informatique table editor & player (Oric-1 / Atmos)."
   },
   {
@@ -5127,6 +6568,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key).",
     "notes": "1984 Loriciels 100% machine-code Thomson MO5 pinball."
   },
   {
@@ -5146,6 +6592,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key).",
     "notes": "1985 ERE Informatique pinball for Thomson MO5."
   },
   {
@@ -5165,6 +6616,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key).",
     "notes": "1984 Loriciels pinball for Thomson TO7."
   },
   {
@@ -5184,6 +6640,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key).",
     "notes": "1985 ERE Informatique pinball for Thomson TO7."
   },
   {
@@ -5203,6 +6664,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "side_plus_vkbd_hotkey",
+    "emulator_vkbd_support": "built_in_vkbd_verified",
+    "vkbd_or_keypad_hotkey_note": "Theodore includes built-in VKBD (Show/Hide Virtual Keyboard, B=press, long-press B=sticky key).",
     "notes": "1985 ERE Informatique pinball for Thomson TO8 / MO6."
   },
   {
@@ -5222,6 +6688,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect ti99sim Quick Menu -> Controls on K:\\ for VKBD/alpha key binds (1/2-player start & Space).",
     "notes": "1980s classic TI-99/4A single-table pinball."
   },
   {
@@ -5241,6 +6712,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect ti99sim Quick Menu -> Controls on K:\\ for VKBD/alpha key binds (1/2-player start & Space).",
     "notes": "1980s classic TI-99/4A sequel."
   },
   {
@@ -5260,6 +6736,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "computer_keyboard",
+    "keyboard_keypad_audit_flag": "doublecheck_required",
+    "alu_panel_mapping_strategy": "unverified_check_on_puck",
+    "emulator_vkbd_support": "unverified_check_core_options",
+    "vkbd_or_keypad_hotkey_note": "Inspect ti99sim Quick Menu -> Controls on K:\\ for VKBD/alpha key binds (1/2-player start & Space).",
     "notes": "2022 Rasmus Moustgaard homebrew (requires 32K RAM expansion)."
   },
   {
@@ -5279,6 +6760,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
+    "input_device_class": "standard_gamepad",
+    "keyboard_keypad_audit_flag": "none",
+    "alu_panel_mapping_strategy": "not_applicable",
+    "emulator_vkbd_support": "none_known",
+    "vkbd_or_keypad_hotkey_note": "",
     "notes": "TIC-80 homebrew fantasy-console pinball carts; BYO .tic."
   }
 ]

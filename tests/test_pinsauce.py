@@ -57,6 +57,34 @@ class PinSauceTests(unittest.TestCase):
             ps2_row = next(r for r in sys_rows if r["system"] == "Sony PlayStation 2")
             self.assertEqual(ps2_row["rk3328_viability"], "unsupported_on_rk3328")
 
+            # Verify 4 false positives removed & Sega CD upgraded via 8 additions.
+            titles_lower = {e.title.lower() for e in entries}
+            self.assertNotIn("williams arcade's greatest hits", titles_lower)
+            self.assertNotIn("arcade's greatest hits", titles_lower)
+            self.assertNotIn("arcade's greatest hits - the atari collection 1", titles_lower)
+            self.assertNotIn("williams arcade's greatest hits (ps1)", titles_lower)
+
+            for added in (
+                "mega pinball fantasies (2026 beta)",
+                "pinbot (playchoice-10)",
+                "1st person pinball",
+                "magic ball",
+                "pinball prelude (cd32)",
+                "pinball illusions - the vikings 4-table patch (2026 homebrew)",
+                "lucy shot",
+            ):
+                self.assertIn(added, titles_lower)
+
+            segacd_row = next(r for r in sys_rows if r["system"] == "Sega CD")
+            self.assertEqual(segacd_row["pinball_catalog_status"], "has_titles")
+
+            # Every computer/keypad system and catalog title defaults to doublecheck_required.
+            kb_sys = [r for r in sys_rows if r["input_device_class"] in ("computer_keyboard", "keypad_console")]
+            self.assertGreaterEqual(len(kb_sys), 28)
+            self.assertTrue(all(r["keyboard_keypad_audit_flag"] == "doublecheck_required" for r in kb_sys))
+            kb_entries = [e for e in entries if e.input_device_class in ("computer_keyboard", "keypad_console")]
+            self.assertTrue(all(e.keyboard_keypad_audit_flag == "doublecheck_required" for e in kb_entries))
+
             write_catalog_outputs(
                 entries,
                 sys_rows,
@@ -117,9 +145,30 @@ class PinSauceTests(unittest.TestCase):
             self.assertTrue(poke_rmp.exists())
             text = poke_rmp.read_text(encoding="utf-8")
             self.assertIn('input_player1_btn_l2 = "6"', text)
-            self.assertIn('input_player1_btn_r2 = "0"', text)
+            self.assertIn('input_player1_btn_r2 = "8"', text)
             self.assertIn('input_player1_btn_l = "10"', text)
             self.assertIn('input_player1_btn_r = "11"', text)
+
+            # Verify Pass 5 SNES Pinball Dreams (Left/A flippers + L/R nudge) & Genesis Sonic Spinball (Y/B).
+            snes_dreams = (pack_dir / "appdata" / "retroarch" / "config" / "remaps" / "Snes9x" / "Pinball Dreams (USA).rmp").read_text(encoding="utf-8")
+            self.assertIn('input_player1_btn_l2 = "6"', snes_dreams)
+            self.assertIn('input_player1_btn_r2 = "8"', snes_dreams)
+            gen_spinball = (pack_dir / "appdata" / "retroarch" / "config" / "remaps" / "Genesis Plus GX" / "Sonic Spinball (USA).rmp").read_text(encoding="utf-8")
+            self.assertIn('input_player1_btn_l2 = "1"', gen_spinball)
+            self.assertIn('input_player1_btn_r2 = "0"', gen_spinball)
+
+            # Verify PUAE 2021 + VICE x64 per-game .opt generation.
+            self.assertGreater(stats["opt_files"], 20)
+            puae_ntsc = (pack_dir / "appdata" / "retroarch" / "config" / "PUAE 2021" / "PinballFantasies_v3.0_AGA_NTSC_2025.opt").read_text(encoding="utf-8")
+            self.assertIn('puae_video_standard = "NTSC auto"', puae_ntsc)
+            self.assertIn('puae_mapper_l2 = "RETROK_LSHIFT"', puae_ntsc)
+            puae_cd32 = (pack_dir / "appdata" / "retroarch" / "config" / "PUAE 2021" / "PinballFantasies_v3.0_CD32.opt").read_text(encoding="utf-8")
+            self.assertIn('puae_mapper_l2 = "---"', puae_cd32)
+            vice_dmm = (pack_dir / "appdata" / "retroarch" / "config" / "VICE x64" / "David\'s Midnight Magic (USA).opt").read_text(encoding="utf-8")
+            self.assertIn('vice_mapper_l2 = "RETROK_LCTRL"', vice_dmm)
+            self.assertIn('vice_mapper_r2 = "RETROK_RSHIFT"', vice_dmm)
+            self.assertIn('vice_mapper_l = "RETROK_z"', vice_dmm)
+            self.assertIn('vice_mapper_r = "RETROK_SLASH"', vice_dmm)
 
             bad_cfg = pack_dir / "appdata" / "retroarch" / "retroarch.cfg"
             bad_cfg.write_text("# bad\n", encoding="utf-8")
