@@ -8,7 +8,7 @@
     "onesauce_rom_path": "Advanced Pinball Simulator (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -16,7 +16,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_cpc_cobra_pinball",
@@ -27,7 +27,7 @@
     "onesauce_rom_path": "Cobra Pinball (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -35,7 +35,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_cpc_pinball_magic",
@@ -46,7 +46,7 @@
     "onesauce_rom_path": "Pinball Magic (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -54,7 +54,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_cpc_pinball_wizard",
@@ -65,7 +65,7 @@
     "onesauce_rom_path": "Pinball Wizard (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -73,7 +73,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_cpc_soccer_pinball",
@@ -84,7 +84,7 @@
     "onesauce_rom_path": "Soccer Pinball (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -92,7 +92,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_cpc_time_scanner",
@@ -103,7 +103,7 @@
     "onesauce_rom_path": "Time Scanner (Europe).dsk",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -111,7 +111,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is lowercase 'cap32'."
   },
   {
     "game_id": "amstrad_gx4000_super_pinball_magic",
@@ -122,7 +122,7 @@
     "onesauce_rom_path": "Super Pinball Magic (Europe).cpr",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Caprice32",
+    "preferred_core_or_engine": "cap32",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -139,17 +139,17 @@
     "rcade_system_id": "apple2",
     "in_onesauce_manifest": "no",
     "onesauce_rom_path": "",
-    "onesauce_supported": "no",
+    "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "LinApple / AppleWin",
-    "mapping_mechanism": "standalone_config",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
     "native_plunger": "Space",
-    "mapping_status": "standalone_config",
+    "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only."
+    "notes": "Broderbund Apple II classic."
   },
   {
     "game_id": "apple_ii_pinball_construction_set_apple_i",
@@ -158,17 +158,17 @@
     "rcade_system_id": "apple2",
     "in_onesauce_manifest": "no",
     "onesauce_rom_path": "",
-    "onesauce_supported": "no",
+    "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "LinApple / AppleWin",
-    "mapping_mechanism": "standalone_config",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
     "native_plunger": "Space",
-    "mapping_status": "standalone_config",
+    "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only."
+    "notes": "Bill Budge classic; One saUCE lr-applewin / LU LinApple."
   },
   {
     "game_id": "apple_ii_raster_blaster_apple_ii",
@@ -177,17 +177,17 @@
     "rcade_system_id": "apple2",
     "in_onesauce_manifest": "no",
     "onesauce_rom_path": "",
-    "onesauce_supported": "no",
+    "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "LinApple / AppleWin",
-    "mapping_mechanism": "standalone_config",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
     "native_plunger": "Space",
-    "mapping_status": "standalone_config",
+    "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only (rcade-themes apple2)."
+    "notes": "BudgeCo 1981 Apple II pinball; One saUCE uses lr-applewin, LU uses LinApple."
   },
   {
     "game_id": "atari_2600_bumper_bash",
@@ -245,6 +245,25 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": ""
+  },
+  {
+    "game_id": "atari_7800_midnight_magic_atari_7800_note",
+    "title": "Midnight Magic (Atari 7800 Note)",
+    "system": "Atari 7800",
+    "rcade_system_id": "atari7800",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "ProSystem",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Atari 7800 Midnight Magic is pool/billiards (not pinball); homebrew pinball carts tracked here."
   },
   {
     "game_id": "atari_800_advanced_pinball_simulator_cr_mr",
@@ -437,42 +456,42 @@
     "notes": ""
   },
   {
-    "game_id": "atari_jaguar_pinball_fantasies_jaguar",
-    "title": "Pinball Fantasies (Jaguar)",
+    "game_id": "atari_jaguar_pinball_fantasies_atari_jaguar",
+    "title": "Pinball Fantasies (Atari Jaguar)",
     "system": "Atari Jaguar",
     "rcade_system_id": "jaguar",
-    "in_onesauce_manifest": "no",
+    "in_onesauce_manifest": "unindexed_pack",
     "onesauce_rom_path": "",
-    "onesauce_supported": "no",
+    "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Virtual Jaguar",
-    "mapping_mechanism": "retroarch_rmp",
+    "preferred_core_or_engine": "BigPEmu (One saUCE) / Virtual Jaguar (LU)",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only (no Jaguar pack in One saUCE v2)."
+    "notes": "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."
   },
   {
-    "game_id": "atari_jaguar_ruiner_pinball_jaguar",
-    "title": "Ruiner Pinball (Jaguar)",
+    "game_id": "atari_jaguar_ruiner_pinball_atari_jaguar",
+    "title": "Ruiner Pinball (Atari Jaguar)",
     "system": "Atari Jaguar",
     "rcade_system_id": "jaguar",
-    "in_onesauce_manifest": "no",
+    "in_onesauce_manifest": "unindexed_pack",
     "onesauce_rom_path": "",
-    "onesauce_supported": "no",
+    "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Virtual Jaguar",
-    "mapping_mechanism": "retroarch_rmp",
+    "preferred_core_or_engine": "BigPEmu (One saUCE) / Virtual Jaguar (LU)",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only (no Jaguar pack in One saUCE v2)."
+    "notes": "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."
   },
   {
     "game_id": "atari_lynx_pinball_jam",
@@ -529,7 +548,121 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Atari ST pack exists in One saUCE, title absent from manifest."
+    "notes": "Loriciels Atari ST pinball; absent from manifest."
+  },
+  {
+    "game_id": "bbc_micro_micro_ball_bbc_micro",
+    "title": "Micro Ball (BBC Micro)",
+    "system": "BBC Micro",
+    "rcade_system_id": "bbcmicro",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "b-em / MAME",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "R-Cade bbcmicro system (1987)."
+  },
+  {
+    "game_id": "bbc_micro_video_pinball_bbc_micro",
+    "title": "Video Pinball (BBC Micro)",
+    "system": "BBC Micro",
+    "rcade_system_id": "bbcmicro",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "b-em / MAME",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "R-Cade bbcmicro system (1988)."
+  },
+  {
+    "game_id": "classic_macintosh_crystal_caliburn_classic_mac",
+    "title": "Crystal Caliburn (Classic Mac)",
+    "system": "Classic Macintosh",
+    "rcade_system_id": "macintosh",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "BasiliskII / Mini vMac",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "Space",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "LittleWing classic 68k Mac pinball (R-Cade macintosh)."
+  },
+  {
+    "game_id": "classic_macintosh_eight_ball_deluxe_classic_mac",
+    "title": "Eight Ball Deluxe (Classic Mac)",
+    "system": "Classic Macintosh",
+    "rcade_system_id": "macintosh",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "BasiliskII / Mini vMac",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "Space",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "LittleWing / Amtex licensed Bally table (R-Cade macintosh)."
+  },
+  {
+    "game_id": "classic_macintosh_loony_labyrinth_classic_mac",
+    "title": "Loony Labyrinth (Classic Mac)",
+    "system": "Classic Macintosh",
+    "rcade_system_id": "macintosh",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "BasiliskII / Mini vMac",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "Space",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "LittleWing classic 68k Mac pinball (R-Cade macintosh)."
+  },
+  {
+    "game_id": "classic_macintosh_tristan_classic_mac",
+    "title": "Tristan (Classic Mac)",
+    "system": "Classic Macintosh",
+    "rcade_system_id": "macintosh",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "BasiliskII / Mini vMac",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "LShift",
+    "native_right_flipper": "RShift",
+    "native_plunger": "Space",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "LittleWing debut 68k Mac pinball (R-Cade macintosh)."
   },
   {
     "game_id": "colecovision_flipper_slipper",
@@ -540,7 +673,7 @@
     "onesauce_rom_path": "Flipper Slipper (USA).col",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "blueMSX",
+    "preferred_core_or_engine": "Gearcoleco",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -548,7 +681,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified launcher=lr-gearcoleco primary and remap dir='Gearcoleco'."
   },
   {
     "game_id": "commodore_64_3_d_pinball_pinball_power",
@@ -627,6 +760,63 @@
     "notes": ""
   },
   {
+    "game_id": "commodore_64_advanced_pinball_simulator_c64",
+    "title": "Advanced Pinball Simulator (C64)",
+    "system": "Commodore 64",
+    "rcade_system_id": "c64",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE x64",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Codemasters C64 release; CPC version already in manifest."
+  },
+  {
+    "game_id": "commodore_64_mechanicus_c64",
+    "title": "Mechanicus (C64)",
+    "system": "Commodore 64",
+    "rcade_system_id": "c64",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE x64",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Psytronik C64 modern homebrew pinball."
+  },
+  {
+    "game_id": "commodore_64_slamball_c64",
+    "title": "Slamball (C64)",
+    "system": "Commodore 64",
+    "rcade_system_id": "c64",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE x64",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Synapse Software C64 pinball; absent from manifest."
+  },
+  {
     "game_id": "commodore_amiga_obsession_v1_1_2199",
     "title": "Obsession_v1.1_2199",
     "system": "Commodore Amiga",
@@ -635,7 +825,7 @@
     "onesauce_rom_path": "Obsession_v1.1_2199.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -643,7 +833,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballbraindamage_v1_0_aga",
@@ -654,7 +844,7 @@
     "onesauce_rom_path": "PinballBrainDamage_v1.0_AGA.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -662,7 +852,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballdreams_v1_7_0377",
@@ -673,7 +863,7 @@
     "onesauce_rom_path": "PinballDreams_v1.7_0377.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -681,7 +871,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballdreams_v1_7_ntsc",
@@ -692,7 +882,7 @@
     "onesauce_rom_path": "PinballDreams_v1.7_NTSC.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -700,7 +890,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballfantasies_v3_0_0025",
@@ -711,7 +901,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_0025.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -719,7 +909,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_0047",
@@ -730,7 +920,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_AGA_0047.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -738,7 +928,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_chip_0",
@@ -749,7 +939,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_AGA_Chip_0047.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -757,7 +947,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_ntsc_2",
@@ -768,7 +958,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_AGA_NTSC_2025.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -776,7 +966,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_ntsc_c",
@@ -787,7 +977,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_AGA_NTSC_Chip_2025.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -795,7 +985,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballhazard_v1_1",
@@ -806,7 +996,7 @@
     "onesauce_rom_path": "PinballHazard_v1.1.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -814,7 +1004,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballillusions_v2_2_aga_0710",
@@ -825,7 +1015,7 @@
     "onesauce_rom_path": "PinballIllusions_v2.2_AGA_0710.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -833,7 +1023,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballmagic_v1_1_2003",
@@ -844,7 +1034,7 @@
     "onesauce_rom_path": "PinballMagic_v1.1_2003.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -852,7 +1042,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballmania_v1_4_aga_0896",
@@ -863,7 +1053,7 @@
     "onesauce_rom_path": "PinballMania_v1.4_AGA_0896.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -871,7 +1061,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballprelude_v1_2_2114",
@@ -882,7 +1072,7 @@
     "onesauce_rom_path": "PinballPrelude_v1.2_2114.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -890,7 +1080,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballprelude_v1_2_aga_2327",
@@ -901,7 +1091,7 @@
     "onesauce_rom_path": "PinballPrelude_v1.2_AGA_2327.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -909,7 +1099,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballwizard_v1_0",
@@ -920,7 +1110,7 @@
     "onesauce_rom_path": "PinballWizard_v1.0.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -928,7 +1118,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_pinballwizard_v1_0_prerelease",
@@ -939,7 +1129,7 @@
     "onesauce_rom_path": "PinballWizard_v1.0_Prerelease.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -947,7 +1137,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_powerpinball_v1_1",
@@ -958,7 +1148,7 @@
     "onesauce_rom_path": "PowerPinball_v1.1.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -966,7 +1156,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_quicksilverpinball_v1_2",
@@ -977,7 +1167,7 @@
     "onesauce_rom_path": "QuicksilverPinball_v1.2.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -985,7 +1175,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_soccerpinball_v1_2_2522",
@@ -996,7 +1186,7 @@
     "onesauce_rom_path": "SoccerPinball_v1.2_2522.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1004,7 +1194,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_thomasthetankenginepinball_v1_2",
@@ -1015,7 +1205,7 @@
     "onesauce_rom_path": "ThomasTheTankEnginePinball_v1.2_AGA_2629.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1023,7 +1213,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_ultimatepinballquest_v1_01",
@@ -1034,7 +1224,7 @@
     "onesauce_rom_path": "UltimatePinballQuest_v1.01.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1042,7 +1232,7 @@
     "mapping_status": "standalone_config",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "one_saucier v0.6.2 confirms Amiberry is used on One saUCE v2; .rmp targets PUAE while Amiberry requires .uae/controller config."
+    "notes": "D:\\ verified launcher='lr-puae2021, lr-uae4arm, amiberry'; one_saucier v0.6.2 exposes Amiberry options too."
   },
   {
     "game_id": "commodore_amiga_slam_tilt_amiga_aga",
@@ -1053,7 +1243,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1064,6 +1254,25 @@
     "notes": "Premier AGA pinball; absent from One saUCE manifest."
   },
   {
+    "game_id": "commodore_amiga_time_scanner_amiga",
+    "title": "Time Scanner (Amiga)",
+    "system": "Commodore Amiga",
+    "rcade_system_id": "amiga1200",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
+    "mapping_mechanism": "amiberry_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Activision/Sega Amiga conversion; absent from manifest."
+  },
+  {
     "game_id": "commodore_amiga_cd_pinballfantasies_v2_7_cd32",
     "title": "PinballFantasies_v2.7_CD32",
     "system": "Commodore Amiga CD32",
@@ -1072,7 +1281,7 @@
     "onesauce_rom_path": "PinballFantasies_v2.7_CD32.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1091,7 +1300,7 @@
     "onesauce_rom_path": "PinballFantasies_v2.7_CD32_Chip.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1110,7 +1319,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_CD32.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1129,7 +1338,7 @@
     "onesauce_rom_path": "PinballFantasies_v3.0_CD32_Chip.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1148,7 +1357,7 @@
     "onesauce_rom_path": "PinballIllusions_v2.2_CD32.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1167,7 +1376,7 @@
     "onesauce_rom_path": "ThomasTheTankEnginePinball_v1.2_CD32.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1186,7 +1395,7 @@
     "onesauce_rom_path": "PowerPinball_v1.1_CDTV.lha",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Amiberry (standalone) / PUAE",
+    "preferred_core_or_engine": "PUAE 2021 / Amiberry",
     "mapping_mechanism": "amiberry_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -1195,6 +1404,63 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": ""
+  },
+  {
+    "game_id": "commodore_vic_20_pinball_commodore_vic_20",
+    "title": "Pinball (Commodore VIC-20)",
+    "system": "Commodore VIC-20",
+    "rcade_system_id": "c20",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE xvic",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Classic Commodore VIC-20 pinball release."
+  },
+  {
+    "game_id": "commodore_vic_20_pinball_spectacular_vic_20",
+    "title": "Pinball Spectacular (VIC-20)",
+    "system": "Commodore VIC-20",
+    "rcade_system_id": "c20",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE xvic",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Commodore VIC-20 cartridge pinball."
+  },
+  {
+    "game_id": "commodore_vic_20_video_vermin_vic_20",
+    "title": "Video Vermin (VIC-20)",
+    "system": "Commodore VIC-20",
+    "rcade_system_id": "c20",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VICE xvic",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Commodore VIC-20 pinball/centipede hybrid."
   },
   {
     "game_id": "fairchild_channel__pinball_challenge",
@@ -1214,6 +1480,25 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": ""
+  },
+  {
+    "game_id": "gce_vectrex_spinball_vectrex",
+    "title": "Spinball (Vectrex)",
+    "system": "GCE Vectrex",
+    "rcade_system_id": "vectrex",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "VecX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Vectrex vector-display pinball (1983); absent from manifest index."
   },
   {
     "game_id": "magnavox_odyssey_2_pinball",
@@ -1243,7 +1528,7 @@
     "onesauce_rom_path": "bombbee.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1251,7 +1536,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_cutieq",
@@ -1262,7 +1547,7 @@
     "onesauce_rom_path": "cutieq.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1270,7 +1555,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_gcpinbal",
@@ -1281,7 +1566,7 @@
     "onesauce_rom_path": "gcpinbal.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1289,7 +1574,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_geebeeg",
@@ -1300,7 +1585,7 @@
     "onesauce_rom_path": "geebeeg.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1308,7 +1593,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_hotpinbl",
@@ -1319,7 +1604,7 @@
     "onesauce_rom_path": "hotpinbl.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1327,7 +1612,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_pbaction",
@@ -1338,7 +1623,7 @@
     "onesauce_rom_path": "pbaction.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1346,7 +1631,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_pinbo",
@@ -1357,7 +1642,7 @@
     "onesauce_rom_path": "pinbo.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1365,7 +1650,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_spbactn",
@@ -1376,7 +1661,7 @@
     "onesauce_rom_path": "spbactn.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1384,7 +1669,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_speedbal",
@@ -1395,7 +1680,7 @@
     "onesauce_rom_path": "speedbal.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1403,7 +1688,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_vspinbal",
@@ -1414,7 +1699,7 @@
     "onesauce_rom_path": "vspinbal.zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "FinalBurn Neo / MAME 2003-Plus",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1422,7 +1707,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Verified in wn2000/one_sauce_cfg: MAME launchers default to fbneo or mame2003_plus; both FinalBurn Neo and MAME 2003-Plus core dirs verified."
+    "notes": "D:\\ verified MAME settings.conf lists lr-mame2003_plus, lr-fbneo, lr-advmame first; remaps exist under MAME 2003-Plus and FinalBurn Neo."
   },
   {
     "game_id": "mame_hyperball_arcade",
@@ -1441,7 +1726,26 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Williams 1981 arcade shooter-pinball (hyperbal.zip); absent from One saUCE manifest."
+    "notes": "Williams 1981 shooter-pinball (hyperbal.zip); absent from One saUCE manifest."
+  },
+  {
+    "game_id": "mame_music_ball_arcade_proto",
+    "title": "Music Ball (Arcade Proto)",
+    "system": "MAME",
+    "rcade_system_id": "mame",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "MAME 2003-Plus / MAME",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "b",
+    "native_right_flipper": "a",
+    "native_plunger": "y",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Japanese rhythm-pinball prototype (musicbal.zip)."
   },
   {
     "game_id": "mame_panic_road_arcade",
@@ -1463,6 +1767,44 @@
     "notes": "Seibu Kaihatsu 1986 arcade pinball (panicroa.zip); absent from One saUCE manifest."
   },
   {
+    "game_id": "mame_pinball_playchoice_10",
+    "title": "Pinball (PlayChoice-10)",
+    "system": "MAME",
+    "rcade_system_id": "mame",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "MAME 2003-Plus",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "b",
+    "native_right_flipper": "a",
+    "native_plunger": "y",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Nintendo PlayChoice-10 arcade conversion (pc_pinbl.zip)."
+  },
+  {
+    "game_id": "mame_solar_war_arcade_proto",
+    "title": "Solar War (Arcade Proto)",
+    "system": "MAME",
+    "rcade_system_id": "mame",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "MAME 2003-Plus / MAME",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "b",
+    "native_right_flipper": "a",
+    "native_plunger": "y",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Atari 1979 unreleased pinball prototype (solarwar.zip)."
+  },
+  {
     "game_id": "mame_time_scanner_arcade",
     "title": "Time Scanner (Arcade)",
     "system": "MAME",
@@ -1471,7 +1813,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "MAME 2003-Plus / FBNeo",
+    "preferred_core_or_engine": "MAME 2003-Plus / FinalBurn Neo",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "b",
     "native_right_flipper": "a",
@@ -1528,7 +1870,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1547,7 +1889,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1566,7 +1908,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1585,7 +1927,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1604,7 +1946,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1623,7 +1965,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1642,7 +1984,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1661,7 +2003,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1680,7 +2022,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1699,7 +2041,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1718,7 +2060,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1737,7 +2079,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DOSBox-Pure / DOSBox-X",
+    "preferred_core_or_engine": "DOSBox-pure",
     "mapping_mechanism": "dosbox_or_rmp",
     "native_left_flipper": "LShift",
     "native_right_flipper": "RShift",
@@ -1756,7 +2098,7 @@
     "onesauce_rom_path": "Flipper Slipper (Japan).rom",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "blueMSX",
+    "preferred_core_or_engine": "fMSX",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -1764,7 +2106,83 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified launcher=lr-fmsx and config dir='fMSX'."
+  },
+  {
+    "game_id": "microsoft_msx_pinball_blaster_msx",
+    "title": "Pinball Blaster (MSX)",
+    "system": "Microsoft MSX",
+    "rcade_system_id": "msx1",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "fMSX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Taito/Euro MSX pinball; absent from manifest index."
+  },
+  {
+    "game_id": "microsoft_msx_rollerball_msx",
+    "title": "Rollerball (MSX)",
+    "system": "Microsoft MSX",
+    "rcade_system_id": "msx1",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "fMSX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "HAL Laboratory MSX cartridge pinball."
+  },
+  {
+    "game_id": "msx2_msx_turbor_fire_ball_msx2",
+    "title": "Fire Ball (MSX2)",
+    "system": "MSX2 / MSX TurboR",
+    "rcade_system_id": "msx2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "blueMSX / fMSX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Hal Laboratory / Konami-era MSX2 pinball simulation."
+  },
+  {
+    "game_id": "msx2_msx_turbor_rollerball_msx2",
+    "title": "Rollerball (MSX2)",
+    "system": "MSX2 / MSX TurboR",
+    "rcade_system_id": "msx2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "blueMSX / fMSX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Playable on MSX2/TurboR via blueMSX/fMSX."
   },
   {
     "game_id": "native_linux_portm_botbreak",
@@ -1840,7 +2258,7 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Discovered in Step-0; 3 tables from SpaceCadetPinball fork, BYO data."
+    "notes": "3 Full Tilt tables from SpaceCadetPinball fork; BYO data."
   },
   {
     "game_id": "native_linux_portm_grow_seed_pinball",
@@ -1859,7 +2277,7 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Added to PortMaster 2026-08-05 (rtr: true)."
+    "notes": "PortMaster aarch64 release (rtr: true)."
   },
   {
     "game_id": "native_linux_portm_nova_pinball_l_ve2d",
@@ -1897,7 +2315,7 @@
     "mapping_status": "native_sdl2",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Godot 4.3 generally requires GLES 3.0+; likely incompatible on Mali-450."
+    "notes": "Godot 4.3 requires GLES 3.0+; likely incompatible on Mali-450."
   },
   {
     "game_id": "native_linux_portm_pinball_disc_room",
@@ -1984,7 +2402,7 @@
     "onesauce_rom_path": "Super Metal Crusher (Japan).pce",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle PCE Fast",
+    "preferred_core_or_engine": "Mednafen SuperGrafx",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "a",
@@ -1992,7 +2410,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified launcher=lr-mednafen_supergrafx and remap dir='Mednafen SuperGrafx'."
   },
   {
     "game_id": "nec_pc_8801_david_s_midnight_magic",
@@ -2079,7 +2497,7 @@
     "onesauce_rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 1 of 3)(Disk A).fdd",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Neko Project II Kai",
+    "preferred_core_or_engine": "Neko Project II kai",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -2087,7 +2505,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
     "game_id": "nec_pc_9801_robo_crush_2_2",
@@ -2098,7 +2516,7 @@
     "onesauce_rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 2 of 3)(Disk B).fdd",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Neko Project II Kai",
+    "preferred_core_or_engine": "Neko Project II kai",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -2106,7 +2524,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
     "game_id": "nec_pc_9801_robo_crush_2_3",
@@ -2117,7 +2535,7 @@
     "onesauce_rom_path": "Robo Crush 2 (19xx)(System Soft)(Disk 3 of 3)(Disk C).fdd",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Neko Project II Kai",
+    "preferred_core_or_engine": "Neko Project II kai",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -2125,7 +2543,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
     "game_id": "nec_pc_9801_robo_crush_98",
@@ -2136,7 +2554,7 @@
     "onesauce_rom_path": "Robo Crush 98 (19xx)(System Soft)(Disk 1 of 2).fdd",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Neko Project II Kai",
+    "preferred_core_or_engine": "Neko Project II kai",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -2144,7 +2562,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
     "game_id": "nec_pc_9801_robo_crush_98_2",
@@ -2155,7 +2573,7 @@
     "onesauce_rom_path": "Robo Crush 98 (19xx)(System Soft)(Disk 2 of 2).fdd",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Neko Project II Kai",
+    "preferred_core_or_engine": "Neko Project II kai",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -2163,7 +2581,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is 'Neko Project II kai'."
   },
   {
     "game_id": "nec_turbografx_16_alien_crush",
@@ -2174,7 +2592,7 @@
     "onesauce_rom_path": "Alien Crush (USA).pce",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle PCE Fast",
+    "preferred_core_or_engine": "Mednafen SuperGrafx",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "a",
@@ -2182,7 +2600,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Alien Crush / Devil's Crush use Left (or Up/Down) for left flipper and II/I for right flipper."
+    "notes": "Alien Crush & Devil's Crush run under Mednafen SuperGrafx on One saUCE v2."
   },
   {
     "game_id": "nec_turbografx_16_devil_s_crush",
@@ -2193,7 +2611,7 @@
     "onesauce_rom_path": "Devil's Crush (USA).pce",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle PCE Fast",
+    "preferred_core_or_engine": "Mednafen SuperGrafx",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "a",
@@ -2201,18 +2619,18 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Alien Crush / Devil's Crush use Left (or Up/Down) for left flipper and II/I for right flipper."
+    "notes": "Alien Crush & Devil's Crush run under Mednafen SuperGrafx on One saUCE v2."
   },
   {
-    "game_id": "nec_turbografx_16_time_cruise",
-    "title": "Time Cruise",
+    "game_id": "nec_turbografx_16_time_cruise_tg16",
+    "title": "Time Cruise (TG16)",
     "system": "NEC TurboGrafx-16",
     "rcade_system_id": "tg16",
     "in_onesauce_manifest": "no",
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle PCE Fast",
+    "preferred_core_or_engine": "Mednafen SuperGrafx",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "a",
@@ -2231,15 +2649,72 @@
     "onesauce_rom_path": "Metroid Prime Pinball (USA).zip",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "DeSmuME / MelonDS",
-    "mapping_mechanism": "retroarch_rmp",
+    "preferred_core_or_engine": "DraStic (One saUCE) / melonDS (LU)",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Metroid Prime Pinball uses L/R flippers; touch screen used only for nudging/menus."
+    "notes": "D:\\ verified launcher=drastic (standalone). Use DraStic input cfg on One saUCE or melonDS .rmp on LU; touch-heavy DS titles may need right-stick pointer."
+  },
+  {
+    "game_id": "nintendo_ds_dream_pinball_3d_nds",
+    "title": "Dream Pinball 3D (NDS)",
+    "system": "Nintendo DS",
+    "rcade_system_id": "nds",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "DraStic (One saUCE) / melonDS (LU)",
+    "mapping_mechanism": "standalone_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "SouthPeak/TopWare NDS pinball compilation."
+  },
+  {
+    "game_id": "nintendo_ds_flipper_critters_nds",
+    "title": "Flipper Critters (NDS)",
+    "system": "Nintendo DS",
+    "rcade_system_id": "nds",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "DraStic (One saUCE) / melonDS (LU)",
+    "mapping_mechanism": "standalone_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Zen Studios NDS adventure pinball."
+  },
+  {
+    "game_id": "nintendo_ds_pinball_pulse_the_ancients_becko",
+    "title": "Pinball Pulse: The Ancients Beckon (DSiWare)",
+    "system": "Nintendo DS",
+    "rcade_system_id": "nds",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "melonDS / DraStic",
+    "mapping_mechanism": "standalone_or_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Fuse Games DSiWare release; verify DSiWare NAND support."
   },
   {
     "game_id": "nintendo_entertain_high_speed",
@@ -2318,6 +2793,44 @@
     "notes": ""
   },
   {
+    "game_id": "nintendo_entertain_pin_bot_nes",
+    "title": "Pin-Bot (NES)",
+    "system": "Nintendo Entertainment System",
+    "rcade_system_id": "nes",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "FCEUmm",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Rare/Williams NES conversion; absent from manifest."
+  },
+  {
+    "game_id": "nintendo_entertain_rock_n_ball_nes",
+    "title": "Rock 'n Ball (NES)",
+    "system": "Nintendo Entertainment System",
+    "rcade_system_id": "nes",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "FCEUmm",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "NTVIC/KID NES Family Pinball US release; absent from manifest."
+  },
+  {
     "game_id": "nintendo_famicom_super_pinball",
     "title": "Super Pinball",
     "system": "Nintendo Famicom",
@@ -2375,6 +2888,44 @@
     "notes": ""
   },
   {
+    "game_id": "nintendo_famicom_d_moon_ball_magic_fds",
+    "title": "Moon Ball Magic (FDS)",
+    "system": "Nintendo Famicom Disk System",
+    "rcade_system_id": "fds",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "FCEUmm",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Square Disk System pinball; absent from FDS manifest."
+  },
+  {
+    "game_id": "nintendo_game_watc_pinball_game_watch_pb_59",
+    "title": "Pinball (Game & Watch PB-59)",
+    "system": "Nintendo Game & Watch",
+    "rcade_system_id": "gw",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "lr-gw (Handheld Electronic)",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "1983 Nintendo Game & Watch Panorama/Dual-Screen pinball."
+  },
+  {
     "game_id": "nintendo_game_boy_kirby_s_pinball_land",
     "title": "Kirby's Pinball Land",
     "system": "Nintendo Game Boy",
@@ -2391,7 +2942,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left/D-Pad + A/B flippers."
+    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
   },
   {
     "game_id": "nintendo_game_boy_pinball_revenge_of_the_gator",
@@ -2410,7 +2961,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left/D-Pad + A/B flippers."
+    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
   },
   {
     "game_id": "nintendo_game_boy_pinball_dreams",
@@ -2429,7 +2980,45 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left/D-Pad + A/B flippers."
+    "notes": "Kirby's Pinball Land & Revenge of the 'Gator use Left + A/B flippers."
+  },
+  {
+    "game_id": "nintendo_game_boy_getaway_high_speed_ii_gb",
+    "title": "Getaway: High Speed II (GB)",
+    "system": "Nintendo Game Boy",
+    "rcade_system_id": "gb",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Gambatte",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Williams GB port; absent from GB manifest."
+  },
+  {
+    "game_id": "nintendo_game_boy_hero_shuugou_pinball_party_gb",
+    "title": "Hero Shuugou!! Pinball Party (GB)",
+    "system": "Nintendo Game Boy",
+    "rcade_system_id": "gb",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Gambatte",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Jaleco Super Bikkuriman/Compati GB pinball."
   },
   {
     "game_id": "nintendo_game_boy__combo_pack_sonic_advance_sonic_p",
@@ -2448,7 +3037,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__hardcore_pinball",
@@ -2467,7 +3056,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__mario_pinball_land",
@@ -2486,7 +3075,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__muppet_pinball_mayhem",
@@ -2505,7 +3094,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pac_man_pinball_advance",
@@ -2524,7 +3113,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pinball_advance",
@@ -2543,7 +3132,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pinball_challenge_deluxe",
@@ -2562,7 +3151,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pinball_of_the_dead_the",
@@ -2581,7 +3170,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pinball_tycoon",
@@ -2600,7 +3189,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__pokemon_pinball_ruby_sapphire",
@@ -2619,7 +3208,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__sonic_pinball_party",
@@ -2638,7 +3227,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Some GBA pinball titles (e.g. Pokemon Pinball R&S / Mario Pinball Land) also/alternatively use D-Pad Left and B/A; per-game matrix overrides exact flippers while preserving Down plunger."
+    "notes": "Pokemon Pinball R&S uses Left/B while Mario Pinball Land & Pinball of the Dead use L/R; per-game overrides apply."
   },
   {
     "game_id": "nintendo_game_boy__3_d_ultra_pinball_thrillride",
@@ -2736,6 +3325,44 @@
     "notes": "Pokemon Pinball GBC uses Left/A flippers and Down/A plunger."
   },
   {
+    "game_id": "nintendo_game_boy__super_robot_pinball_gbc",
+    "title": "Super Robot Pinball (GBC)",
+    "system": "Nintendo Game Boy Color",
+    "rcade_system_id": "gbc",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Gambatte",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "a",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Jupiter/Banpresto GBC pinball; uses same core engine as Pokemon Pinball."
+  },
+  {
+    "game_id": "nintendo_gamecube_pinball_hall_of_fame_the_gottlie",
+    "title": "Pinball Hall of Fame: The Gottlieb Collection (GameCube)",
+    "system": "Nintendo GameCube",
+    "rcade_system_id": "gc",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Dolphin",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; tracked for R-Cade Rock5B/x86 completeness."
+  },
+  {
     "game_id": "nintendo_pokemon_m_pokemon_pinball_mini",
     "title": "Pokemon Pinball Mini",
     "system": "Nintendo Pokemon Mini",
@@ -2763,7 +3390,7 @@
     "onesauce_rom_path": "Galactic Pinball (Japan, USA).vb",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle VB",
+    "preferred_core_or_engine": "Mednafen VB",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -2771,7 +3398,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified config dir is 'Mednafen VB'."
   },
   {
     "game_id": "nintendo_virtual_b_space_pinball",
@@ -2782,7 +3409,7 @@
     "onesauce_rom_path": "Space Pinball (Unknown) (Proto).vb",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Beetle VB",
+    "preferred_core_or_engine": "Mednafen VB",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
@@ -2790,7 +3417,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified config dir is 'Mednafen VB'."
   },
   {
     "game_id": "panasonic_3do_battle_pinball",
@@ -2812,8 +3439,84 @@
     "notes": ""
   },
   {
-    "game_id": "sega_dreamcast_pro_pinball_trilogy_dreamcast",
-    "title": "Pro Pinball Trilogy (Dreamcast)",
+    "game_id": "panasonic_3do_pataank_3do",
+    "title": "PaTaank! (3DO)",
+    "system": "Panasonic 3DO",
+    "rcade_system_id": "3do",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Opera",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "First-person pinball inside the ball; PF Magic."
+  },
+  {
+    "game_id": "panasonic_3do_real_pinball_3do",
+    "title": "Real Pinball (3DO)",
+    "system": "Panasonic 3DO",
+    "rcade_system_id": "3do",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Opera",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Panasonic/Japanese 3DO pinball release."
+  },
+  {
+    "game_id": "philips_cd_i_pinball_philips_cd_i",
+    "title": "Pinball (Philips CD-i)",
+    "system": "Philips CD-i",
+    "rcade_system_id": "cdi",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "SAME CDi (lr-same_cdi)",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Archive.org PhilipsCD-i v2.0b2.zip live; 1991 Philips Interactive Media release."
+  },
+  {
+    "game_id": "pico_8_pico_pinball_pico_8",
+    "title": "Pico Pinball (PICO-8)",
+    "system": "PICO-8",
+    "rcade_system_id": "tic80",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "FAKE-08 / Retro8",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Notable PICO-8 fantasy-console pinball cart; BYO .p8/.png."
+  },
+  {
+    "game_id": "sega_dreamcast_neo_golden_logres_dreamcast",
+    "title": "Neo Golden Logres (Dreamcast)",
     "system": "Sega Dreamcast",
     "rcade_system_id": "dreamcast",
     "in_onesauce_manifest": "unindexed_pack",
@@ -2821,14 +3524,33 @@
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "Flycast",
-    "mapping_mechanism": "retroarch_rmp",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l2",
     "native_right_flipper": "r2",
     "native_plunger": "down",
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Dreamcast Flycast uses standalone or libretro on RK3328."
+    "notes": "SUCCESS Corp. Japanese Dreamcast pinball."
+  },
+  {
+    "game_id": "sega_dreamcast_pro_pinball_trilogy_dreamcast_un",
+    "title": "Pro Pinball Trilogy (Dreamcast Unreleased Proto)",
+    "system": "Sega Dreamcast",
+    "rcade_system_id": "dreamcast",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Flycast",
+    "mapping_mechanism": "standalone_or_rmp",
+    "native_left_flipper": "l2",
+    "native_right_flipper": "r2",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Cancelled/prototype Dreamcast port."
   },
   {
     "game_id": "sega_game_gear_pinball_dreams",
@@ -2904,7 +3626,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_dragon_s_fury",
@@ -2923,7 +3645,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_dragon_s_revenge",
@@ -2942,7 +3664,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_psycho_pinball",
@@ -2961,7 +3683,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_sonic_spinball",
@@ -2980,7 +3702,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_virtual_pinball",
@@ -2999,7 +3721,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_genesis_williams_arcade_s_greatest_hits",
@@ -3018,7 +3740,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge typically use Left/B or A/C; check per-game overrides in matrix."
+    "notes": "Crue Ball, Dragon's Fury, Dragon's Revenge, Sonic Spinball differ in native buttons; per-game overrides handle each."
   },
   {
     "game_id": "sega_master_system_sonic_spinball",
@@ -3040,6 +3762,25 @@
     "notes": ""
   },
   {
+    "game_id": "sega_master_system_casino_games_sms_pinball_table",
+    "title": "Casino Games (SMS - Pinball Table)",
+    "system": "Sega Master System",
+    "rcade_system_id": "mastersystem",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Genesis Plus GX",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Compile-developed SMS cart includes full pinball table."
+  },
+  {
     "game_id": "sega_saturn_digital_pinball_last_gladiators",
     "title": "Digital Pinball: Last Gladiators (Saturn)",
     "system": "Sega Saturn",
@@ -3056,7 +3797,26 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only (no Saturn pack in One saUCE v2). Heavy on RK3328."
+    "notes": "Legends Unchained only. Heavy on RK3328."
+  },
+  {
+    "game_id": "sega_saturn_digital_pinball_last_gladiators_2",
+    "title": "Digital Pinball: Last Gladiators Ver. 9.7 (Saturn)",
+    "system": "Sega Saturn",
+    "rcade_system_id": "segasaturn",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Yabause / Beetle Saturn",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Legends Unchained only. Revised Saturn edition."
   },
   {
     "game_id": "sega_saturn_digital_pinball_necronomicon_sat",
@@ -3075,11 +3835,11 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": "Legends Unchained only (no Saturn pack in One saUCE v2). Heavy on RK3328."
+    "notes": "Legends Unchained only. Heavy on RK3328."
   },
   {
-    "game_id": "sega_saturn_hyper_3_d_pinball_saturn",
-    "title": "Hyper 3-D Pinball (Saturn)",
+    "game_id": "sega_saturn_hyper_3_d_pinball_tilt_saturn",
+    "title": "Hyper 3-D Pinball / Tilt! (Saturn)",
     "system": "Sega Saturn",
     "rcade_system_id": "segasaturn",
     "in_onesauce_manifest": "no",
@@ -3095,6 +3855,63 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": "Legends Unchained only."
+  },
+  {
+    "game_id": "sega_saturn_kyutenkai_fantastic_pinball_satu",
+    "title": "Kyutenkai: Fantastic Pinball (Saturn)",
+    "system": "Sega Saturn",
+    "rcade_system_id": "segasaturn",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Yabause / Beetle Saturn",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Legends Unchained only; Japanese Saturn port."
+  },
+  {
+    "game_id": "sega_saturn_pinball_graffiti_saturn",
+    "title": "Pinball Graffiti (Saturn)",
+    "system": "Sega Saturn",
+    "rcade_system_id": "segasaturn",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Yabause / Beetle Saturn",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Legends Unchained only; Coconuts Japan Saturn release."
+  },
+  {
+    "game_id": "sega_saturn_true_pinball_saturn",
+    "title": "True Pinball (Saturn)",
+    "system": "Sega Saturn",
+    "rcade_system_id": "segasaturn",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Yabause / Beetle Saturn",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Legends Unchained only; European Saturn port."
   },
   {
     "game_id": "sega_sg_1000_sega_flipper",
@@ -3124,7 +3941,7 @@
     "onesauce_rom_path": "Pinball Pinball (1990)(Softec).dim",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "PX68k",
+    "preferred_core_or_engine": "PX68K",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -3132,7 +3949,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is uppercase 'PX68K'."
   },
   {
     "game_id": "sharp_x68000_pinball_p",
@@ -3143,7 +3960,7 @@
     "onesauce_rom_path": "Pinball (19xx)(-)[p].dim",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "PX68k",
+    "preferred_core_or_engine": "PX68K",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "right",
@@ -3151,7 +3968,7 @@
     "mapping_status": "planned",
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
-    "notes": ""
+    "notes": "D:\\ verified appdata/retroarch/config dir is uppercase 'PX68K'."
   },
   {
     "game_id": "sinclair_zx_spectr_advanced_pinball_simulator_zx_sp",
@@ -3162,7 +3979,7 @@
     "onesauce_rom_path": "",
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
-    "preferred_core_or_engine": "Fuse",
+    "preferred_core_or_engine": "fuse",
     "mapping_mechanism": "retroarch_rmp",
     "native_left_flipper": "left",
     "native_right_flipper": "b",
@@ -3192,6 +4009,82 @@
     "notes": "PS1 Wildfire Studios pinball."
   },
   {
+    "game_id": "sony_playstation_dragon_beat_legend_of_pinball_ps",
+    "title": "Dragon Beat: Legend of Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Taito fantasy RPG pinball (JP)."
+  },
+  {
+    "game_id": "sony_playstation_elemental_pinball_ps1",
+    "title": "Elemental Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Budget PAL/US Wildfire-engine pinball."
+  },
+  {
+    "game_id": "sony_playstation_extreme_pinball_ps1",
+    "title": "Extreme Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Epic/Digital Extremes PS1 pinball."
+  },
+  {
+    "game_id": "sony_playstation_hyper_3d_pinball_tilt_ps1",
+    "title": "Hyper 3D Pinball / Tilt! (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "NMC/Virgin 3D table pack on PS1."
+  },
+  {
     "game_id": "sony_playstation_kiss_pinball_ps1",
     "title": "KISS Pinball (PS1)",
     "system": "Sony PlayStation",
@@ -3209,6 +4102,101 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": "PS1 Wildfire Studios pinball."
+  },
+  {
+    "game_id": "sony_playstation_kyutenkai_fantastic_pinball_ps1",
+    "title": "Kyutenkai: Fantastic Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "TechnoSoleil arcade/magical pinball (JP/EU)."
+  },
+  {
+    "game_id": "sony_playstation_paranoiascape_ps1",
+    "title": "ParanoiaScape (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Screaming Mad George horror pinball (JP)."
+  },
+  {
+    "game_id": "sony_playstation_patriotic_pinball_ps1",
+    "title": "Patriotic Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Budget Wildfire/XS Games PS1 pinball."
+  },
+  {
+    "game_id": "sony_playstation_power_pinball_golden_logres_ps1",
+    "title": "Power Pinball / Golden Logres (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "SUCCESS Corp. PS1 pinball."
+  },
+  {
+    "game_id": "sony_playstation_power_rangers_zeo_full_tilt_batt",
+    "title": "Power Rangers Zeo: Full Tilt Battle Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Bandai PS1 licensed pinball."
   },
   {
     "game_id": "sony_playstation_pro_pinball_big_race_usa_ps1",
@@ -3249,6 +4237,25 @@
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
   },
   {
+    "game_id": "sony_playstation_pro_pinball_the_web_ps1",
+    "title": "Pro Pinball: The Web (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
+  },
+  {
     "game_id": "sony_playstation_pro_pinball_timeshock_ps1",
     "title": "Pro Pinball: Timeshock! (PS1)",
     "system": "Sony PlayStation",
@@ -3266,6 +4273,25 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": "SonyPlaystation pack is unindexed in games_manifest.json.gz."
+  },
+  {
+    "game_id": "sony_playstation_simple_1500_series_vol_11_the_pi",
+    "title": "Simple 1500 Series Vol. 11: The Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "D3 Publisher Simple 1500 budget pinball."
   },
   {
     "game_id": "sony_playstation_true_pinball_ps1",
@@ -3306,6 +4332,139 @@
     "notes": "Includes Joust/Defender/etc.; Pinball Hall of Fame is PSP."
   },
   {
+    "game_id": "sony_playstation_worms_pinball_ps1",
+    "title": "Worms Pinball (PS1)",
+    "system": "Sony PlayStation",
+    "rcade_system_id": "psx",
+    "in_onesauce_manifest": "unindexed_pack",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX-ReARMed",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Team17 PS1 spinoff table."
+  },
+  {
+    "game_id": "sony_playstation_2_akira_psycho_ball_ps2",
+    "title": "Akira: Psycho Ball (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."
+  },
+  {
+    "game_id": "sony_playstation_2_flipnic_ultimate_pinball_ps2",
+    "title": "Flipnic: Ultimate Pinball (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."
+  },
+  {
+    "game_id": "sony_playstation_2_pinball_fun_ps2",
+    "title": "Pinball Fun (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; PAL budget PS2 release."
+  },
+  {
+    "game_id": "sony_playstation_2_pinball_hall_of_fame_the_gottlie",
+    "title": "Pinball Hall of Fame: The Gottlieb Collection (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; PSP version exists for lightweight boards."
+  },
+  {
+    "game_id": "sony_playstation_2_pinball_hall_of_fame_the_william",
+    "title": "Pinball Hall of Fame: The Williams Collection (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; PSP version exists for lightweight boards."
+  },
+  {
+    "game_id": "sony_playstation_2_play_it_pinball_ps2",
+    "title": "Play It! Pinball (PS2)",
+    "system": "Sony PlayStation 2",
+    "rcade_system_id": "ps2",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "no",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "PCSX2 / AetherSX2",
+    "mapping_mechanism": "standalone_config",
+    "native_left_flipper": "l1",
+    "native_right_flipper": "r1",
+    "native_plunger": "down",
+    "mapping_status": "standalone_config",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Unsupported on RK3328 puck; Europe/Budget PS2 release."
+  },
+  {
     "game_id": "sony_psp_pinball_hall_of_fame_the_gottlie",
     "title": "Pinball Hall of Fame: The Gottlieb Collection (PSP)",
     "system": "Sony PSP",
@@ -3315,7 +4474,7 @@
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PPSSPP",
-    "mapping_mechanism": "retroarch_rmp",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
@@ -3334,7 +4493,7 @@
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PPSSPP",
-    "mapping_mechanism": "retroarch_rmp",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
@@ -3353,7 +4512,7 @@
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PPSSPP",
-    "mapping_mechanism": "retroarch_rmp",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
@@ -3372,7 +4531,7 @@
     "onesauce_supported": "yes",
     "legends_unchained_supported": "yes",
     "preferred_core_or_engine": "PPSSPP",
-    "mapping_mechanism": "retroarch_rmp",
+    "mapping_mechanism": "standalone_or_rmp",
     "native_left_flipper": "l",
     "native_right_flipper": "r",
     "native_plunger": "down",
@@ -3477,8 +4636,27 @@
     "notes": ""
   },
   {
-    "game_id": "super_nintendo_ent_jaki_crush",
-    "title": "Jaki Crush",
+    "game_id": "super_nintendo_ent_battle_pinball_sfc",
+    "title": "Battle Pinball (SFC)",
+    "system": "Super Nintendo Entertainment System",
+    "rcade_system_id": "snes",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Snes9x",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Banpresto Compati Hero SFC pinball; absent from manifest."
+  },
+  {
+    "game_id": "super_nintendo_ent_jaki_crush_sfc",
+    "title": "Jaki Crush (SFC)",
     "system": "Super Nintendo Entertainment System",
     "rcade_system_id": "snes",
     "in_onesauce_manifest": "no",
@@ -3494,5 +4672,43 @@
     "mapping_test_status": "untested",
     "compatibility_test_status": "untested",
     "notes": "Compile Super Famicom follow-up to Devil's Crush; absent from manifest."
+  },
+  {
+    "game_id": "super_nintendo_ent_super_pinball_ii_the_amazing_ody",
+    "title": "Super Pinball II: The Amazing Odyssey",
+    "system": "Super Nintendo Entertainment System",
+    "rcade_system_id": "snes",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "Snes9x",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "l",
+    "native_right_flipper": "r",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "Meldac SNES sequel; absent from manifest."
+  },
+  {
+    "game_id": "tic_80_bytepinball_tic_80_homebrew_audi",
+    "title": "BytePinball / TIC-80 Homebrew Audit",
+    "system": "TIC-80",
+    "rcade_system_id": "tic80",
+    "in_onesauce_manifest": "no",
+    "onesauce_rom_path": "",
+    "onesauce_supported": "yes",
+    "legends_unchained_supported": "yes",
+    "preferred_core_or_engine": "TIC-80",
+    "mapping_mechanism": "retroarch_rmp",
+    "native_left_flipper": "left",
+    "native_right_flipper": "b",
+    "native_plunger": "down",
+    "mapping_status": "planned",
+    "mapping_test_status": "untested",
+    "compatibility_test_status": "untested",
+    "notes": "TIC-80 homebrew fantasy-console pinball carts; BYO .tic."
   }
 ]

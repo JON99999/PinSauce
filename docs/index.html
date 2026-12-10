@@ -147,16 +147,26 @@
       </table>
     </div>
 
-    <h2>Pinball-Active System Support Matrix</h2>
+    <h2>System Support Matrix (<span id="systemShownCount">0</span> shown)</h2>
+    <section class="controls">
+      <select id="systemViewMode">
+        <option value="active">Pinball-Active Systems Only</option>
+        <option value="all">All Emulatable Systems</option>
+        <option value="unsupported">Unsupported on RK3328 Only</option>
+      </select>
+    </section>
     <div class="table-wrap">
       <table>
         <thead>
           <tr>
             <th>System</th>
             <th>One saUCE v2</th>
-            <th>Legends Unchained</th>
-            <th>Core / Engine</th>
+            <th>LU</th>
+            <th>One saUCE Core</th>
+            <th>LU Core</th>
+            <th>RK3328 Viability</th>
             <th>Mapping Method</th>
+            <th>Catalog Status</th>
             <th>Manifest</th>
             <th>Potential</th>
           </tr>
@@ -184,6 +194,7 @@
         { num: total, lbl: "Total Catalog Entries" },
         { num: manifest, lbl: "One saUCE v2 Manifest" },
         { num: potential, lbl: "Non-Manifest / Native" },
+        { num: state.systems.length, lbl: "Systems & Engines Tracked" },
         { num: tested, lbl: "Hardware Tested" },
       ];
       document.getElementById("stats").innerHTML = cards
@@ -192,14 +203,24 @@
     }
 
     function renderSystems() {
-      const active = state.systems.filter(s => Number(s.manifest_pinball_count) + Number(s.potential_pinball_count) > 0);
-      document.getElementById("systemBody").innerHTML = active.map(s => `
+      const mode = document.getElementById("systemViewMode").value;
+      const shown = state.systems.filter(s => {
+        const count = Number(s.manifest_pinball_count) + Number(s.potential_pinball_count);
+        if (mode === "active") return count > 0;
+        if (mode === "unsupported") return s.rk3328_viability === "unsupported_on_rk3328";
+        return true;
+      });
+      document.getElementById("systemShownCount").textContent = String(shown.length);
+      document.getElementById("systemBody").innerHTML = shown.map(s => `
         <tr>
           <td>${esc(s.system)}</td>
           <td class="${s.in_onesauce_v2 === "yes" ? "yes" : "no"}">${esc(s.in_onesauce_v2)}</td>
           <td class="${s.in_legends_unchained === "yes" ? "yes" : "muted"}">${esc(s.in_legends_unchained)}</td>
-          <td>${esc(s.preferred_core_or_engine)}</td>
+          <td>${esc(s.onesauce_core)}</td>
+          <td>${esc(s.legends_unchained_core)}</td>
+          <td><code>${esc(s.rk3328_viability)}</code></td>
           <td><code>${esc(s.mapping_mechanism)}</code></td>
+          <td><code>${esc(s.pinball_catalog_status)}</code></td>
           <td>${esc(s.manifest_pinball_count)}</td>
           <td>${esc(s.potential_pinball_count)}</td>
         </tr>
@@ -265,6 +286,7 @@
       renderStats();
       renderSystems();
       renderCatalog();
+      document.getElementById("systemViewMode").addEventListener("change", renderSystems);
       for (const id of ["search", "systemFilter", "manifestFilter", "platformFilter", "compatFilter"]) {
         document.getElementById(id).addEventListener("input", renderCatalog);
         document.getElementById(id).addEventListener("change", renderCatalog);

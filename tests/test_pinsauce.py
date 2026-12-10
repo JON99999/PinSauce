@@ -24,10 +24,16 @@ class PinSauceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             tmp_path = Path(td)
             entries, sys_rows = build_master_catalog(SNAPSHOT_PATH)
-            self.assertGreaterEqual(len(entries), 150)
+            self.assertGreaterEqual(len(entries), 230)
+            self.assertGreaterEqual(len(sys_rows), 100)
             self.assertTrue(any(e.in_onesauce_manifest == "yes" for e in entries))
             self.assertTrue(any(e.in_onesauce_manifest == "no" for e in entries))
             self.assertTrue(any(e.in_onesauce_manifest == "unindexed_pack" for e in entries))
+
+            # Zero TBD cores allowed; every system row must carry RK3328 viability and catalog status.
+            self.assertFalse(any(r["preferred_core_or_engine"] == "TBD" for r in sys_rows))
+            self.assertTrue(all(r["rk3328_viability"] in {"native_playable", "marginal", "unsupported_on_rk3328"} for r in sys_rows))
+            self.assertTrue(all(r["pinball_catalog_status"] in {"has_titles", "verified_zero_pinball", "needs_audit"} for r in sys_rows))
 
             ids = [e.game_id for e in entries]
             self.assertEqual(len(ids), len(set(ids)))
@@ -39,6 +45,13 @@ class PinSauceTests(unittest.TestCase):
             dos = [e for e in entries if e.system == "Microsoft MS-DOS"]
             self.assertTrue(dos)
             self.assertTrue(all(e.in_onesauce_manifest == "no" and e.onesauce_supported == "yes" for e in dos))
+
+            jaguar_row = next(r for r in sys_rows if r["system"] == "Atari Jaguar")
+            self.assertEqual(jaguar_row["in_onesauce_v2"], "yes")
+            self.assertIn("bigpemu", jaguar_row["onesauce_core"])
+
+            ps2_row = next(r for r in sys_rows if r["system"] == "Sony PlayStation 2")
+            self.assertEqual(ps2_row["rk3328_viability"], "unsupported_on_rk3328")
 
             write_catalog_outputs(
                 entries,
@@ -74,10 +87,12 @@ class PinSauceTests(unittest.TestCase):
             self.assertGreaterEqual(stats["sub_files"], 20)
             self.assertEqual(validate_generated_pack(pack_dir), [])
 
+            menu_marker = pack_dir / "appdata" / "retrofe" / "collections" / "1 COLLECTIONS" / "menu" / "Pinball.txt"
+            self.assertTrue(menu_marker.exists())
+
             poke_rmp = (
                 pack_dir
-                / "content"
-                / "retrofe"
+                / "appdata"
                 / "retroarch"
                 / "config"
                 / "remaps"
@@ -89,7 +104,7 @@ class PinSauceTests(unittest.TestCase):
             self.assertIn('input_player1_btn_l = "6"', text)
             self.assertIn('input_player1_btn_r = "0"', text)
 
-            bad_cfg = pack_dir / "content" / "retrofe" / "retroarch" / "retroarch.cfg"
+            bad_cfg = pack_dir / "appdata" / "retroarch" / "retroarch.cfg"
             bad_cfg.write_text("# bad\n", encoding="utf-8")
             errors = validate_generated_pack(pack_dir)
             self.assertTrue(any("Disallowed .cfg mutation" in e for e in errors))

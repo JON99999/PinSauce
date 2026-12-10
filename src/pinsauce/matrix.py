@@ -96,7 +96,7 @@ def build_pinsauce_matrix(
                 profile.left_flipper_retropad,
                 profile.right_flipper_retropad,
             )
-            if entry.mapping_mechanism == "retroarch_rmp"
+            if entry.mapping_mechanism in ("retroarch_rmp", "standalone_or_rmp")
             else {}
         )
         rom_basename = Path(entry.onesauce_rom_path).stem

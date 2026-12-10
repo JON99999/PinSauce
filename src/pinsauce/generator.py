@@ -19,13 +19,16 @@ def _render_rmp(overrides: dict[str, int]) -> str:
 
 
 def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = True) -> dict[str, int]:
-    """Emit One saUCE v2 RetroFE Pinball collection files and per-game .rmp overrides."""
+    """Emit One saUCE v2 appdata RetroFE Pinball collection files and per-game .rmp overrides."""
     matrix = json.loads(matrix_path.read_text(encoding="utf-8"))
     games = matrix.get("games", [])
 
-    collection_dir = out_dir / "content" / "retrofe" / "collections" / "Pinball"
-    remaps_root = out_dir / "content" / "retrofe" / "retroarch" / "config" / "remaps"
+    # Verified live runtime layout on One saUCE v2 USB (appdata v2.0b56+):
+    collection_dir = out_dir / "appdata" / "retrofe" / "collections" / "Pinball"
+    collections_menu_dir = out_dir / "appdata" / "retrofe" / "collections" / "1 COLLECTIONS" / "menu"
+    remaps_root = out_dir / "appdata" / "retroarch" / "config" / "remaps"
     collection_dir.mkdir(parents=True, exist_ok=True)
+    collections_menu_dir.mkdir(parents=True, exist_ok=True)
     remaps_root.mkdir(parents=True, exist_ok=True)
 
     by_system: dict[str, list[str]] = defaultdict(list)
@@ -38,14 +41,14 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
         if rom_basename not in by_system[system]:
             by_system[system].append(rom_basename)
 
-        if game["mapping_mechanism"] == "retroarch_rmp" and game.get("core_remap_dir") and game.get("rmp_overrides"):
+        if game["mapping_mechanism"] in ("retroarch_rmp", "standalone_or_rmp") and game.get("core_remap_dir") and game.get("rmp_overrides"):
             core_dir = remaps_root / game["core_remap_dir"]
             core_dir.mkdir(parents=True, exist_ok=True)
             rmp_path = core_dir / f"{rom_basename}.rmp"
             rmp_path.write_text(_render_rmp(game["rmp_overrides"]), encoding="utf-8")
             rmp_count += 1
-        elif game["mapping_mechanism"] == "amiberry_or_rmp":
-            amiberry_notes.append(f"- `{system}`: `{rom_basename}` (requires Amiberry `.uae` or PUAE `.rmp`)")
+        if game["mapping_mechanism"] == "amiberry_or_rmp":
+            amiberry_notes.append(f"- `{system}`: `{rom_basename}` (uses `PUAE 2021` or standalone `amiberry`)")
 
     # RetroFE subset (.sub) files per source collection (matches onesauce_companion collections.py)
     sub_count = 0
@@ -57,12 +60,15 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
         sub_count += 1
         all_items.extend(stems)
 
+    # Zero-byte menu marker matching 1 COLLECTIONS/menu/Trackball.txt, Spinner.txt, etc.
+    (collections_menu_dir / "Pinball.txt").write_text("", encoding="utf-8")
+
     (collection_dir / "include.txt").write_text("\n".join(sorted(set(all_items))) + "\n", encoding="utf-8")
     (collection_dir / "settings.conf").write_text(
         "\n".join([
             "# PinSauce virtual Pinball collection (drop-in One saUCE v2)",
             "list.includeMissingItems = false",
-            "list.extensions = zip,7z,nes,fds,sfc,smc,gb,gbc,gba,gen,md,sms,gg,sg,pce,a26,a52,a78,atr,lnx,d64,d81,crt,dsk,cpr,col,int,bin,rom,d88,fdd,dim,chd,lha,min,vb",
+            "list.extensions = zip,7z,nes,fds,sfc,smc,gb,gbc,gba,gen,md,sms,gg,sg,pce,a26,a52,a78,atr,lnx,d64,d81,crt,dsk,cpr,col,int,bin,rom,d88,fdd,dim,chd,lha,min,vb,jag,j64",
             "list.menuSort = yes",
             "",
         ]),
@@ -70,6 +76,7 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
     )
     (collection_dir / "info.conf").write_text(
         "\n".join([
+            "title = Pinball",
             "lb_manufacturer = PinSauce (#G-24)",
             "lb_type = Pinball Collection",
             "lb_description = Cross-system Pinball collection with per-game side-flipper .rmp mappings for Legends Gamer Pro.",
@@ -81,9 +88,10 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
 
     if amiberry_notes:
         (collection_dir / "AMIBERRY_PINBALL_NOTES.md").write_text(
-            "# Amiberry Standalone Pinball Notes\n\n"
-            "One saUCE v2 (`one_saucier v0.6.2`) configures Amiga/CD32/CDTV via Amiberry.\n"
-            "Verify whether your USB uses standalone Amiberry or libretro PUAE before deploying `.uae` input binds:\n\n"
+            "# Amiga / PUAE 2021 / Amiberry Pinball Notes\n\n"
+            "Stock `K:\\` lists `lr-puae2021, lr-uae4arm, amiberry` in `Commodore Amiga\\settings.conf`,\n"
+            "and `one_saucier v0.6.2` configures Amiberry settings too. If you switch to standalone\n"
+            "`amiberry`, deploy matching `.uae` controller binds alongside PUAE `.rmp` files:\n\n"
             + "\n".join(amiberry_notes)
             + "\n",
             encoding="utf-8",
@@ -95,7 +103,7 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
         (diag_dir / "SDL_CONTROLLER_MAPPER_README.md").write_text(
             "# Gamer Pro Side-Button Diagnostic\n\n"
             "Download `sdl_controller_mapper.uce` from `https://github.com/wn2000/alu_cores/releases/tag/sdl_controller_mapper` "
-            "and run it via BYOG on the stock Legends Gamer Pro puck to record exact `evdev` / `sdl2` button indices for:\n"
+            "and run it via BYOG -> AddOn on the stock Legends Gamer Pro puck to record exact `evdev` / `sdl2` button indices for:\n"
             "- Left Flipper, Right Flipper, Left Nudge, Right Nudge, Plunger, Start, Rewind, Menu.\n"
             "- Verify whether physical button index `5` conflicts with `input_enable_hotkey_btn = \"5\"` in `retroarch.cfg`.\n",
             encoding="utf-8",
@@ -107,12 +115,16 @@ def generate_pack(matrix_path: Path, out_dir: Path, include_diagnostics: bool = 
 def validate_generated_pack(pack_dir: Path) -> list[str]:
     """Validate generated pack structure, zero global .cfg mutations, and valid .rmp values."""
     errors: list[str] = []
-    collection_dir = pack_dir / "content" / "retrofe" / "collections" / "Pinball"
-    remaps_root = pack_dir / "content" / "retrofe" / "retroarch" / "config" / "remaps"
+    collection_dir = pack_dir / "appdata" / "retrofe" / "collections" / "Pinball"
+    menu_marker = pack_dir / "appdata" / "retrofe" / "collections" / "1 COLLECTIONS" / "menu" / "Pinball.txt"
+    remaps_root = pack_dir / "appdata" / "retroarch" / "config" / "remaps"
 
     for required in ("settings.conf", "info.conf", "include.txt", "menu.txt"):
         if not (collection_dir / required).exists():
             errors.append(f"Missing required collection file: {required}")
+
+    if not menu_marker.exists():
+        errors.append("Missing 1 COLLECTIONS/menu/Pinball.txt menu registration marker.")
 
     # Hard invariant: never emit or mutate global retroarch.cfg or core-level <Core>.cfg
     for cfg_path in pack_dir.rglob("*.cfg"):

@@ -55,64 +55,130 @@ class PotentialTitleSpec:
 
 # Non-manifest / potential pinball ROMs and native Linux pinball apps across One saUCE v2 & Legends Unchained.
 NON_MANIFEST_POTENTIAL_TITLES: tuple[PotentialTitleSpec, ...] = (
-    # Microsoft MS-DOS (pack exists in One saUCE v2 & R-Cade, but 0 pinball titles in default manifest)
-    PotentialTitleSpec("Epic Pinball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Classic DOS 60 FPS pinball; absent from default One saUCE MS-DOS pack."),
-    PotentialTitleSpec("Silverball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Epic Pinball engine sibling; absent from default One saUCE MS-DOS pack."),
-    PotentialTitleSpec("Pro Pinball: The Web", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; check RK3328 CPU ceiling in DOSBox."),
-    PotentialTitleSpec("Pro Pinball: Timeshock!", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
-    PotentialTitleSpec("Pro Pinball: Big Race USA", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
-    PotentialTitleSpec("Pro Pinball: Fantastic Journey", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
-    PotentialTitleSpec("Pinball Dreams (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port of Digital Illusions classic; absent from default MS-DOS pack."),
-    PotentialTitleSpec("Pinball Fantasies (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port of Digital Illusions classic; absent from default MS-DOS pack."),
-    PotentialTitleSpec("Pinball Illusions (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port; absent from default MS-DOS pack."),
-    PotentialTitleSpec("Pinball Mania (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port; absent from default MS-DOS pack."),
-    PotentialTitleSpec("Psycho Pinball (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "Codemasters DOS pinball; Genesis version is in manifest."),
-    PotentialTitleSpec("3-D Ultra Pinball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-Pure / DOSBox-X", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Sierra DOS/Win pinball."),
-    # Commodore Amiga (non-manifest highlight)
-    PotentialTitleSpec("Slam Tilt (Amiga AGA)", "Commodore Amiga", "amiga1200", "no", "yes", "yes", "Amiberry / PUAE", "amiberry_or_rmp", "l", "r", "down", "untested", "Premier AGA pinball; absent from One saUCE manifest."),
-    # MAME / FBNeo non-manifest classics
-    PotentialTitleSpec("Time Scanner (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus / FBNeo", "retroarch_rmp", "b", "a", "y", "untested", "Sega System 16B arcade pinball (timescan.zip); absent from One saUCE manifest."),
+    # Microsoft MS-DOS (pack exists in One saUCE v2 & R-Cade, 0 pinball titles in default manifest)
+    PotentialTitleSpec("Epic Pinball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Classic DOS 60 FPS pinball; absent from default One saUCE MS-DOS pack."),
+    PotentialTitleSpec("Silverball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Epic Pinball engine sibling; absent from default One saUCE MS-DOS pack."),
+    PotentialTitleSpec("Pro Pinball: The Web", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; check RK3328 CPU ceiling in DOSBox."),
+    PotentialTitleSpec("Pro Pinball: Timeshock!", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
+    PotentialTitleSpec("Pro Pinball: Big Race USA", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
+    PotentialTitleSpec("Pro Pinball: Fantastic Journey", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Enter", "untested", "High-realism DOS pinball; PS1 port may run faster on RK3328."),
+    PotentialTitleSpec("Pinball Dreams (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port of Digital Illusions classic; absent from default MS-DOS pack."),
+    PotentialTitleSpec("Pinball Fantasies (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port of Digital Illusions classic; absent from default MS-DOS pack."),
+    PotentialTitleSpec("Pinball Illusions (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port; absent from default MS-DOS pack."),
+    PotentialTitleSpec("Pinball Mania (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "DOS port; absent from default MS-DOS pack."),
+    PotentialTitleSpec("Psycho Pinball (DOS)", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Down", "untested", "Codemasters DOS pinball; Genesis version is in manifest."),
+    PotentialTitleSpec("3-D Ultra Pinball", "Microsoft MS-DOS", "dos", "no", "yes", "yes", "DOSBox-pure", "dosbox_or_rmp", "LShift", "RShift", "Space", "untested", "Sierra DOS/Win pinball."),
+    # Newly surfaced One saUCE v2 / formerly TBD systems with known pinball titles
+    PotentialTitleSpec("Spinball (Vectrex)", "GCE Vectrex", "vectrex", "no", "yes", "yes", "VecX", "retroarch_rmp", "left", "b", "down", "untested", "Vectrex vector-display pinball (1983); absent from manifest index."),
+    PotentialTitleSpec("Pinball (Game & Watch PB-59)", "Nintendo Game & Watch", "gw", "no", "yes", "yes", "lr-gw (Handheld Electronic)", "retroarch_rmp", "left", "a", "down", "untested", "1983 Nintendo Game & Watch Panorama/Dual-Screen pinball."),
+    PotentialTitleSpec("Pinball Spectacular (VIC-20)", "Commodore VIC-20", "c20", "no", "yes", "yes", "VICE xvic", "retroarch_rmp", "left", "b", "down", "untested", "Commodore VIC-20 cartridge pinball."),
+    PotentialTitleSpec("Video Vermin (VIC-20)", "Commodore VIC-20", "c20", "no", "yes", "yes", "VICE xvic", "retroarch_rmp", "left", "b", "down", "untested", "Commodore VIC-20 pinball/centipede hybrid."),
+    PotentialTitleSpec("Pinball (Commodore VIC-20)", "Commodore VIC-20", "c20", "no", "yes", "yes", "VICE xvic", "retroarch_rmp", "left", "b", "down", "untested", "Classic Commodore VIC-20 pinball release."),
+    PotentialTitleSpec("Rollerball (MSX)", "Microsoft MSX", "msx1", "no", "yes", "yes", "fMSX", "retroarch_rmp", "left", "b", "down", "untested", "HAL Laboratory MSX cartridge pinball."),
+    PotentialTitleSpec("Pinball Blaster (MSX)", "Microsoft MSX", "msx1", "no", "yes", "yes", "fMSX", "retroarch_rmp", "left", "b", "down", "untested", "Taito/Euro MSX pinball; absent from manifest index."),
+    PotentialTitleSpec("Fire Ball (MSX2)", "MSX2 / MSX TurboR", "msx2", "no", "yes", "yes", "blueMSX / fMSX", "retroarch_rmp", "left", "b", "down", "untested", "Hal Laboratory / Konami-era MSX2 pinball simulation."),
+    PotentialTitleSpec("Rollerball (MSX2)", "MSX2 / MSX TurboR", "msx2", "no", "yes", "yes", "blueMSX / fMSX", "retroarch_rmp", "left", "b", "down", "untested", "Playable on MSX2/TurboR via blueMSX/fMSX."),
+    PotentialTitleSpec("Pinball Fantasies (Atari Jaguar)", "Atari Jaguar", "jaguar", "unindexed_pack", "yes", "yes", "BigPEmu (One saUCE) / Virtual Jaguar (LU)", "standalone_or_rmp", "l", "r", "down", "untested", "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."),
+    PotentialTitleSpec("Ruiner Pinball (Atari Jaguar)", "Atari Jaguar", "jaguar", "unindexed_pack", "yes", "yes", "BigPEmu (One saUCE) / Virtual Jaguar (LU)", "standalone_or_rmp", "l", "r", "down", "untested", "Archive.org AtariJaguar v2.0b2.zip live; runs via bigpemu on One saUCE."),
+    PotentialTitleSpec("Midnight Magic (Atari 7800 Note)", "Atari 7800", "atari7800", "no", "yes", "yes", "ProSystem", "retroarch_rmp", "left", "b", "down", "untested", "Atari 7800 Midnight Magic is pool/billiards (not pinball); homebrew pinball carts tracked here."),
+    PotentialTitleSpec("Pico Pinball (PICO-8)", "PICO-8", "tic80", "no", "yes", "yes", "FAKE-08 / Retro8", "retroarch_rmp", "left", "b", "down", "untested", "Notable PICO-8 fantasy-console pinball cart; BYO .p8/.png."),
+    PotentialTitleSpec("BytePinball / TIC-80 Homebrew Audit", "TIC-80", "tic80", "no", "yes", "yes", "TIC-80", "retroarch_rmp", "left", "b", "down", "untested", "TIC-80 homebrew fantasy-console pinball carts; BYO .tic."),
+    PotentialTitleSpec("Pinball (Philips CD-i)", "Philips CD-i", "cdi", "unindexed_pack", "yes", "yes", "SAME CDi (lr-same_cdi)", "retroarch_rmp", "left", "b", "down", "untested", "Archive.org PhilipsCD-i v2.0b2.zip live; 1991 Philips Interactive Media release."),
+    # Commodore Amiga / C64 (non-manifest additions)
+    PotentialTitleSpec("Slam Tilt (Amiga AGA)", "Commodore Amiga", "amiga1200", "no", "yes", "yes", "PUAE 2021 / Amiberry", "amiberry_or_rmp", "l", "r", "down", "untested", "Premier AGA pinball; absent from One saUCE manifest."),
+    PotentialTitleSpec("Time Scanner (Amiga)", "Commodore Amiga", "amiga1200", "no", "yes", "yes", "PUAE 2021 / Amiberry", "amiberry_or_rmp", "l", "r", "down", "untested", "Activision/Sega Amiga conversion; absent from manifest."),
+    PotentialTitleSpec("Slamball (C64)", "Commodore 64", "c64", "no", "yes", "yes", "VICE x64", "retroarch_rmp", "left", "b", "down", "untested", "Synapse Software C64 pinball; absent from manifest."),
+    PotentialTitleSpec("Mechanicus (C64)", "Commodore 64", "c64", "no", "yes", "yes", "VICE x64", "retroarch_rmp", "left", "b", "down", "untested", "Psytronik C64 modern homebrew pinball."),
+    PotentialTitleSpec("Advanced Pinball Simulator (C64)", "Commodore 64", "c64", "no", "yes", "yes", "VICE x64", "retroarch_rmp", "left", "b", "down", "untested", "Codemasters C64 release; CPC version already in manifest."),
+    # MAME / Arcade (non-manifest classics & protos)
+    PotentialTitleSpec("Time Scanner (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus / FinalBurn Neo", "retroarch_rmp", "b", "a", "y", "untested", "Sega System 16B arcade pinball (timescan.zip); absent from One saUCE manifest."),
     PotentialTitleSpec("Video Pinball (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus", "retroarch_rmp", "b", "a", "y", "untested", "Atari 1979 arcade pinball (videopin.zip); absent from One saUCE manifest."),
-    PotentialTitleSpec("Hyperball (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus", "retroarch_rmp", "b", "a", "y", "untested", "Williams 1981 arcade shooter-pinball (hyperbal.zip); absent from One saUCE manifest."),
+    PotentialTitleSpec("Hyperball (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus", "retroarch_rmp", "b", "a", "y", "untested", "Williams 1981 shooter-pinball (hyperbal.zip); absent from One saUCE manifest."),
     PotentialTitleSpec("Panic Road (Arcade)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus", "retroarch_rmp", "b", "a", "y", "untested", "Seibu Kaihatsu 1986 arcade pinball (panicroa.zip); absent from One saUCE manifest."),
-    # Console non-manifest classics
-    PotentialTitleSpec("Time Cruise", "NEC TurboGrafx-16", "tg16", "no", "yes", "yes", "Beetle PCE Fast", "retroarch_rmp", "left", "a", "down", "untested", "Face/Telenet TG16 pinball; absent from One saUCE TG16 manifest."),
-    PotentialTitleSpec("Jaki Crush", "Super Nintendo Entertainment System", "snes", "no", "yes", "yes", "Snes9x", "retroarch_rmp", "l", "r", "down", "untested", "Compile Super Famicom follow-up to Devil's Crush; absent from manifest."),
+    PotentialTitleSpec("Pinball (PlayChoice-10)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus", "retroarch_rmp", "b", "a", "y", "untested", "Nintendo PlayChoice-10 arcade conversion (pc_pinbl.zip)."),
+    PotentialTitleSpec("Solar War (Arcade Proto)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus / MAME", "retroarch_rmp", "b", "a", "y", "untested", "Atari 1979 unreleased pinball prototype (solarwar.zip)."),
+    PotentialTitleSpec("Music Ball (Arcade Proto)", "MAME", "mame", "no", "yes", "yes", "MAME 2003-Plus / MAME", "retroarch_rmp", "b", "a", "y", "untested", "Japanese rhythm-pinball prototype (musicbal.zip)."),
+    # Console / Handheld non-manifest additions (deduplicated against 131 manifest entries)
+    PotentialTitleSpec("Pin-Bot (NES)", "Nintendo Entertainment System", "nes", "no", "yes", "yes", "FCEUmm", "retroarch_rmp", "left", "a", "down", "untested", "Rare/Williams NES conversion; absent from manifest."),
+    PotentialTitleSpec("Rock 'n Ball (NES)", "Nintendo Entertainment System", "nes", "no", "yes", "yes", "FCEUmm", "retroarch_rmp", "left", "a", "down", "untested", "NTVIC/KID NES Family Pinball US release; absent from manifest."),
+    PotentialTitleSpec("Moon Ball Magic (FDS)", "Nintendo Famicom Disk System", "fds", "no", "yes", "yes", "FCEUmm", "retroarch_rmp", "left", "a", "down", "untested", "Square Disk System pinball; absent from FDS manifest."),
+    PotentialTitleSpec("Jaki Crush (SFC)", "Super Nintendo Entertainment System", "snes", "no", "yes", "yes", "Snes9x", "retroarch_rmp", "l", "r", "down", "untested", "Compile Super Famicom follow-up to Devil's Crush; absent from manifest."),
+    PotentialTitleSpec("Super Pinball II: The Amazing Odyssey", "Super Nintendo Entertainment System", "snes", "no", "yes", "yes", "Snes9x", "retroarch_rmp", "l", "r", "down", "untested", "Meldac SNES sequel; absent from manifest."),
+    PotentialTitleSpec("Battle Pinball (SFC)", "Super Nintendo Entertainment System", "snes", "no", "yes", "yes", "Snes9x", "retroarch_rmp", "l", "r", "down", "untested", "Banpresto Compati Hero SFC pinball; absent from manifest."),
+    PotentialTitleSpec("Time Cruise (TG16)", "NEC TurboGrafx-16", "tg16", "no", "yes", "yes", "Mednafen SuperGrafx", "retroarch_rmp", "left", "a", "down", "untested", "Face/Telenet TG16 pinball; absent from One saUCE TG16 manifest."),
+    PotentialTitleSpec("Casino Games (SMS - Pinball Table)", "Sega Master System", "mastersystem", "no", "yes", "yes", "Genesis Plus GX", "retroarch_rmp", "left", "b", "down", "untested", "Compile-developed SMS cart includes full pinball table."),
+    PotentialTitleSpec("Getaway: High Speed II (GB)", "Nintendo Game Boy", "gb", "no", "yes", "yes", "Gambatte", "retroarch_rmp", "left", "a", "down", "untested", "Williams GB port; absent from GB manifest."),
+    PotentialTitleSpec("Hero Shuugou!! Pinball Party (GB)", "Nintendo Game Boy", "gb", "no", "yes", "yes", "Gambatte", "retroarch_rmp", "left", "a", "down", "untested", "Jaleco Super Bikkuriman/Compati GB pinball."),
+    PotentialTitleSpec("Super Robot Pinball (GBC)", "Nintendo Game Boy Color", "gbc", "no", "yes", "yes", "Gambatte", "retroarch_rmp", "left", "a", "down", "untested", "Jupiter/Banpresto GBC pinball; uses same core engine as Pokemon Pinball."),
+    PotentialTitleSpec("Dream Pinball 3D (NDS)", "Nintendo DS", "nds", "no", "yes", "yes", "DraStic (One saUCE) / melonDS (LU)", "standalone_or_rmp", "l", "r", "down", "untested", "SouthPeak/TopWare NDS pinball compilation."),
+    PotentialTitleSpec("Flipper Critters (NDS)", "Nintendo DS", "nds", "no", "yes", "yes", "DraStic (One saUCE) / melonDS (LU)", "standalone_or_rmp", "l", "r", "down", "untested", "Zen Studios NDS adventure pinball."),
+    PotentialTitleSpec("Pinball Pulse: The Ancients Beckon (DSiWare)", "Nintendo DS", "nds", "no", "no", "yes", "melonDS / DraStic", "standalone_or_rmp", "l", "r", "down", "untested", "Fuse Games DSiWare release; verify DSiWare NAND support."),
     # Sony PlayStation (unindexed pack in One saUCE v2, supported in R-Cade)
+    PotentialTitleSpec("Pro Pinball: The Web (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "SonyPlaystation pack is unindexed in games_manifest.json.gz."),
     PotentialTitleSpec("Pro Pinball: Timeshock! (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "SonyPlaystation pack is unindexed in games_manifest.json.gz."),
     PotentialTitleSpec("Pro Pinball: Big Race USA (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "SonyPlaystation pack is unindexed in games_manifest.json.gz."),
     PotentialTitleSpec("Pro Pinball: Fantastic Journey (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "SonyPlaystation pack is unindexed in games_manifest.json.gz."),
+    PotentialTitleSpec("Extreme Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Epic/Digital Extremes PS1 pinball."),
     PotentialTitleSpec("True Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "PS1 Digital Illusions/21st Century pinball."),
-    PotentialTitleSpec("Austin Powers Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "PS1 Wildfire Studios pinball."),
+    PotentialTitleSpec("Hyper 3D Pinball / Tilt! (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "NMC/Virgin 3D table pack on PS1."),
+    PotentialTitleSpec("Worms Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Team17 PS1 spinoff table."),
     PotentialTitleSpec("KISS Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "PS1 Wildfire Studios pinball."),
+    PotentialTitleSpec("Austin Powers Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "PS1 Wildfire Studios pinball."),
+    PotentialTitleSpec("Patriotic Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Budget Wildfire/XS Games PS1 pinball."),
+    PotentialTitleSpec("Power Rangers Zeo: Full Tilt Battle Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Bandai PS1 licensed pinball."),
+    PotentialTitleSpec("ParanoiaScape (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Screaming Mad George horror pinball (JP)."),
+    PotentialTitleSpec("Kyutenkai: Fantastic Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "TechnoSoleil arcade/magical pinball (JP/EU)."),
+    PotentialTitleSpec("Dragon Beat: Legend of Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Taito fantasy RPG pinball (JP)."),
+    PotentialTitleSpec("Power Pinball / Golden Logres (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "SUCCESS Corp. PS1 pinball."),
+    PotentialTitleSpec("Simple 1500 Series Vol. 11: The Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "D3 Publisher Simple 1500 budget pinball."),
+    PotentialTitleSpec("Elemental Pinball (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Budget PAL/US Wildfire-engine pinball."),
     PotentialTitleSpec("Williams Arcade's Greatest Hits (PS1)", "Sony PlayStation", "psx", "unindexed_pack", "yes", "yes", "PCSX-ReARMed", "retroarch_rmp", "l", "r", "down", "untested", "Includes Joust/Defender/etc.; Pinball Hall of Fame is PSP."),
-    # Dreamcast & PSP (unindexed in One saUCE v2, supported in R-Cade)
-    PotentialTitleSpec("Pro Pinball Trilogy (Dreamcast)", "Sega Dreamcast", "dreamcast", "unindexed_pack", "yes", "yes", "Flycast", "retroarch_rmp", "l2", "r2", "down", "untested", "Dreamcast Flycast uses standalone or libretro on RK3328."),
-    PotentialTitleSpec("Pinball Hall of Fame: The Gottlieb Collection (PSP)", "Sony PSP", "psp", "unindexed_pack", "yes", "yes", "PPSSPP", "retroarch_rmp", "l", "r", "down", "untested", "Check RK3328 PPSSPP framerate."),
-    PotentialTitleSpec("Pinball Hall of Fame: The Williams Collection (PSP)", "Sony PSP", "psp", "unindexed_pack", "yes", "yes", "PPSSPP", "retroarch_rmp", "l", "r", "down", "untested", "Check RK3328 PPSSPP framerate."),
-    PotentialTitleSpec("Pinball Dreams (PSP Mini)", "Sony PSP Minis", "pspminis", "unindexed_pack", "yes", "yes", "PPSSPP", "retroarch_rmp", "l", "r", "down", "untested", "Lightweight PSP Mini port of Amiga classic."),
-    PotentialTitleSpec("Pinball Fantasies (PSP Mini)", "Sony PSP Minis", "pspminis", "unindexed_pack", "yes", "yes", "PPSSPP", "retroarch_rmp", "l", "r", "down", "untested", "Lightweight PSP Mini port of Amiga classic."),
-    # Legends Unchained (R-Cade) ONLY systems
-    PotentialTitleSpec("Digital Pinball: Last Gladiators (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only (no Saturn pack in One saUCE v2). Heavy on RK3328."),
-    PotentialTitleSpec("Digital Pinball: Necronomicon (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only (no Saturn pack in One saUCE v2). Heavy on RK3328."),
-    PotentialTitleSpec("Hyper 3-D Pinball (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only."),
-    PotentialTitleSpec("Pinball Fantasies (Jaguar)", "Atari Jaguar", "jaguar", "no", "no", "yes", "Virtual Jaguar", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only (no Jaguar pack in One saUCE v2)."),
-    PotentialTitleSpec("Ruiner Pinball (Jaguar)", "Atari Jaguar", "jaguar", "no", "no", "yes", "Virtual Jaguar", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only (no Jaguar pack in One saUCE v2)."),
-    PotentialTitleSpec("Raster Blaster (Apple II)", "Apple II", "apple2", "no", "no", "yes", "LinApple / AppleWin", "standalone_config", "LShift", "RShift", "Space", "untested", "Legends Unchained only (rcade-themes apple2)."),
-    PotentialTitleSpec("Pinball Construction Set (Apple II)", "Apple II", "apple2", "no", "no", "yes", "LinApple / AppleWin", "standalone_config", "LShift", "RShift", "Space", "untested", "Legends Unchained only."),
-    PotentialTitleSpec("David's Midnight Magic (Apple II)", "Apple II", "apple2", "no", "no", "yes", "LinApple / AppleWin", "standalone_config", "LShift", "RShift", "Space", "untested", "Legends Unchained only."),
-    PotentialTitleSpec("Pinball Magic (Atari ST)", "Atari ST", "atarist", "no", "yes", "yes", "Hatari", "retroarch_rmp", "left", "b", "down", "untested", "Atari ST pack exists in One saUCE, title absent from manifest."),
+    # Panasonic 3DO, Dreamcast & PSP
+    PotentialTitleSpec("Real Pinball (3DO)", "Panasonic 3DO", "3do", "no", "yes", "yes", "Opera", "retroarch_rmp", "l", "r", "down", "untested", "Panasonic/Japanese 3DO pinball release."),
+    PotentialTitleSpec("PaTaank! (3DO)", "Panasonic 3DO", "3do", "no", "yes", "yes", "Opera", "retroarch_rmp", "l", "r", "down", "untested", "First-person pinball inside the ball; PF Magic."),
+    PotentialTitleSpec("Neo Golden Logres (Dreamcast)", "Sega Dreamcast", "dreamcast", "unindexed_pack", "yes", "yes", "Flycast", "standalone_or_rmp", "l2", "r2", "down", "untested", "SUCCESS Corp. Japanese Dreamcast pinball."),
+    PotentialTitleSpec("Pro Pinball Trilogy (Dreamcast Unreleased Proto)", "Sega Dreamcast", "dreamcast", "unindexed_pack", "yes", "yes", "Flycast", "standalone_or_rmp", "l2", "r2", "down", "untested", "Cancelled/prototype Dreamcast port."),
+    PotentialTitleSpec("Pinball Hall of Fame: The Gottlieb Collection (PSP)", "Sony PSP", "psp", "unindexed_pack", "yes", "yes", "PPSSPP", "standalone_or_rmp", "l", "r", "down", "untested", "Check RK3328 PPSSPP framerate."),
+    PotentialTitleSpec("Pinball Hall of Fame: The Williams Collection (PSP)", "Sony PSP", "psp", "unindexed_pack", "yes", "yes", "PPSSPP", "standalone_or_rmp", "l", "r", "down", "untested", "Check RK3328 PPSSPP framerate."),
+    PotentialTitleSpec("Pinball Dreams (PSP Mini)", "Sony PSP Minis", "pspminis", "unindexed_pack", "yes", "yes", "PPSSPP", "standalone_or_rmp", "l", "r", "down", "untested", "Lightweight PSP Mini port of Amiga classic."),
+    PotentialTitleSpec("Pinball Fantasies (PSP Mini)", "Sony PSP Minis", "pspminis", "unindexed_pack", "yes", "yes", "PPSSPP", "standalone_or_rmp", "l", "r", "down", "untested", "Lightweight PSP Mini port of Amiga classic."),
+    # Legends Unchained (R-Cade) ONLY playable/marginal systems
+    PotentialTitleSpec("Digital Pinball: Last Gladiators (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only. Heavy on RK3328."),
+    PotentialTitleSpec("Digital Pinball: Last Gladiators Ver. 9.7 (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only. Revised Saturn edition."),
+    PotentialTitleSpec("Digital Pinball: Necronomicon (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only. Heavy on RK3328."),
+    PotentialTitleSpec("Pinball Graffiti (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only; Coconuts Japan Saturn release."),
+    PotentialTitleSpec("True Pinball (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only; European Saturn port."),
+    PotentialTitleSpec("Hyper 3-D Pinball / Tilt! (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only."),
+    PotentialTitleSpec("Kyutenkai: Fantastic Pinball (Saturn)", "Sega Saturn", "segasaturn", "no", "no", "yes", "Yabause / Beetle Saturn", "retroarch_rmp", "l", "r", "down", "untested", "Legends Unchained only; Japanese Saturn port."),
+    PotentialTitleSpec("Raster Blaster (Apple II)", "Apple II", "apple2", "no", "yes", "yes", "LinApple / AppleWin", "standalone_or_rmp", "LShift", "RShift", "Space", "untested", "BudgeCo 1981 Apple II pinball; One saUCE uses lr-applewin, LU uses LinApple."),
+    PotentialTitleSpec("Pinball Construction Set (Apple II)", "Apple II", "apple2", "no", "yes", "yes", "LinApple / AppleWin", "standalone_or_rmp", "LShift", "RShift", "Space", "untested", "Bill Budge classic; One saUCE lr-applewin / LU LinApple."),
+    PotentialTitleSpec("David's Midnight Magic (Apple II)", "Apple II", "apple2", "no", "yes", "yes", "LinApple / AppleWin", "standalone_or_rmp", "LShift", "RShift", "Space", "untested", "Broderbund Apple II classic."),
+    PotentialTitleSpec("Video Pinball (BBC Micro)", "BBC Micro", "bbcmicro", "no", "no", "yes", "b-em / MAME", "retroarch_rmp", "left", "b", "down", "untested", "R-Cade bbcmicro system (1988)."),
+    PotentialTitleSpec("Micro Ball (BBC Micro)", "BBC Micro", "bbcmicro", "no", "no", "yes", "b-em / MAME", "retroarch_rmp", "left", "b", "down", "untested", "R-Cade bbcmicro system (1987)."),
+    PotentialTitleSpec("Crystal Caliburn (Classic Mac)", "Classic Macintosh", "macintosh", "no", "no", "yes", "BasiliskII / Mini vMac", "standalone_config", "LShift", "RShift", "Space", "untested", "LittleWing classic 68k Mac pinball (R-Cade macintosh)."),
+    PotentialTitleSpec("Loony Labyrinth (Classic Mac)", "Classic Macintosh", "macintosh", "no", "no", "yes", "BasiliskII / Mini vMac", "standalone_config", "LShift", "RShift", "Space", "untested", "LittleWing classic 68k Mac pinball (R-Cade macintosh)."),
+    PotentialTitleSpec("Tristan (Classic Mac)", "Classic Macintosh", "macintosh", "no", "no", "yes", "BasiliskII / Mini vMac", "standalone_config", "LShift", "RShift", "Space", "untested", "LittleWing debut 68k Mac pinball (R-Cade macintosh)."),
+    PotentialTitleSpec("Eight Ball Deluxe (Classic Mac)", "Classic Macintosh", "macintosh", "no", "no", "yes", "BasiliskII / Mini vMac", "standalone_config", "LShift", "RShift", "Space", "untested", "LittleWing / Amtex licensed Bally table (R-Cade macintosh)."),
+    PotentialTitleSpec("Pinball Magic (Atari ST)", "Atari ST", "atarist", "no", "yes", "yes", "Hatari", "retroarch_rmp", "left", "b", "down", "untested", "Loriciels Atari ST pinball; absent from manifest."),
     PotentialTitleSpec("Obsession (Atari STe)", "Atari ST", "atarist", "no", "yes", "yes", "Hatari", "retroarch_rmp", "l", "r", "down", "untested", "Unique Development STe pinball; absent from manifest."),
-    PotentialTitleSpec("Advanced Pinball Simulator (ZX Spectrum)", "Sinclair ZX Spectrum", "zxspectrum", "no", "yes", "yes", "Fuse", "retroarch_rmp", "left", "b", "down", "untested", "ZX Spectrum pack exists in One saUCE, title absent from manifest."),
+    PotentialTitleSpec("Advanced Pinball Simulator (ZX Spectrum)", "Sinclair ZX Spectrum", "zxspectrum", "no", "yes", "yes", "fuse", "retroarch_rmp", "left", "b", "down", "untested", "ZX Spectrum pack exists in One saUCE, title absent from manifest."),
+    # High-spec R-Cade / RetroArch systems (unsupported on RK3328 Gamer Pro puck)
+    PotentialTitleSpec("Akira: Psycho Ball (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."),
+    PotentialTitleSpec("Flipnic: Ultimate Pinball (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; tracked for non-RK3328 R-Cade/RetroArch completeness."),
+    PotentialTitleSpec("Pinball Hall of Fame: The Gottlieb Collection (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; PSP version exists for lightweight boards."),
+    PotentialTitleSpec("Pinball Hall of Fame: The Williams Collection (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; PSP version exists for lightweight boards."),
+    PotentialTitleSpec("Play It! Pinball (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; Europe/Budget PS2 release."),
+    PotentialTitleSpec("Pinball Fun (PS2)", "Sony PlayStation 2", "ps2", "no", "no", "yes", "PCSX2 / AetherSX2", "standalone_config", "l1", "r1", "down", "untested", "Unsupported on RK3328 puck; PAL budget PS2 release."),
+    PotentialTitleSpec("Pinball Hall of Fame: The Gottlieb Collection (GameCube)", "Nintendo GameCube", "gc", "no", "no", "yes", "Dolphin", "standalone_config", "l", "r", "down", "untested", "Unsupported on RK3328 puck; tracked for R-Cade Rock5B/x86 completeness."),
     # Native Linux / PortMaster (PinPuck #G-25 scope, cross-referenced in catalog)
     PotentialTitleSpec("Space Cadet Pinball (Native SDL2)", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "SpaceCadetPinball (SDL2)", "sdl2_gptokeyb", "LShift", "RShift", "Space", "untested", "PinPuck Phase 2A target; BYO PINBALL.DAT."),
-    PotentialTitleSpec("Full Tilt! Pinball Native (Space Cadet / Dragon's Keep / Skulduggery)", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "Excelsies/FullTiltPinball-Native", "sdl2_gptokeyb", "LShift", "RShift", "Space", "untested", "Discovered in Step-0; 3 tables from SpaceCadetPinball fork, BYO data."),
+    PotentialTitleSpec("Full Tilt! Pinball Native (Space Cadet / Dragon's Keep / Skulduggery)", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "Excelsies/FullTiltPinball-Native", "sdl2_gptokeyb", "LShift", "RShift", "Space", "untested", "3 Full Tilt tables from SpaceCadetPinball fork; BYO data."),
     PotentialTitleSpec("Nova Pinball (LÖVE2D)", "Native Linux / PortMaster", "love", "no", "yes", "yes", "LÖVE2D (PortMaster aarch64)", "sdl2_gptokeyb", "L", "R", "Down", "untested", "PinPuck Phase 2B freeware port."),
     PotentialTitleSpec("Skullyard Pinball", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "PortMaster aarch64", "sdl2_gptokeyb", "L", "R", "Down", "untested", "PinPuck Phase 2B; BYO free itch.io assets."),
-    PotentialTitleSpec("Grow,Seed!Pinball", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "PortMaster aarch64", "sdl2_gptokeyb", "L", "R", "Down", "untested", "Added to PortMaster 2026-08-05 (rtr: true)."),
+    PotentialTitleSpec("Grow,Seed!Pinball", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "PortMaster aarch64", "sdl2_gptokeyb", "L", "R", "Down", "untested", "PortMaster aarch64 release (rtr: true)."),
     PotentialTitleSpec("Demolition Dome", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "PortMaster aarch64", "sdl2_gptokeyb", "L", "R", "Down", "untested", "PortMaster aarch64 pinball-arena action (rtr: true)."),
     PotentialTitleSpec("Pinball Disc Room", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "Godot FRT 3.2.3", "sdl2_gptokeyb", "L", "R", "Down", "untested", "Requires FRT 3.2.3 runtime; GLES 2.0 check needed on Mali-450."),
-    PotentialTitleSpec("Pinball Crush", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "Godot 4.3 + Weston", "sdl2_gptokeyb", "L", "R", "Down", "untested", "Godot 4.3 generally requires GLES 3.0+; likely incompatible on Mali-450."),
+    PotentialTitleSpec("Pinball Crush", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "Godot 4.3 + Weston", "sdl2_gptokeyb", "L", "R", "Down", "untested", "Godot 4.3 requires GLES 3.0+; likely incompatible on Mali-450."),
     PotentialTitleSpec("Botbreak", "Native Linux / PortMaster", "ports", "no", "no", "yes", "PortMaster armhf", "sdl2_gptokeyb", "L", "R", "Down", "untested", "PortMaster armhf only; needs 32-bit multiarch libs on aarch64."),
     PotentialTitleSpec("Emilia Pinball (Tux / Professor / GNU / HURD)", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "adoptware/pinball + gl4es", "sdl2_gptokeyb", "LShift", "RShift", "Enter", "untested", "PinPuck Phase 2C; 4 verified adoptware tables via gl4es."),
     PotentialTitleSpec("VPX Standalone + Mesa llvmpipe Diagnostic Harness", "Native Linux / PortMaster", "ports", "no", "yes", "yes", "vpinball + llvmpipe (sw GLES3)", "sdl2_gptokeyb", "LShift", "RShift", "Enter", "untested", "PinPuck Phase 2D stretch benchmark on minimal EM .vpx table."),
@@ -140,7 +206,7 @@ def _make_game_id(system: str, title: str, seen_ids: set[str]) -> str:
 
 
 def build_master_catalog(snapshot_path: Path) -> tuple[list[CatalogEntry], list[dict[str, str]]]:
-    """Build all catalog entries and the system support matrix from upstream_snapshots.json."""
+    """Build all catalog entries and the complete system support matrix from upstream_snapshots.json."""
     snapshot = json.loads(snapshot_path.read_text(encoding="utf-8"))
     rcade_set = set(snapshot["rcade_theme_systems"])
     onesauce_cols = set(snapshot["onesauce_pack_mappings"].values())
@@ -153,7 +219,11 @@ def build_master_catalog(snapshot_path: Path) -> tuple[list[CatalogEntry], list[
         rule = SYSTEM_RULES.get(collection)
         title = _clean_title_from_rom(raw["game_name"])
         rcade_id = rule.rcade_system_id if rule and rule.rcade_system_id else _slugify(collection)
-        lu_supported = "yes" if rcade_id in rcade_set or collection in ("Commodore Amiga",) else "no"
+        lu_supported = (
+            rule.in_legends_unchained_override
+            if rule and rule.in_legends_unchained_override is not None
+            else ("yes" if rcade_id in rcade_set or collection in ("Commodore Amiga",) else "no")
+        )
         mech = rule.mapping_mechanism if rule else "retroarch_rmp"
         entries.append(
             CatalogEntry(
@@ -170,7 +240,7 @@ def build_master_catalog(snapshot_path: Path) -> tuple[list[CatalogEntry], list[
                 native_left_flipper=rule.native_left_flipper if rule else "left",
                 native_right_flipper=rule.native_right_flipper if rule else "a",
                 native_plunger=rule.native_plunger if rule else "down",
-                mapping_status="planned" if mech == "retroarch_rmp" else "standalone_config",
+                mapping_status="planned" if mech in ("retroarch_rmp", "standalone_or_rmp") else "standalone_config",
                 mapping_test_status="untested",
                 compatibility_test_status="untested",
                 notes=rule.notes if rule else "",
@@ -178,6 +248,13 @@ def build_master_catalog(snapshot_path: Path) -> tuple[list[CatalogEntry], list[
         )
 
     for pot in NON_MANIFEST_POTENTIAL_TITLES:
+        mapping_status = (
+            "planned"
+            if pot.mapping_mechanism in ("retroarch_rmp", "standalone_or_rmp")
+            else "native_sdl2"
+            if pot.mapping_mechanism == "sdl2_gptokeyb"
+            else "standalone_config"
+        )
         entries.append(
             CatalogEntry(
                 game_id=_make_game_id(pot.system, pot.title, seen_ids),
@@ -193,7 +270,7 @@ def build_master_catalog(snapshot_path: Path) -> tuple[list[CatalogEntry], list[
                 native_left_flipper=pot.native_left_flipper,
                 native_right_flipper=pot.native_right_flipper,
                 native_plunger=pot.native_plunger,
-                mapping_status="planned" if pot.mapping_mechanism == "retroarch_rmp" else "native_sdl2" if pot.mapping_mechanism == "sdl2_gptokeyb" else "standalone_config",
+                mapping_status=mapping_status,
                 mapping_test_status="untested",
                 compatibility_test_status=pot.compatibility_test_status,
                 notes=pot.notes,
@@ -211,34 +288,33 @@ def _build_system_support_matrix(
     rcade_set = set(snapshot["rcade_theme_systems"])
     all_systems: dict[str, dict[str, str]] = {}
 
-    for pack_key, col_name in sorted(snapshot["onesauce_pack_mappings"].items()):
-        rule = SYSTEM_RULES.get(col_name)
-        rcade_id = rule.rcade_system_id if rule and rule.rcade_system_id else _slugify(col_name)
+    def _add_system_row(col_name: str, pack_key: str) -> None:
+        rule = SYSTEM_RULES[col_name]
+        rcade_id = rule.rcade_system_id or _slugify(col_name)
+        in_os = rule.in_onesauce_v2_override or ("yes" if pack_key else "no")
+        in_lu = rule.in_legends_unchained_override or ("yes" if rcade_id in rcade_set else "unknown_or_no")
         all_systems[col_name] = {
             "system": col_name,
             "onesauce_pack_key": pack_key,
             "rcade_system_id": rcade_id,
-            "in_onesauce_v2": "yes",
-            "in_legends_unchained": "yes" if rcade_id in rcade_set else "unknown_or_no",
-            "preferred_core_or_engine": rule.preferred_core if rule else "TBD",
-            "mapping_mechanism": rule.mapping_mechanism if rule else "retroarch_rmp",
+            "in_onesauce_v2": in_os,
+            "in_legends_unchained": in_lu,
+            "onesauce_core": rule.onesauce_core,
+            "legends_unchained_core": rule.legends_unchained_core,
+            "preferred_core_or_engine": rule.preferred_core,
+            "rk3328_viability": rule.rk3328_viability,
+            "mapping_mechanism": rule.mapping_mechanism,
+            "pinball_catalog_status": rule.pinball_catalog_status,
             "manifest_pinball_count": "0",
             "potential_pinball_count": "0",
         }
 
-    for extra_sys in ("Sega Saturn", "Atari Jaguar", "Apple II", "Native Linux / PortMaster"):
-        rule = SYSTEM_RULES[extra_sys]
-        all_systems[extra_sys] = {
-            "system": extra_sys,
-            "onesauce_pack_key": "",
-            "rcade_system_id": rule.rcade_system_id or "",
-            "in_onesauce_v2": "yes" if extra_sys == "Native Linux / PortMaster" else "no",
-            "in_legends_unchained": "yes",
-            "preferred_core_or_engine": rule.preferred_core,
-            "mapping_mechanism": rule.mapping_mechanism,
-            "manifest_pinball_count": "0",
-            "potential_pinball_count": "0",
-        }
+    for pack_key, col_name in sorted(snapshot["onesauce_pack_mappings"].items()):
+        _add_system_row(col_name, pack_key)
+
+    for extra_sys in SYSTEM_RULES:
+        if extra_sys not in all_systems:
+            _add_system_row(extra_sys, "")
 
     for entry in entries:
         row = all_systems.get(entry.system)
@@ -246,6 +322,10 @@ def _build_system_support_matrix(
             continue
         key = "manifest_pinball_count" if entry.in_onesauce_manifest == "yes" else "potential_pinball_count"
         row[key] = str(int(row[key]) + 1)
+
+    for row in all_systems.values():
+        if int(row["manifest_pinball_count"]) + int(row["potential_pinball_count"]) > 0:
+            row["pinball_catalog_status"] = "has_titles"
 
     return sorted(all_systems.values(), key=lambda r: r["system"].casefold())
 
@@ -293,20 +373,20 @@ def write_catalog_outputs(
         "# PinSauce Master Pinball Catalog & Compatibility Database",
         "",
         f"- **Total Catalog Entries:** {len(entries)} ({manifest_count} One saUCE v2 Manifest + {potential_count} Non-Manifest / Potential / Native)",
+        f"- **Total Emulatable Systems Covered:** {len(system_rows)} (`0` TBD rows)",
         "- **Test Status Key:** `untested` | `pass` / `playable` | `slow` | `fail` / `incompatible`",
         "- **CSV / JSON Sources:** `data/pinball_master_catalog.csv`, `data/pinball_master_catalog.json`, `data/system_support_matrix.csv`",
         "",
-        "## System Support Summary (Pinball-Active Systems)",
+        "## System Support Summary (All Emulatable Systems)",
         "",
-        "| System | One saUCE v2 | Legends Unchained | Core / Engine | Mapping | Manifest | Potential |",
-        "|---|---|---|---|---|---:|---:|",
+        "| System | One saUCE v2 | LU (R-Cade) | One saUCE Core | LU Core | RK3328 Viability | Mapping | Catalog Status | Manifest | Potential |",
+        "|---|---|---|---|---|---|---|---|---:|---:|",
     ]
     for row in system_rows:
-        if int(row["manifest_pinball_count"]) + int(row["potential_pinball_count"]) == 0:
-            continue
         lines.append(
             f"| {row['system']} | {row['in_onesauce_v2']} | {row['in_legends_unchained']} | "
-            f"{row['preferred_core_or_engine']} | `{row['mapping_mechanism']}` | "
+            f"{row['onesauce_core']} | {row['legends_unchained_core']} | `{row['rk3328_viability']}` | "
+            f"`{row['mapping_mechanism']}` | `{row['pinball_catalog_status']}` | "
             f"{row['manifest_pinball_count']} | {row['potential_pinball_count']} |"
         )
 
