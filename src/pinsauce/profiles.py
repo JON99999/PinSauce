@@ -51,27 +51,28 @@ class HardwareProfile:
 HARDWARE_PROFILES: dict[str, HardwareProfile] = {
     "gamer_pro_side_flippers": HardwareProfile(
         profile_id="gamer_pro_side_flippers",
-        device_name="AtGames Legends Gamer Pro (Side Pinball Buttons -> RetroPad L/R)",
-        driver="udev+sdl2",
-        left_flipper_retropad="l",
-        right_flipper_retropad="r",
-        left_nudge_retropad="l2",
-        right_nudge_retropad="r2",
+        device_name="AtGames Legends Gamer Pro (HID 0838:8918 — Lower Triggers=Flippers, Upper Shoulders=Nudge/Hold)",
+        driver="sdl2+udev",
+        left_flipper_retropad="l2",
+        right_flipper_retropad="r2",
+        left_nudge_retropad="l",
+        right_nudge_retropad="r",
         hotkey_btn_conflict_note=(
-            "wn2000/one_sauce_cfg retroarch.cfg sets input_enable_hotkey_btn='5', "
-            "which maps to C/Z in udev autoconfig vs Menu/Home in sdl2 autoconfig. "
-            "Requires physical puck evdev/sdl2 capture to confirm side-button indices."
+            "Captured live K:\\gamecontrollerdb.txt (2026-12-09): lefttrigger=b13 (lower-L), "
+            "righttrigger=b7 (lower-R), leftshoulder=b14 (upper-L), rightshoulder=b5 (upper-R). "
+            "NOTE: udev/HID 0838_8918.cfg scrambles these (l=5, r=7, l2=13, r2=14) and retroarch.cfg "
+            "sets input_enable_hotkey_btn='5', risking hotkey overlap on upper-right b5 if udev raw indices win."
         ),
-        verified_on_puck=False,
+        verified_on_puck=True,
     ),
     "control_deck_p1_sdl2": HardwareProfile(
         profile_id="control_deck_p1_sdl2",
         device_name="Control deck-P1 (VID 1118 / PID 64)",
         driver="sdl2",
-        left_flipper_retropad="l",
-        right_flipper_retropad="r",
-        left_nudge_retropad="l2",
-        right_nudge_retropad="r2",
+        left_flipper_retropad="l2",
+        right_flipper_retropad="r2",
+        left_nudge_retropad="l",
+        right_nudge_retropad="r",
         hotkey_btn_conflict_note="SDL2 Control deck-P1 binds L=6, R=9, L2=7, R2=8.",
         verified_on_puck=False,
     ),

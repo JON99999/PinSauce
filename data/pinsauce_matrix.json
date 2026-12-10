@@ -2,14 +2,14 @@
   "schema_version": "1.0.0",
   "hardware_profile": {
     "profile_id": "gamer_pro_side_flippers",
-    "device_name": "AtGames Legends Gamer Pro (Side Pinball Buttons -> RetroPad L/R)",
-    "driver": "udev+sdl2",
-    "left_flipper_retropad": "l",
-    "right_flipper_retropad": "r",
-    "left_nudge_retropad": "l2",
-    "right_nudge_retropad": "r2",
-    "hotkey_btn_conflict_note": "wn2000/one_sauce_cfg retroarch.cfg sets input_enable_hotkey_btn='5', which maps to C/Z in udev autoconfig vs Menu/Home in sdl2 autoconfig. Requires physical puck evdev/sdl2 capture to confirm side-button indices.",
-    "verified_on_puck": false
+    "device_name": "AtGames Legends Gamer Pro (HID 0838:8918 — Lower Triggers=Flippers, Upper Shoulders=Nudge/Hold)",
+    "driver": "sdl2+udev",
+    "left_flipper_retropad": "l2",
+    "right_flipper_retropad": "r2",
+    "left_nudge_retropad": "l",
+    "right_nudge_retropad": "r",
+    "hotkey_btn_conflict_note": "Captured live K:\\gamecontrollerdb.txt (2026-12-09): lefttrigger=b13 (lower-L), righttrigger=b7 (lower-R), leftshoulder=b14 (upper-L), rightshoulder=b5 (upper-R). NOTE: udev/HID 0838_8918.cfg scrambles these (l=5, r=7, l2=13, r2=14) and retroarch.cfg sets input_enable_hotkey_btn='5', risking hotkey overlap on upper-right b5 if udev raw indices win.",
+    "verified_on_puck": true
   },
   "total_games": 131,
   "games": [
@@ -23,15 +23,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_cpc_cobra_pinball",
@@ -43,15 +48,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_cpc_pinball_magic",
@@ -63,15 +73,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_cpc_pinball_wizard",
@@ -83,15 +98,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_cpc_soccer_pinball",
@@ -103,15 +123,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_cpc_time_scanner",
@@ -123,15 +148,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "amstrad_gx4000_super_pinball_magic",
@@ -143,15 +173,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_2600_bumper_bash",
@@ -163,15 +198,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_2600_midnight_magic",
@@ -183,15 +223,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_2600_video_pinball",
@@ -203,15 +248,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_advanced_pinball_simulator_cr_mr",
@@ -223,15 +273,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_crazy_kicker_pinball_created_wit",
@@ -243,15 +298,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_david_s_midnight_magic_2_h_homes",
@@ -263,15 +323,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_david_s_midnight_magic_k_file",
@@ -283,15 +348,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_durtle_pinball_created_with_pcs",
@@ -303,15 +373,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_galactic_pinball_created_with_pc",
@@ -323,15 +398,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_ion_power_pinball_created_with_p",
@@ -343,15 +423,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_night_mission_pinball",
@@ -363,15 +448,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_pinball_3_k_file",
@@ -383,15 +473,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_800_pinball_monster_a_made_with_pcs",
@@ -403,15 +498,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "atari_lynx_pinball_jam",
@@ -423,15 +523,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "colecovision_flipper_slipper",
@@ -443,15 +548,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_64_3_d_pinball_pinball_power",
@@ -463,15 +573,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_64_david_s_midnight_magic",
@@ -483,15 +598,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_64_pinball_spectacular",
@@ -503,15 +623,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_64_soccer_pinball",
@@ -523,15 +648,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_obsession_v1_1_2199",
@@ -543,11 +673,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballbraindamage_v1_0_aga",
@@ -559,11 +694,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballdreams_v1_7_0377",
@@ -575,11 +715,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballdreams_v1_7_ntsc",
@@ -591,11 +736,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballfantasies_v3_0_0025",
@@ -607,11 +757,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_0047",
@@ -623,11 +778,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_chip_0",
@@ -639,11 +799,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_ntsc_2",
@@ -655,11 +820,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballfantasies_v3_0_aga_ntsc_c",
@@ -671,11 +841,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballhazard_v1_1",
@@ -687,11 +862,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballillusions_v2_2_aga_0710",
@@ -703,11 +883,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballmagic_v1_1_2003",
@@ -719,11 +904,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballmania_v1_4_aga_0896",
@@ -735,11 +925,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballprelude_v1_2_2114",
@@ -751,11 +946,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballprelude_v1_2_aga_2327",
@@ -767,11 +967,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballwizard_v1_0",
@@ -783,11 +988,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_pinballwizard_v1_0_prerelease",
@@ -799,11 +1009,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_powerpinball_v1_1",
@@ -815,11 +1030,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_quicksilverpinball_v1_2",
@@ -831,11 +1051,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_soccerpinball_v1_2_2522",
@@ -847,11 +1072,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_thomasthetankenginepinball_v1_2",
@@ -863,11 +1093,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_ultimatepinballquest_v1_01",
@@ -879,11 +1114,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_pinballfantasies_v2_7_cd32",
@@ -895,11 +1135,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_pinballfantasies_v2_7_cd32_chip",
@@ -911,11 +1156,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_pinballfantasies_v3_0_cd32",
@@ -927,11 +1177,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_pinballfantasies_v3_0_cd32_chip",
@@ -943,11 +1198,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_pinballillusions_v2_2_cd32",
@@ -959,11 +1219,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_amiga_cd_thomasthetankenginepinball_v1_2",
@@ -975,11 +1240,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "commodore_cdtv_powerpinball_v1_1_cdtv",
@@ -991,11 +1261,16 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {},
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "fairchild_channel__pinball_challenge",
@@ -1007,15 +1282,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "magnavox_odyssey_2_pinball",
@@ -1027,15 +1307,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_bombbee",
@@ -1047,15 +1332,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_cutieq",
@@ -1067,15 +1357,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_gcpinbal",
@@ -1087,15 +1382,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_geebeeg",
@@ -1107,15 +1407,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_hotpinbl",
@@ -1127,15 +1432,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_pbaction",
@@ -1147,15 +1457,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_pinbo",
@@ -1167,15 +1482,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_spbactn",
@@ -1187,15 +1507,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_speedbal",
@@ -1207,15 +1532,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mame_vspinbal",
@@ -1227,15 +1557,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "y",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "y",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "mattel_intellivisi_pinball",
@@ -1247,15 +1582,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "microsoft_msx_flipper_slipper",
@@ -1267,15 +1607,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_engine_super_metal_crusher",
@@ -1287,15 +1632,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_8801_david_s_midnight_magic",
@@ -1307,15 +1657,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_8801_light_flipper",
@@ -1327,15 +1682,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_8801_pinball_construction_set",
@@ -1347,15 +1707,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_8801_pinball_land",
@@ -1367,15 +1732,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_9801_robo_crush_2",
@@ -1387,15 +1757,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_9801_robo_crush_2_2",
@@ -1407,15 +1782,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_9801_robo_crush_2_3",
@@ -1427,15 +1807,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_9801_robo_crush_98",
@@ -1447,15 +1832,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_pc_9801_robo_crush_98_2",
@@ -1467,15 +1857,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_turbografx_16_alien_crush",
@@ -1487,15 +1882,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "select",
+      "native_upper_right": "select",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 2,
+        "input_player1_btn_r": 2
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nec_turbografx_16_devil_s_crush",
@@ -1507,15 +1909,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "select",
+      "native_upper_right": "select",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 2,
+        "input_player1_btn_r": 2
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_ds_metroid_prime_pinball",
@@ -1527,15 +1936,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_entertain_high_speed",
@@ -1547,15 +1961,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_entertain_pinball",
@@ -1567,15 +1986,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_entertain_pinball_quest",
@@ -1587,15 +2011,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_entertain_rollerball",
@@ -1607,15 +2036,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_famicom_super_pinball",
@@ -1627,15 +2061,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_famicom_d_fairy_pinball_yousei_tachi_no_pi",
@@ -1647,15 +2086,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_famicom_d_pinball",
@@ -1667,15 +2111,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy_kirby_s_pinball_land",
@@ -1687,15 +2136,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy_pinball_revenge_of_the_gator",
@@ -1707,15 +2161,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy_pinball_dreams",
@@ -1727,15 +2186,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__combo_pack_sonic_advance_sonic_p",
@@ -1747,15 +2213,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__hardcore_pinball",
@@ -1767,15 +2238,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__mario_pinball_land",
@@ -1787,15 +2263,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__muppet_pinball_mayhem",
@@ -1807,15 +2290,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pac_man_pinball_advance",
@@ -1827,15 +2315,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pinball_advance",
@@ -1847,15 +2340,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pinball_challenge_deluxe",
@@ -1867,15 +2365,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pinball_of_the_dead_the",
@@ -1887,15 +2390,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "y",
+      "native_upper_right": "a",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 1,
+        "input_player1_btn_r": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pinball_tycoon",
@@ -1907,15 +2417,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pokemon_pinball_ruby_sapphire",
@@ -1927,15 +2442,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__sonic_pinball_party",
@@ -1947,15 +2469,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__3_d_ultra_pinball_thrillride",
@@ -1967,15 +2494,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__hollywood_pinball",
@@ -1987,15 +2519,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__little_mermaid_ii_the_pinball_fr",
@@ -2007,15 +2544,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__microsoft_pinball_arcade",
@@ -2027,15 +2569,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_game_boy__pokemon_pinball",
@@ -2047,15 +2594,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_pokemon_m_pokemon_pinball_mini",
@@ -2067,15 +2619,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_virtual_b_galactic_pinball",
@@ -2087,15 +2644,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "nintendo_virtual_b_space_pinball",
@@ -2107,15 +2669,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "panasonic_3do_battle_pinball",
@@ -2127,15 +2694,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_game_gear_pinball_dreams",
@@ -2147,15 +2719,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_game_gear_sonic_spinball",
@@ -2167,15 +2746,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_game_gear_wizard_pinball",
@@ -2187,15 +2771,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_crue_ball_heavy_metal_pinball",
@@ -2207,15 +2796,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_dragon_s_fury",
@@ -2227,15 +2821,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "a",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0,
+        "input_player1_btn_l": 8,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_dragon_s_revenge",
@@ -2247,15 +2848,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "a",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0,
+        "input_player1_btn_l": 8,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_psycho_pinball",
@@ -2267,15 +2875,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_sonic_spinball",
@@ -2287,15 +2900,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_virtual_pinball",
@@ -2307,15 +2925,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_genesis_williams_arcade_s_greatest_hits",
@@ -2327,15 +2950,22 @@
       "native_left_flipper": "left",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "hold_or_upper_flipper",
+      "native_upper_left": "l",
+      "native_upper_right": "r",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 8,
+        "input_player1_btn_l": 10,
+        "input_player1_btn_r": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_master_system_sonic_spinball",
@@ -2347,15 +2977,20 @@
       "native_left_flipper": "b",
       "native_right_flipper": "a",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 0,
-        "input_player1_btn_r": 8
+        "input_player1_btn_l2": 0,
+        "input_player1_btn_r2": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sega_sg_1000_sega_flipper",
@@ -2367,15 +3002,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "b",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 0
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 0
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sharp_x68000_pinball_pinball",
@@ -2387,15 +3027,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "sharp_x68000_pinball_p",
@@ -2407,15 +3052,20 @@
       "native_left_flipper": "left",
       "native_right_flipper": "right",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 6,
-        "input_player1_btn_r": 7
+        "input_player1_btn_l2": 6,
+        "input_player1_btn_r2": 7
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "super_nintendo_ent_arcade_s_greatest_hits",
@@ -2427,15 +3077,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "super_nintendo_ent_arcade_s_greatest_hits_the_atari",
@@ -2447,15 +3102,20 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "none",
+      "native_upper_left": "",
+      "native_upper_right": "",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "super_nintendo_ent_pinball_dreams",
@@ -2467,15 +3127,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "super_nintendo_ent_pinball_fantasies",
@@ -2487,15 +3154,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "up",
+      "native_upper_right": "up",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 4,
+        "input_player1_btn_r": 4
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     },
     {
       "game_id": "super_nintendo_ent_super_pinball_behind_the_mask",
@@ -2507,15 +3181,22 @@
       "native_left_flipper": "l",
       "native_right_flipper": "r",
       "native_plunger": "down",
-      "target_left_flipper_retropad": "l",
-      "target_right_flipper_retropad": "r",
+      "target_left_flipper_retropad": "l2",
+      "target_right_flipper_retropad": "r2",
+      "upper_button_role": "nudge",
+      "native_upper_left": "y",
+      "native_upper_right": "a",
+      "target_upper_left_retropad": "l",
+      "target_upper_right_retropad": "r",
       "rmp_overrides": {
         "input_player1_analog_dpad_mode": 0,
-        "input_player1_btn_l": 10,
-        "input_player1_btn_r": 11
+        "input_player1_btn_l2": 10,
+        "input_player1_btn_r2": 11,
+        "input_player1_btn_l": 1,
+        "input_player1_btn_r": 8
       },
       "preserve_plunger": "down",
-      "verified_on_puck": false
+      "verified_on_puck": true
     }
   ]
 }

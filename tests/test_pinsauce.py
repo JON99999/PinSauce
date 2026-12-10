@@ -72,9 +72,20 @@ class PinSauceTests(unittest.TestCase):
             self.assertTrue((tmp_path / "docs" / "data" / "system_support_matrix.json").exists())
 
     def test_gba_pokemon_pinball_rmp_preserves_plunger(self) -> None:
-        overrides = build_rmp_overrides(native_left="left", native_right="b", target_left="l", target_right="r")
-        self.assertEqual(overrides["input_player1_btn_l"], RETROPAD_INDEX["left"])
-        self.assertEqual(overrides["input_player1_btn_r"], RETROPAD_INDEX["b"])
+        overrides = build_rmp_overrides(
+            native_left="left",
+            native_right="b",
+            target_left="l2",
+            target_right="r2",
+            native_upper_left="l",
+            native_upper_right="r",
+            target_upper_left="l",
+            target_upper_right="r",
+        )
+        self.assertEqual(overrides["input_player1_btn_l2"], RETROPAD_INDEX["left"])
+        self.assertEqual(overrides["input_player1_btn_r2"], RETROPAD_INDEX["b"])
+        self.assertEqual(overrides["input_player1_btn_l"], RETROPAD_INDEX["l"])
+        self.assertEqual(overrides["input_player1_btn_r"], RETROPAD_INDEX["r"])
         self.assertNotIn("input_player1_btn_down", overrides)
 
     def test_generate_and_validate_pack_no_global_cfg(self) -> None:
@@ -105,8 +116,10 @@ class PinSauceTests(unittest.TestCase):
             )
             self.assertTrue(poke_rmp.exists())
             text = poke_rmp.read_text(encoding="utf-8")
-            self.assertIn('input_player1_btn_l = "6"', text)
-            self.assertIn('input_player1_btn_r = "0"', text)
+            self.assertIn('input_player1_btn_l2 = "6"', text)
+            self.assertIn('input_player1_btn_r2 = "0"', text)
+            self.assertIn('input_player1_btn_l = "10"', text)
+            self.assertIn('input_player1_btn_r = "11"', text)
 
             bad_cfg = pack_dir / "appdata" / "retroarch" / "retroarch.cfg"
             bad_cfg.write_text("# bad\n", encoding="utf-8")
